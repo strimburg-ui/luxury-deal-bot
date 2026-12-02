@@ -1,24 +1,7 @@
 {
-  "updated_at": "2026-12-01T03:29:28.294301+00:00",
-  "count": 370,
+  "updated_at": "2026-12-02T11:32:42.716318+00:00",
+  "count": 353,
   "deals": [
-    {
-      "title": "Men\u2019s Vineyard Vines Black T-Shirt with Pocket Size You choose Large, XS",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 7.99,
-      "original_price": 115,
-      "discount_percent": 93.1,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/286590395350?_skw=Vineyard+Vines+men%27s+t-shirt&hash=item42ba1e63d6:g:1t8AAOSwMaRm42zV",
-      "image_url": "https://i.ebayimg.com/images/g/1t8AAOSwMaRm42zV/s-l225.jpg",
-      "color": "Men\u2019s Vineyard Vines Black T-Shirt with Pocket Size You choose Large, XS",
-      "available_sizes": [
-        "S",
-        "XS",
-        "L"
-      ]
-    },
     {
       "title": "Men\u2019s Vineyard Vines Black T-Shirt with Pocket Size Large (L) - New With Tags",
       "brand": "Vineyard Vines",
@@ -68,17 +51,18 @@
       ]
     },
     {
-      "title": "Barbour Mens Crew Neck Calvert Tee color Light Grey Marl size XL",
+      "title": "Barbour Men's Crew Neck Calvert Tee Light Grey Marl XL",
       "brand": "Barbour",
       "tier": "S",
       "price": 24.99,
       "original_price": 230,
       "discount_percent": 89.1,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/880140441655?_skw=Barbour+men%27s+t-shirt&hash=itemccec755837:g:1h0AAOSwRc9kH3n5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k9V%2BWqqmr825TDqXHX3oCnDfRK5l4SjZPeMFLwXgVjqAOo1EnDxtya5T%2BNqEpMFB84G8BxdsExaO%2BFRhp77qudbguxCXG5n35a0RbQp2mIKd59lzixo7WDyEeIUtt2wmlJD%2BTiTsOjIreRKSjF1tMgo7j2jAuU9OThc6bYKqKzBNh%2FvRCkSzfyMTwPsbM5wSLtcJBJiwT%2FYtWVC4yw3bqhJyCVApbNA3sogajb4YCvCMfx19Abh%2B%2FS8IHUSEEJnVc2yNjt%2BJfbt3nkQnKpSeBZKqDlhgdOb2i21JALJKEZyA%3D%3D",
+      "url": "https://www.ebay.com/itm/177539381193?_skw=Barbour+men%27s+t-shirt&hash=item29562bf7c9:g:1h0AAOSwRc9kH3n5",
       "image_url": "https://i.ebayimg.com/images/g/1h0AAOSwRc9kH3n5/s-l225.jpg",
-      "color": "Barbour Mens Crew Neck Calvert Tee color Light Grey Marl size XL",
+      "color": "Barbour Men's Crew Neck Calvert Tee Light Grey Marl XL",
       "available_sizes": [
+        "S",
         "XL"
       ]
     },
@@ -124,8 +108,8 @@
       "image_url": "https://i.ebayimg.com/images/g/iOwAAeSw8fxq~fAk/s-l225.jpg",
       "color": "Polo Ralph Lauren Men\u2019s Double Knit Jogger Pants, Navy, Size-XXL",
       "available_sizes": [
-        "XXL",
-        "S"
+        "S",
+        "XXL"
       ]
     },
     {
@@ -215,7 +199,7 @@
       "original_price": 115,
       "discount_percent": 87.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/168853039032?_skw=Vineyard+Vines+men%27s+short&hash=item27506ce7b8:g:Zz0AAeSwiVBq83rn&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k5q1CW%2FQeRa%2B2Fm0PVwSJqpPexZw%2BxDWOj02Iu6AOBfYrBpd8yIMgMLktOSvQPikUP9jpuwRlws9s%2Ftjbn1MmDiuOlOzGzTtzrK7zWoFY1otmh8ymaJSiH9iVqh7NQHiawk5ZHxiAb5GpGy1LGP5yB5CccyTJbhd1XQv6BB%2BoBtRSLA5RWCkD%2Fyu1MGj2i0gnd7Qxzqz4ao7vPtSIsD2aAr%2FZqUz6Xv06oQCrzVbbU2Nh0m5P73%2FycjI%2F1%2BnrePMlUHYHOIMVa8YzXQemFHPWjZHG6w6Wg1uR6Xf8wtc5JlIp3b%2FkWswyeLIj41kcI6VM%3D",
+      "url": "https://www.ebay.com/itm/168853039032?_skw=Vineyard+Vines+men%27s+short&hash=item27506ce7b8:g:Zz0AAeSwiVBq83rn&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k5q1CW%2FQeRa%2B2Fm0PVwSJqpPexZw%2BxDWOj02Iu6AOBfYrBpd8yIMgMLktOSvQPikUP9jpuwRlws9s%2Ftjbn1MmDiuOlOzGzTtzrK7zWoFY1otmh8ymaJSiH9iVqh7NQHiYlnVwAbn8XeF2jaKjH5oft%2FP3D1%2BC3jV%2FZ8YlVW7qaPt9t8M0aDGNGj%2BAmomru6fXyoxbHlm%2BuTgwk%2FBhvPjFjsAvACqeyZW%2BqdPGgdLHFZJenHK1bxPMo2PO5RQuUzyY6LKBFczyqGhdwhU0WVYorGBAoOcQq93oLse17hqbd4gCkaJt2JFkw3grt78fOqxU%3D",
       "image_url": "https://i.ebayimg.com/images/g/Zz0AAeSwiVBq83rn/s-l225.jpg",
       "color": "Vineyard Vines NWT No Label SZ M (32) Men's Light Blue Casual Shorts",
       "available_sizes": [
@@ -224,48 +208,16 @@
       ]
     },
     {
-      "title": "Polo Ralph Lauren Men's Solid Navy Logo Cotton Jersey Crewneck Tee - L",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 16.99,
-      "original_price": 130,
-      "discount_percent": 86.9,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/366833951087?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=item556901e16f:g:evMAAeSwJRJrBQ3p",
-      "image_url": "https://i.ebayimg.com/images/g/evMAAeSwJRJrBQ3p/s-l225.jpg",
-      "color": "Polo Ralph Lauren Men's Solid Navy Logo Cotton Jersey Crewneck Tee - L",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
-      "title": "Banana Republic Men's XL Black 1/4 Zip Sweatshirt Pullover New With Tags",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 12.5,
-      "original_price": 95,
-      "discount_percent": 86.8,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/327485257664?_skw=Banana+Republic+men%27s+sweatshirt&hash=item4c3fa477c0:g:FngAAeSwpj9rDacB",
-      "image_url": "https://i.ebayimg.com/images/g/FngAAeSwpj9rDacB/s-l225.jpg",
-      "color": "Banana Republic Men's XL Black 1/4 Zip Sweatshirt Pullover New With Tags",
-      "available_sizes": [
-        "S",
-        "XL"
-      ]
-    },
-    {
-      "title": "Banana Republic Authentic Tee Supima Cotton Jersey Crew Neck Navy Blue Men's L",
+      "title": "Banana Republic Authentic Tee Men\u2019s L Gray V-Neck Supima Cotton Concert Tee",
       "brand": "Banana Republic",
       "tier": "?",
       "price": 13.0,
       "original_price": 95,
       "discount_percent": 86.3,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/407386292491?_skw=Banana+Republic+men%27s+t-shirt&hash=item5eda1d810b:g:Wv8AAeSweMdrBelC",
-      "image_url": "https://i.ebayimg.com/images/g/Wv8AAeSweMdrBelC/s-l225.jpg",
-      "color": "Banana Republic Authentic Tee Supima Cotton Jersey Crew Neck Navy Blue Men's L",
+      "url": "https://www.ebay.com/itm/880169588926?_skw=Banana+Republic+men%27s+t-shirt&hash=itemccee3218be:g:sfsAAeSwxdxrD0xL",
+      "image_url": "https://i.ebayimg.com/images/g/sfsAAeSwxdxrD0xL/s-l225.jpg",
+      "color": "Banana Republic Authentic Tee Men\u2019s L Gray V-Neck Supima Cotton Concert Tee",
       "available_sizes": [
         "S",
         "L"
@@ -288,39 +240,6 @@
       ]
     },
     {
-      "title": "Banana Republic Men's Pull-On Short Gray Size Medium 8\" Inseam NWT",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 14.0,
-      "original_price": 95,
-      "discount_percent": 85.3,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/307246266566?_skw=Banana+Republic+men%27s+short&hash=item47894df8c6:g:xHIAAeSw-CVq28Pa&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lDlAehs4iI5aIW%2B3Zps9gGf9e%2FeF3oVXInN%2FX7CxDDcqp9N0YjMKEy9J3gz8O%2FX609SL0dd4VgtKz1C%2Bn5wCF6pKRHnxnIExIHUyBWflUBE3nIZv%2F5vTjDEqmR%2BNYcdC9GgszwFAmqP80a998upkaI11%2B09jtHrg9rCXQPoQqQvGkEPSY1VnwNz750W582Iah00PyjbpELseZWDX1YvwNTRvlE8Pons0l1HdEUPyGMqHQPoL0WD5StRV2T6j8%2BvB%2BXIOnEdmLS58LQ0F4pNa0ENzDspp0DChKheHhop2K6J1beT7vVoEO0iUFpf6CrRN0%3D",
-      "image_url": "https://i.ebayimg.com/images/g/xHIAAeSw-CVq28Pa/s-l225.jpg",
-      "color": "Banana Republic Men's Pull-On Short Gray Size Medium 8\" Inseam NWT",
-      "available_sizes": [
-        "S",
-        "M"
-      ]
-    },
-    {
-      "title": "Navy Printed Shirt  \u2013 Standard Fit",
-      "brand": "Bills Khakis",
-      "tier": "A",
-      "price": 35.0,
-      "original_price": 228.0,
-      "discount_percent": 84.6,
-      "source": "Bills Khakis",
-      "url": "https://billskhakis.com/products/standard-fit-navy-print-shirt",
-      "image_url": "https://cdn.shopify.com/s/files/1/0159/3242/4246/files/navyprint.jpg?v=1715891421",
-      "color": "Navy",
-      "available_sizes": [
-        "L",
-        "XL",
-        "XXL"
-      ]
-    },
-    {
       "title": "Barbour Quay stripe t-shirt in grey/blue NEW Size M",
       "brand": "Barbour",
       "tier": "S",
@@ -328,7 +247,7 @@
       "original_price": 230,
       "discount_percent": 84.3,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/395254204271?_skw=Barbour+men%27s+t-shirt&hash=item5c06fc876f:g:ZBQAAOSwx45l6m3K&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mjtUHVfNrFHYPSrTrNXN4V8rqCBUY1YxBAmPlP2kVdteJwQ6OK8b7jRHCj00SOAQ50udqOT3H1V3tbMjh%2Bya%2FvMI05ltrgI03TxiZhIF9HJAPpqF2ivTDR6n%2FJRxD3H9qW29zlxb66Nw8j699L8ZYE95g90GZibl6n9IrVEp4tHcWiPLVdR1Kuq6g2g4En0%2Fi80JSo7ACV2SHb8LgCAlod%2BKvGYHB3y7QJ3j%2BFEA%2FGazXZiQStACm9GLsiDWYUKDL18LKnZVI4R3O%2BP%2Fn8v%2Fx%2BQ1CSbp8vXkMiM38f3nSzFA%3D%3D",
+      "url": "https://www.ebay.com/itm/395254204271?_skw=Barbour+men%27s+t-shirt&hash=item5c06fc876f:g:ZBQAAOSwx45l6m3K&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mjtUHVfNrFHYPSrTrNXN4V8rqCBUY1YxBAmPlP2kVdteJwQ6OK8b7jRHCj00SOAQ50udqOT3H1V3tbMjh%2Bya%2FvMI05ltrgI03TxiZhIF9HJAPpqF2ivTDR6n%2FJRxD3H9r7GWNxbW8BvPRGLKmlWSgyrZLL2MLuKF5a3T6RAnIdQN%2B0qeUcgU5YyAKDHm0ktBSB%2FJErFRjgy%2B9mHDUcTod%2FtwlbiEyBe69JIEYrwSZe1uFXpRr%2FdrmDc%2FTM17%2FHny5UqtthraDHQCHdzsxxsktpckC5uSzEfut%2FUqcR6gJ%2Fxg%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/ZBQAAOSwx45l6m3K/s-l225.jpg",
       "color": "Barbour Quay stripe t-shirt in grey/blue NEW Size M",
       "available_sizes": [
@@ -336,16 +255,16 @@
       ]
     },
     {
-      "title": "Vineyard Vines Long Hooded Sleeve T-Shirt Gray, New. Size Men\u2019s M",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 18.0,
-      "original_price": 115,
-      "discount_percent": 84.3,
+      "title": "Banana Republic Men's V-Neck Solid Knit Pullover Sweater Gray Long Sleeve M",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 15.0,
+      "original_price": 95,
+      "discount_percent": 84.2,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/237218236035?_skw=Vineyard+Vines+men%27s+t-shirt&hash=item373b4f0683:g:TRAAAeSwWOdrDe9n",
-      "image_url": "https://i.ebayimg.com/images/g/TRAAAeSwWOdrDe9n/s-l225.jpg",
-      "color": "Vineyard Vines Long Hooded Sleeve T-Shirt Gray, New. Size Men\u2019s M",
+      "url": "https://www.ebay.com/itm/900133605958?_skw=Banana+Republic+men%27s+sweater&hash=itemd19424d246:g:InMAAeSwNARrDRIK",
+      "image_url": "https://i.ebayimg.com/images/g/InMAAeSwNARrDRIK/s-l225.jpg",
+      "color": "Banana Republic Men's V-Neck Solid Knit Pullover Sweater Gray Long Sleeve M",
       "available_sizes": [
         "S",
         "M"
@@ -375,7 +294,7 @@
       "original_price": 95,
       "discount_percent": 84.2,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/236902044283?_skw=Banana+Republic+men%27s+jogger&hash=item372876527b:g:thkAAeSwtOZqQAWQ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mQ9gNkGqyei%2FAuFIgkOWkcPDOiSTiSap4eQ7mQ2fu%2FW8UQuo%2FlWROp6KqfjasUads%2BcCx4NBhTEMVjdMxwzMqrqxGcIYijc%2Bk6FtJDvQuMMEBojb3BceFEF%2Bd9K0QIseFGja8Y3PNv4PPvJtE8YG0sp%2FFymmdw0d2v0ntPbqMd5ef91bRuFgXz1dJSvQtgRWqX0wyV1ThBFe6ijez%2FTZz%2FLUheQ6VEAmsS%2FwzrZiCEmHg3RCFxLe%2FPiAhQdOKV6BM0Rz0HS%2BXQ0gsbw8nd%2FaxlOXghD3tCBP9a7VwrxMSlrXmiQ6PxheFH5RrXZ4IyfNU%3D",
+      "url": "https://www.ebay.com/itm/236902044283?_skw=Banana+Republic+men%27s+jogger&hash=item372876527b:g:thkAAeSwtOZqQAWQ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mQ9gNkGqyei%2FAuFIgkOWkcPDOiSTiSap4eQ7mQ2fu%2FW8UQuo%2FlWROp6KqfjasUads%2BcCx4NBhTEMVjdMxwzMqrqxGcIYijc%2Bk6FtJDvQuMMEBojb3BceFEF%2Bd9K0QIseEUTHJVN5Gl1hUbrYR1ubX7k4YqjvK0mhKcNMYR247PldhyHgUQX5%2Bq09aS2n47ca08RdQIs0eg3sBRXDVpzakDh75JkurKpJgAJ2b2J6flhjABPIwAsdsTVDD2igG46R47DYLwbiklzMXnXWgFRlODTGf4D9qRP4NpzlQCmHgy5P6SFVUxix5JhGIex05o1Bs%3D",
       "image_url": "https://i.ebayimg.com/images/g/thkAAeSwtOZqQAWQ/s-l225.jpg",
       "color": "Banana Republic Polyester Joggers Black Size Large",
       "available_sizes": [
@@ -393,37 +312,6 @@
       "url": "https://www.ebay.com/itm/407325454023?_skw=Peter+Millar+men%27s+t-shirt&hash=item5ed67d2ec7:g:Q2IAAeSwX9dq47p5",
       "image_url": "https://i.ebayimg.com/images/g/Q2IAAeSwX9dq47p5/s-l225.jpg",
       "color": "NWT MEN'S PETER MILLAR BELMONT CC T-SHIRT, SIZE: L, COLOR: GRAY HEATHER (M9.7)",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
-      "title": "Brooks Brothers L Navy Blue LS Crew Neck Pullover Stretch Shirt New Long Sleeve",
-      "brand": "Brooks Brothers",
-      "tier": "A",
-      "price": 19.99,
-      "original_price": 120,
-      "discount_percent": 83.3,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/227604203184?_skw=Brooks+Brothers+men%27s+t-shirt&hash=item34fe4486b0:g:a2UAAeSwWSVq8JdC",
-      "image_url": "https://i.ebayimg.com/images/g/a2UAAeSwWSVq8JdC/s-l225.jpg",
-      "color": "Brooks Brothers L Navy Blue LS Crew Neck Pullover Stretch Shirt New Long Sleeve",
-      "available_sizes": [
-        "L"
-      ]
-    },
-    {
-      "title": "J.CREW Flex Washed Slim Fit Men's Short Sleeve Geometric Shirt Navy L",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 15.0,
-      "original_price": 90,
-      "discount_percent": 83.3,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/407386272427?_skw=J.Crew+men%27s+short&hash=item5eda1d32ab:g:RDIAAeSwgD9rBeae",
-      "image_url": "https://i.ebayimg.com/images/g/RDIAAeSwgD9rBeae/s-l225.jpg",
-      "color": "J.CREW Flex Washed Slim Fit Men's Short Sleeve Geometric Shirt Navy L",
       "available_sizes": [
         "S",
         "L"
@@ -453,7 +341,7 @@
       "original_price": 95,
       "discount_percent": 83.2,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/920051518476?_skw=Banana+Republic+men%27s+t-shirt&hash=itemd637580c0c:g:wngAAeSwtD9q1PsW&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kQSG%2FIfMmm6qEYnnbC9gmF6y0yNuRou7Rf%2Bfxbp%2FRzogo6%2FXh5R6ifkoNcQw3qBLZsij3qBvhDMyGs2mtE5NZ3uD%2Fa30soR%2FwZBOp58a5w3M1CqT5E6Omcjy4HvjBRfRAnv7iFgct5x1kvgKitlmcqr%2FP5PxfI59bbdnE3K6bN4V0%2ByZSsUJsc7ITAeyCxZKBJeCXbBdRIeptY5rSYAO9xbgK5sP3ajRUPHS1TCwjft1SvScz60qrU8%2BIi3M9%2FCxcWy3EzKjwjenrQe1E2xBzwc2jCZuFryfQpSYGIeKydfybTl0QJloEjZukgy6ThYWg%3D",
+      "url": "https://www.ebay.com/itm/920051518476?_skw=Banana+Republic+men%27s+t-shirt&hash=itemd637580c0c:g:wngAAeSwtD9q1PsW&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kQSG%2FIfMmm6qEYnnbC9gmF6y0yNuRou7Rf%2Bfxbp%2FRzogo6%2FXh5R6ifkoNcQw3qBLZsij3qBvhDMyGs2mtE5NZ3uD%2Fa30soR%2FwZBOp58a5w3M1CqT5E6Omcjy4HvjBRfRB5rZ7SdDXbKKUZ5jjQ7j45Ni6Edzwfxj5rLGX6wV1xQQ053n5cISg%2F2cbWl6oS6eOarsrc8N2XKyQy29wbNdN3zWlduErGTjBmv%2BXKenimq4T28MYOal8Qp1qhDqKV9AEDY2R8vGZB27fL8aUxUXoSylr%2BrH6xnQjrI2jpj%2BqHdRlIl53CdKXxfEqRxPFRiuc%3D",
       "image_url": "https://i.ebayimg.com/images/g/wngAAeSwtD9q1PsW/s-l225.jpg",
       "color": "Banana Republic Premium Wash Gray Logo Graphic  Cotton Jersey Tee L",
       "available_sizes": [
@@ -468,26 +356,10 @@
       "original_price": 95,
       "discount_percent": 83.2,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/900043959578?_skw=Banana+Republic+men%27s+t-shirt&hash=itemd18ecced1a:g:lccAAeSwcXdqZVuU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lPyINGLcE0AoL0pDgzevWJcVpCF3alqTQpMydjYCaJPEob7868XZgIM34Xp8wN6TftmSZWgZz53%2FHQZYML2rwgSml6Ajq2eD92gxAV%2BiUuMYTPY9tRLiZLTuip0B70NSdY8aJDkt9Fnkff%2BZei1CiWHV6ASwal02HccVvlIKLacdJ5j3Na%2FBqLbPxOPNHs5AW2YTU4JUFBYbRWqgPJikMxnluBdSWHC8%2B3A13u3ot1gDHcg5pp6B49G02nnYSa7btfIcZrF9khOO%2Bc14UOzDOnKloryB5611ZDAMjDhX3nw3O4v%2BPDRhDyrnYep6gKp3c%3D",
+      "url": "https://www.ebay.com/itm/900043959578?_skw=Banana+Republic+men%27s+t-shirt&hash=itemd18ecced1a:g:lccAAeSwcXdqZVuU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lPyINGLcE0AoL0pDgzevWJcVpCF3alqTQpMydjYCaJPEob7868XZgIM34Xp8wN6TftmSZWgZz53%2FHQZYML2rwgSml6Ajq2eD92gxAV%2BiUuMYTPY9tRLiZLTuip0B70NSf5%2FeV8MYe7ToFAdQn9A7Jazpykf7GzOHnxiIQhAi4sIW%2BnkaOhwpyCqPNgr7MOcggyMw9c%2BbMqhO7Ciqq5G3ntlxv%2F1xZZLqaKhriIBuhM%2FK28OeLrRcXm2cdd8zxHLe54CSHY1JLHdoyMaR8y%2BVwSpoPnzMlF8jC03cNUZkaLW6BF0tqvBhmt43X3hn4c2IE%3D",
       "image_url": "https://i.ebayimg.com/images/g/lccAAeSwcXdqZVuU/s-l225.jpg",
       "color": "Mens T Shirt Banana Republic New No Tags Size Large Gray",
       "available_sizes": [
-        "L"
-      ]
-    },
-    {
-      "title": "Polo Ralph Lauren Men's Classic Fit Striped Cotton Crew Neck T-Shirt Khaki L",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 22.0,
-      "original_price": 130,
-      "discount_percent": 83.1,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/960249412709?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=itemdf93533c65:g:jX0AAeSwisNrCsCK",
-      "image_url": "https://i.ebayimg.com/images/g/jX0AAeSwisNrCsCK/s-l225.jpg",
-      "color": "Polo Ralph Lauren Men's Classic Fit Striped Cotton Crew Neck T-Shirt Khaki L",
-      "available_sizes": [
-        "S",
         "L"
       ]
     },
@@ -523,6 +395,22 @@
       ]
     },
     {
+      "title": "J.Crew Men's Large Vintage Jersey Short Sleeve Henley Natural Cream Relaxed NWT",
+      "brand": "J.Crew",
+      "tier": "A",
+      "price": 15.99,
+      "original_price": 90,
+      "discount_percent": 82.2,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/880169299070?_skw=J.Crew+men%27s+short&hash=itemccee2dac7e:g:gS0AAeSwFD1rDyhk",
+      "image_url": "https://i.ebayimg.com/images/g/gS0AAeSwFD1rDyhk/s-l225.jpg",
+      "color": "J.Crew Men's Large Vintage Jersey Short Sleeve Henley Natural Cream Relaxed NWT",
+      "available_sizes": [
+        "S",
+        "L"
+      ]
+    },
+    {
       "title": "J Crew Mens Jogger Pant Cotton Pockets Elastic Waist navy blue XXL",
       "brand": "J.Crew",
       "tier": "A",
@@ -535,22 +423,6 @@
       "color": "J Crew Mens Jogger Pant Cotton Pockets Elastic Waist navy blue XXL",
       "available_sizes": [
         "XXL"
-      ]
-    },
-    {
-      "title": "Banana Republic Men's Navy Blue 1/4 Zip Mock Neck Knit Sweatshirt Logo L",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 17.99,
-      "original_price": 95,
-      "discount_percent": 81.1,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/960213962934?_skw=Banana+Republic+men%27s+quarter+zip&hash=itemdf913650b6:g:lEQAAeSwt35q~ms4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mP5NAZb7Jin%2FyXyQSFIadncbCmb0RwtrehFRyDZI6BYsPdgsoS30ckp7nBsVfrG3XEXtRtoBJ0v4VTgs8MsLCB%2BR8iIHks8B8u0U046EHsaJBP541NDsIrFid9PD4ufwW4EyxZwrRxrGDXwe%2BZ4T1kHQfduGdMmw9SXF1jBXgPKFC5d%2FHRzV5S9mbEDepBpTXalOn2HjJqWlh6c3NfyGimK61soXZ%2BCOoDQ1VZiPT1Wj26E8rgx%2FR0j3apo%2F8Em3FsTYWMrUbLZH17oOj9MA77DP6ZuuIWCGUo63j6LTFBdw8ZZs%2BcIbSi2F7DvS0csiI%3D",
-      "image_url": "https://i.ebayimg.com/images/g/lEQAAeSwt35q~ms4/s-l225.jpg",
-      "color": "Banana Republic Men's Navy Blue 1/4 Zip Mock Neck Knit Sweatshirt Logo L",
-      "available_sizes": [
-        "S",
-        "L"
       ]
     },
     {
@@ -586,35 +458,34 @@
       ]
     },
     {
-      "title": "Banana Republic Men's Mid-weight Waffle Knit Crew Pullovers (HTR GREY, LARGE)NWT",
+      "title": "Banana Republic Men's Navy Blue 1/4 Zip Mock Neck Knit Sweatshirt Logo L",
       "brand": "Banana Republic",
       "tier": "?",
-      "price": 18.01,
+      "price": 17.99,
       "original_price": 95,
-      "discount_percent": 81.0,
+      "discount_percent": 81.1,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/364345816817?_skw=Banana+Republic+men%27s+sweater&hash=item54d4b3f6f1:g:YKEAAOSwZ6lkraFs",
-      "image_url": "https://i.ebayimg.com/images/g/YKEAAOSwZ6lkraFs/s-l225.jpg",
-      "color": "Banana Republic Men's Mid-weight Waffle Knit Crew Pullovers (HTR GREY, LARGE)NWT",
+      "url": "https://www.ebay.com/itm/960213962934?_skw=Banana+Republic+men%27s+sweatshirt&hash=itemdf913650b6:g:lEQAAeSwt35q~ms4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mP5NAZb7Jin%2FyXyQSFIadncbCmb0RwtrehFRyDZI6BYsPdgsoS30ckp7nBsVfrG3XEXtRtoBJ0v4VTgs8MsLCB%2BR8iIHks8B8u0U046EHsaJBP541NDsIrFid9PD4ufwWGCG%2FpQhgFSBvzMeQajBbxibc1oNibIH8E7QaXQcUcNlpD3lX3DcrkvNFi4zZCQa8HG%2BEznb4vcMxpplvHqUdIOB0J5BoBVHlef1RDkoPUYnlKKbr4CEFvA1gseNaR2sEnxFCqbOeMatinU9UY5cgk1%2F%2BQiy5OslzAAWYl8XqEnE6na0qke0UYSZCiJGSoAyI%3D",
+      "image_url": "https://i.ebayimg.com/images/g/lEQAAeSwt35q~ms4/s-l225.jpg",
+      "color": "Banana Republic Men's Navy Blue 1/4 Zip Mock Neck Knit Sweatshirt Logo L",
       "available_sizes": [
         "S",
         "L"
       ]
     },
     {
-      "title": "Polo Ralph Lauren Navy V-Neck Tee Men's L NWT",
+      "title": "Polo Ralph Lauren Pima Cotton Gray V-Neck Pullover Sweater Polo Pony XL",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
       "price": 25.0,
       "original_price": 130,
       "discount_percent": 80.8,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/880166891612?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=itemccee08f05c:g:3hsAAeSwGRlrDiq1",
-      "image_url": "https://i.ebayimg.com/images/g/3hsAAeSwGRlrDiq1/s-l225.jpg",
-      "color": "Polo Ralph Lauren Navy V-Neck Tee Men's L NWT",
+      "url": "https://www.ebay.com/itm/137980454218?_skw=Polo+Ralph+Lauren+men%27s+sweater&hash=item202046a54a:g:nAwAAeSwzXNrD7Wn",
+      "image_url": "https://i.ebayimg.com/images/g/nAwAAeSwzXNrD7Wn/s-l225.jpg",
+      "color": "Polo Ralph Lauren Pima Cotton Gray V-Neck Pullover Sweater Polo Pony XL",
       "available_sizes": [
-        "S",
-        "L"
+        "XL"
       ]
     },
     {
@@ -634,16 +505,47 @@
       ]
     },
     {
-      "title": "Polo Ralph Lauren Classic Fit Navy Blue Crew Neck Logo Cotton T-Shirt Men\u2019s L",
+      "title": "Polo Ralph Lauren Sleepwear Pants Mens M  Navy Lounge Joggers Pajama Bottoms",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
-      "price": 26.69,
+      "price": 25.5,
       "original_price": 130,
-      "discount_percent": 79.5,
+      "discount_percent": 80.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/168885080760?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=item275255d2b8:g:7PAAAeSwCO5rBi3J",
-      "image_url": "https://i.ebayimg.com/images/g/7PAAAeSwCO5rBi3J/s-l225.jpg",
-      "color": "Polo Ralph Lauren Classic Fit Navy Blue Crew Neck Logo Cotton T-Shirt Men\u2019s L",
+      "url": "https://www.ebay.com/itm/237221177421?_skw=Polo+Ralph+Lauren+men%27s+jogger&hash=item373b7be84d:g:2SMAAeSweQFrD4LU",
+      "image_url": "https://i.ebayimg.com/images/g/2SMAAeSweQFrD4LU/s-l225.jpg",
+      "color": "Polo Ralph Lauren Sleepwear Pants Mens M  Navy Lounge Joggers Pajama Bottoms",
+      "available_sizes": [
+        "M"
+      ]
+    },
+    {
+      "title": "Polo Ralph Lauren Men\u2019s Navy Graphic Logo Cotton Jersey Crew Neck Tee L",
+      "brand": "Polo Ralph Lauren",
+      "tier": "S",
+      "price": 25.59,
+      "original_price": 130,
+      "discount_percent": 80.3,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/168899298532?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=item27532ec4e4:g:CugAAeSwsTVrD43E",
+      "image_url": "https://i.ebayimg.com/images/g/CugAAeSwsTVrD43E/s-l225.jpg",
+      "color": "Polo Ralph Lauren Men\u2019s Navy Graphic Logo Cotton Jersey Crew Neck Tee L",
+      "available_sizes": [
+        "S",
+        "L"
+      ]
+    },
+    {
+      "title": "lululemon Men\u2019s L Gray Striped Crew Neck T-Shirt Lightweight Breathable Logo",
+      "brand": "Lululemon",
+      "tier": "?",
+      "price": 19.0,
+      "original_price": 95,
+      "discount_percent": 80.0,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/307311497074?_skw=Lululemon+men%27s+t-shirt&hash=item478d314f72:g:zZYAAeSwTh1rDlkN",
+      "image_url": "https://i.ebayimg.com/images/g/zZYAAeSwTh1rDlkN/s-l225.jpg",
+      "color": "lululemon Men\u2019s L Gray Striped Crew Neck T-Shirt Lightweight Breathable Logo",
       "available_sizes": [
         "S",
         "L"
@@ -679,22 +581,6 @@
       "available_sizes": [
         "S",
         "M"
-      ]
-    },
-    {
-      "title": "Banana Republic Men's Quarter Zip Pullover 1/4 Zip New Black Large",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 19.99,
-      "original_price": 95,
-      "discount_percent": 79.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/117551242819?_skw=Banana+Republic+men%27s+quarter+zip&hash=item1b5e999e43:g:dvEAAeSwKvZrDgAA",
-      "image_url": "https://i.ebayimg.com/images/g/dvEAAeSwKvZrDgAA/s-l225.jpg",
-      "color": "Banana Republic Men's Quarter Zip Pullover 1/4 Zip New Black Large",
-      "available_sizes": [
-        "S",
-        "L"
       ]
     },
     {
@@ -736,7 +622,7 @@
       "original_price": 95,
       "discount_percent": 79.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/206687414797?_skw=Banana+Republic+men%27s+t-shirt&hash=item301f87aa0d:g:Jj0AAeSwf79qWjPk&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m5XLMySA2XRhEsdxvk4MlIMhIuahXNiqQdq%2Bia2UrLfHnSlZzFa%2FYcfTvUUkctRGGAcesahxpeSOyEYiwOcqzX3atZdC5N2wpel61rbTcDNovIkyxQyh3Mj5hXJ6wlqzKet97BTlD4X6LI%2BnyHT8xngLwY7bNOJQmrhYMPK9UW3bc7MJaq%2FP9hXFYUduiqf3dnsx445CHixZaxXBf%2FmiFHUYzs%2BTaBfpAKHNxl14eZtWrRVG4yxihD1HK23DMNAU1C3kR6S%2FtpCNiWTa0aGdeAWgMmel%2FY%2BlbSF5NWCYLPVGKdJbbUXeCWDFcoRxaLNAs%3D",
+      "url": "https://www.ebay.com/itm/820345012934?_skw=Banana+Republic+men%27s+t-shirt&hash=itembf005f82c6:g:Jj0AAeSwf79qWjPk&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kOhSKPc%2FpC0HO%2F7QGT7US9hsZIXoAi%2F8gg0iKj%2F1pheJfku%2BMjkUlOkXlo4CLQlgz6FxrJNiuwbYwhsfJn%2FIW4ThxB0DptV50h%2BuQemALifcOWv3XsUpnTJSkPZcsZKw6zywoMp8tw7YCI8mRk4NgsRDHS0iMT4AsVA7XR524oLAVYQOVmtIRkwV%2F97cZLiAQzPgea8YjiHwazj%2ByXJ5OviFvmA7njzPNQQzcx%2FEypiEtIa1ZLr4N9dqfOIHREcCWLKAnym38fqZXgeAmX4vC%2BtyQZwRxV2Q18w7kYN7sU3rSX3PJUw%2BeQW%2BhSJcbLU6I%3D",
       "image_url": "https://i.ebayimg.com/images/g/Jj0AAeSwf79qWjPk/s-l225.jpg",
       "color": "NWT Banana Republic Men's M Luxe Touch T-Shirt Navy Blue 100% Cotton",
       "available_sizes": [
@@ -777,22 +663,6 @@
       ]
     },
     {
-      "title": "Banana Republic Men's Ivory 1/4 Zip Mock Neck Cotton Sweatshirt, Size M",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 20.0,
-      "original_price": 95,
-      "discount_percent": 78.9,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/377691151890?_skw=Banana+Republic+men%27s+sweatshirt&hash=item57f0259e12:g:cc8AAeSw3b9rDh~w",
-      "image_url": "https://i.ebayimg.com/images/g/cc8AAeSw3b9rDh~w/s-l225.jpg",
-      "color": "Banana Republic Men's Ivory 1/4 Zip Mock Neck Cotton Sweatshirt, Size M",
-      "available_sizes": [
-        "S",
-        "M"
-      ]
-    },
-    {
       "title": "Barbour Men's Kinson Gingham Short Sleeve Shirt Navy Multi Large",
       "brand": "Barbour",
       "tier": "S",
@@ -820,24 +690,8 @@
       "image_url": "https://i.ebayimg.com/images/g/rgYAAOSwvoZkq53u/s-l225.jpg",
       "color": "Barbour Men's Essential Jersey Jogger MTR0646NY91-Navy Size XXL",
       "available_sizes": [
-        "XXL",
-        "S"
-      ]
-    },
-    {
-      "title": "NEW WITH TAGS Men\u2019s Vineyard Vines Black T-Shirt Medium Pocket Colored Shirt",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 24.99,
-      "original_price": 115,
-      "discount_percent": 78.3,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/175834425005?_skw=Vineyard+Vines+men%27s+t-shirt&hash=item28f08c66ad:g:0BEAAOSwsNRkwCMp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lhdmkPXKKcaBt%2Bf7qy2ifuN0vXSLxqLnP%2BSOq4I4UJ1tI1YSblqPGrlTlsAi0edRlvCl3c1lVTT4QLmWOxCTvN5ped7RK6BU7wovHr7RX248DTvOrjJnH7ZWNRjvPhvWchivf21tBj2gdsXu19qJ%2FkTL2aQyw3L3z%2FFPCjgXHHb7Lhl4kSGA6UfDF4eEk1IPsC8EQ5G0iQZVlnWjmgYlj8cTzm0ytk%2F8PfEp8jgIq6EQl6uGjXyAgVX02I9X7KAvTQDs%2BcF4Fm9YUjw3vsV3wwaKdCAj2KAH4Aw6pZBJXFjinzdOVwBVh%2Bt5eIdAi0DkQ%3D",
-      "image_url": "https://i.ebayimg.com/images/g/0BEAAOSwsNRkwCMp/s-l225.jpg",
-      "color": "NEW WITH TAGS Men\u2019s Vineyard Vines Black T-Shirt Medium Pocket Colored Shirt",
-      "available_sizes": [
         "S",
-        "M"
+        "XXL"
       ]
     },
     {
@@ -857,18 +711,20 @@
       ]
     },
     {
-      "title": "Brooks Brothers Stretch Mens XL Black Merino Wool V Neck Sweater Hong Kong",
-      "brand": "Brooks Brothers",
+      "title": "Navy Printed Shirt  \u2013 Standard Fit",
+      "brand": "Bills Khakis",
       "tier": "A",
-      "price": 26.24,
-      "original_price": 120,
+      "price": 50.0,
+      "original_price": 228.0,
       "discount_percent": 78.1,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/377677010099?_skw=Brooks+Brothers+men%27s+sweater&hash=item57ef4dd4b3:g:06AAAeSw5z9rB1M5",
-      "image_url": "https://i.ebayimg.com/images/g/06AAAeSw5z9rB1M5/s-l225.jpg",
-      "color": "Brooks Brothers Stretch Mens XL Black Merino Wool V Neck Sweater Hong Kong",
+      "source": "Bills Khakis",
+      "url": "https://billskhakis.com/products/standard-fit-navy-print-shirt",
+      "image_url": "https://cdn.shopify.com/s/files/1/0159/3242/4246/files/navyprint.jpg?v=1715891421",
+      "color": "Navy",
       "available_sizes": [
-        "XL"
+        "L",
+        "XL",
+        "XXL"
       ]
     },
     {
@@ -895,7 +751,7 @@
       "original_price": 95,
       "discount_percent": 77.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/900047251585?_skw=Banana+Republic+men%27s+t-shirt&hash=itemd18eff2881:g:0KkAAeSw7Vdq4hvn&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lqy0Yc5VCEuJNSgysaqQ%2FIWOr2q7w6vmGikx%2F7aKwWFPmg8Bc0UY8rEItoGDdt2zawno1ESjAH4uhlZtxoUcIfLJwJsZFU04AXrk94chXuk9rDfEWpUsk%2BW4HZ6e0qXcgOmObG0dQ0Al%2Fwrad%2BUM%2BEyXyKHG1mvTofDP3XW0Vqi5BCOmkj7HxSNX9oYM67T3P3SVLvjm5mx6NA8R%2FUPwv%2FSiVz76vISxA7rkTFs0Yu4UrTbChwlaJ5h7rJyyrnqX8n9otfgu33Sp8sdynoprT%2F3iEW5GrOL75CtlvVGakmJMnlmyCgTosOOkkooKMcx%2B8%3D",
+      "url": "https://www.ebay.com/itm/900047251585?_skw=Banana+Republic+men%27s+t-shirt&hash=itemd18eff2881:g:0KkAAeSw7Vdq4hvn&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lqy0Yc5VCEuJNSgysaqQ%2FIWOr2q7w6vmGikx%2F7aKwWFPmg8Bc0UY8rEItoGDdt2zawno1ESjAH4uhlZtxoUcIfLJwJsZFU04AXrk94chXuk9rDfEWpUsk%2BW4HZ6e0qXcgDXB8Lq7%2FeAYLdlSEjUVIM7nycn%2FYx5EbNVKhAUNSMXIZeUE16gniB%2BDJNSerzRnMw0z04jFNRLoO6ZBPBBfYeeVRSlDhlD8M16w8TwfJWHUE%2BLb10xwhIu%2BOdJahIag%2F3tppdXhGMgKC34%2FI4V2R1jCi5cgkRi5aI4EutnXNTpT%2FuhCKTz9xrKLqW1pUHHZ4%3D",
       "image_url": "https://i.ebayimg.com/images/g/0KkAAeSw7Vdq4hvn/s-l225.jpg",
       "color": "NWT Banana Republic Men's Heavyweight Crew Neck T-Shirt Heather Grey Size L $45",
       "available_sizes": [
@@ -904,18 +760,19 @@
       ]
     },
     {
-      "title": "J Crew Sweater Mens Medium Navy Blue Cotton Crewneck Long Sleeve Knit Pullover",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 19.99,
-      "original_price": 90,
+      "title": "NWT Vineyard Vines Men's Large Black Good Vibes short sleeve T-shirt",
+      "brand": "Vineyard Vines",
+      "tier": "S",
+      "price": 25.5,
+      "original_price": 115,
       "discount_percent": 77.8,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/840177617297?_skw=J.Crew+men%27s+sweater&hash=itemc39e7d0991:g:hY4AAeSwjjRrDPLq",
-      "image_url": "https://i.ebayimg.com/images/g/hY4AAeSwjjRrDPLq/s-l225.jpg",
-      "color": "J Crew Sweater Mens Medium Navy Blue Cotton Crewneck Long Sleeve Knit Pullover",
+      "url": "https://www.ebay.com/itm/287742382696?_skw=Vineyard+Vines+men%27s+short&hash=item42fec85268:g:x6gAAeSw4t5q~4oM",
+      "image_url": "https://i.ebayimg.com/images/g/x6gAAeSw4t5q~4oM/s-l225.jpg",
+      "color": "NWT Vineyard Vines Men's Large Black Good Vibes short sleeve T-shirt",
       "available_sizes": [
-        "M"
+        "S",
+        "L"
       ]
     },
     {
@@ -926,9 +783,25 @@
       "original_price": 90,
       "discount_percent": 77.8,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/307292522966?_skw=J.Crew+men%27s+t-shirt&hash=item478c0fc9d6:g:kJwAAeSwzI5rAKDj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kwLCv1oko21EBXsWUyNH0jGlp8%2Bbnr6donss%2BXePIGjx2U4F27BIVwHUkHAAdWGUtvpkYBrauwuxngqdbdVj9QTIaECPj2I8YKll%2B6f7GZq9MvF3109RPDDl1kWcwrurWuYqxet9wBATW51fgKlVxGgtM%2FdNJQx%2F6RmNMtXq%2BZ5DcS8y%2F0foUWYjRYtcJFAGkk9e61dAxcYhtgjgYoVVTLrZhRYKvIl%2Buc%2BhdN1qPDaAneAtSNGUxteVC5MltVSEnwwxRR5o2DKBeCU7otCPpT%2BJY7rSbDIQE0SlClyFTopQ%3D%3D",
+      "url": "https://www.ebay.com/itm/307292522966?_skw=J.Crew+men%27s+t-shirt&hash=item478c0fc9d6:g:kJwAAeSwzI5rAKDj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kwLCv1oko21EBXsWUyNH0jGlp8%2Bbnr6donss%2BXePIGjx2U4F27BIVwHUkHAAdWGUtvpkYBrauwuxngqdbdVj9QTIaECPj2I8YKll%2B6f7GZq9MvF3109RPDDl1kWcwrurVxTIDWEA3fhICD5CE26ssg37hBIydhNqG0VGTxdopmpf%2Byi80g90fbNLnnwkahbd7IzDWB%2FwQEm%2FmN6dJG3%2FK45cP3LZTySoqZ%2BspJZCyU1Qht6XhMvxrXrBH%2FqOohobZjbKTlhu21rBTlBnT5UbdkDAius0x%2BRSUtz2KuTJ3CBQ%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/kJwAAeSwzI5rAKDj/s-l225.jpg",
       "color": "J. Crew CI156 Men's Broken in Tshirt Navy Blue size Large NWT",
+      "available_sizes": [
+        "S",
+        "L"
+      ]
+    },
+    {
+      "title": "New J Crew Factory Men T-shirt Graphics Navy Short Sleeve Crew Neck Cotton S L",
+      "brand": "J.Crew",
+      "tier": "A",
+      "price": 19.99,
+      "original_price": 90,
+      "discount_percent": 77.8,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/135667945667?_skw=J.Crew+men%27s+t-shirt&hash=item1f967090c3:g:DAkAAOSw3Lpny3Yt",
+      "image_url": "https://i.ebayimg.com/images/g/DAkAAOSw3Lpny3Yt/s-l225.jpg",
+      "color": "New J Crew Factory Men T-shirt Graphics Navy Short Sleeve Crew Neck Cotton S L",
       "available_sizes": [
         "S",
         "L"
@@ -974,7 +847,7 @@
       "original_price": 120,
       "discount_percent": 77.1,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/860159085356?_skw=Brooks+Brothers+men%27s+short&hash=itemc8457a0b2c:g:3IAAAeSwaSVq1lpP&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kSCK5Cz3PTITf5hmn5kerekel0AkHqf2rfeJgxOHCAdj8N5xT5MWEgiEUbQihx71NJYCpCyLAWjV20EHO7B3j7Bi2%2BjGbWIe0krZRRokKNnUhD0zS6UB5tVs%2ByltdfDkvw2e04XbSfiqZXajqO0Ufx9xUXyHh7glq87oIzCf5MojE44Xu98HxbrZA5gyiCSNRzFQiMGSUDzHWrpwpxSLBwsiTdOENz1Muh8NgWx23ssmFo3T6yRtsYcbLNhXMH8lJzzPd0OEa0MhFJaOmXEdxS5OGLPzRqr2rPs0xP%2F2gTkrRn2WFY9nqZq%2BHeQJNpRnE%3D",
+      "url": "https://www.ebay.com/itm/860159085356?_skw=Brooks+Brothers+men%27s+short&hash=itemc8457a0b2c:g:3IAAAeSwaSVq1lpP&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kSCK5Cz3PTITf5hmn5kerekel0AkHqf2rfeJgxOHCAdj8N5xT5MWEgiEUbQihx71NJYCpCyLAWjV20EHO7B3j7Bi2%2BjGbWIe0krZRRokKNnUhD0zS6UB5tVs%2ByltdfDksJ3tPH0KNhShmyy0m296uxOdBmGL0sp1I0jcAqxdVzoAgqTeo9HBLR1MRbltngm49Ks0zxER9PtmCLUQ%2FxB3N3W7rqkjY7vc%2BO%2FokDm8LnlEfSQcvl%2BG2rMOMQpsUE9jjoQazX8t8P9WGftNwOgXUScOKAr028oEcymWFk%2FYUMs3zbFqAOjohWi81tOZK1HOw%3D",
       "image_url": "https://i.ebayimg.com/images/g/3IAAAeSwaSVq1lpP/s-l225.jpg",
       "color": "Brooks Brothers The Friday Short Mens Large Grey Elastic Waist 100218941 NWT",
       "available_sizes": [
@@ -982,18 +855,33 @@
       ]
     },
     {
-      "title": "Polo Ralph Lauren Quarter Zip Spring Navy Pullover Sweater Men's Large ",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 29.99,
-      "original_price": 130,
-      "discount_percent": 76.9,
+      "title": "\u26a1\ufe0fBanana Republic Men's Tech Jogger, Black (X-Large)",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 21.87,
+      "original_price": 95,
+      "discount_percent": 77.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/198737249694?_skw=Polo+Ralph+Lauren+men%27s+quarter+zip&hash=item2e45a9c59e:g:7qYAAeSwVcJq2mL9",
-      "image_url": "https://i.ebayimg.com/images/g/7qYAAeSwVcJq2mL9/s-l225.jpg",
-      "color": "Polo Ralph Lauren Quarter Zip Spring Navy Pullover Sweater Men's Large ",
+      "url": "https://www.ebay.com/itm/256200745002?_skw=Banana+Republic+men%27s+jogger&hash=item3ba6c1202a:g:EAAAAOSwjKBk7oxt",
+      "image_url": "https://i.ebayimg.com/images/g/EAAAAOSwjKBk7oxt/s-l225.jpg",
+      "color": "\u26a1\ufe0fBanana Republic Men's Tech Jogger, Black (X-Large)",
       "available_sizes": [
         "S",
+        "L"
+      ]
+    },
+    {
+      "title": "Lululemon Shirt Mens Large Gray Fundamental Oversized T Pocket Tee Crew Neck New",
+      "brand": "Lululemon",
+      "tier": "?",
+      "price": 21.99,
+      "original_price": 95,
+      "discount_percent": 76.9,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/267859336400?_skw=Lululemon+men%27s+t-shirt&hash=item3e5da91cd0:g:C6oAAeSwe3trDgwQ",
+      "image_url": "https://i.ebayimg.com/images/g/C6oAAeSwe3trDgwQ/s-l225.jpg",
+      "color": "Lululemon Shirt Mens Large Gray Fundamental Oversized T Pocket Tee Crew Neck New",
+      "available_sizes": [
         "L"
       ]
     },
@@ -1014,21 +902,6 @@
       ]
     },
     {
-      "title": "Lululemon short sleeve polo shirt gray size large",
-      "brand": "Lululemon",
-      "tier": "?",
-      "price": 22.0,
-      "original_price": 95,
-      "discount_percent": 76.8,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/257879858155?_skw=Lululemon+men%27s+t-shirt&hash=item3c0ad65beb:g:q50AAeSwjjRrDjf1",
-      "image_url": "https://i.ebayimg.com/images/g/q50AAeSwjjRrDjf1/s-l225.jpg",
-      "color": "Lululemon short sleeve polo shirt gray size large",
-      "available_sizes": [
-        "L"
-      ]
-    },
-    {
       "title": "Banana Republic Men\u2019s Luxe Yarn V-Neck Sweater Black Large NWT",
       "brand": "Banana Republic",
       "tier": "?",
@@ -1036,7 +909,7 @@
       "original_price": 95,
       "discount_percent": 76.8,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/840138792015?_skw=Banana+Republic+men%27s+sweater&hash=itemc39c2c9c4f:g:5gYAAeSwr-Bq~Ivz&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nNJpCitys%2FxgJUgB2hZPd3x4lhaVp3hY0%2BfQaX6xZovNClF98EKLJ2oFf8iYJP8TTdy%2FF3NhCdJ68L0O81l%2BhzIUDnD%2BXortxcNzMM6Qrxorfm--YjBA3f2C1YEMTtsga7MUdNFyYpCoz9EL3r6OO0l95v6yQ%2FOnlyz4tabX6p9EJ5Ann2gW8E8ESA1lRWneT4JwFLNWikGLnzuF%2FS4WwqE2Jzdsk%2BFsxmGcWbZ22i%2FjOMXESWxp0iFZJn%2BkxcdCTYUZvJkW66cVyaLx3fUZ3Eegf%2BqKfUxYJlX9EgukRRq57YFc2aRg3w4oekeoXyrPw%3D",
+      "url": "https://www.ebay.com/itm/840138792015?_skw=Banana+Republic+men%27s+sweater&hash=itemc39c2c9c4f:g:5gYAAeSwr-Bq~Ivz&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nNJpCitys%2FxgJUgB2hZPd3x4lhaVp3hY0%2BfQaX6xZovNClF98EKLJ2oFf8iYJP8TTdy%2FF3NhCdJ68L0O81l%2BhzIUDnD%2BXortxcNzMM6Qrxorfm--YjBA3f2C1YEMTtsgbvkN9Cv8vpZBV4sNNyGS9U0%2BeQP2ey6e8izzb3DaN107B%2BMVx3F0wrdooT3kRvjGBk9CJWje5cKsszt15HlLhLAl1RYqTvV%2FAB2PWFubb8%2FoSqNdUKJL99Hx5jrpnZo%2BsUGj31tBpXjEc8U8RmwY0VxYYjJRFWEDmZQ93qHo0PVLpYpgb4UUx5Loud%2BKY4ubs%3D",
       "image_url": "https://i.ebayimg.com/images/g/5gYAAeSwr-Bq~Ivz/s-l225.jpg",
       "color": "Banana Republic Men\u2019s Luxe Yarn V-Neck Sweater Black Large NWT",
       "available_sizes": [
@@ -1052,7 +925,7 @@
       "original_price": 120,
       "discount_percent": 76.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/287342098777?_skw=Brooks+Brothers+men%27s+sweatshirt&hash=item42e6ec7959:g:SYIAAeSwHpNqDUMp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nMB2jrYXLsoMO2PzV9v710xZuAOzxh4RYDQXLNDo%2BW7md55aOG1Xpv4ms%2FrGHqzcGVO4kCHmJ2UHKKTnPE9PkV1nN1UZnG93cERvNX3oD82kowBQflrpjPtThlWxYpkZiDL5B%2FP%2BAHxkMzSddHhKp6OZVM%2BM3Nfim%2FazD5IAcIzIER6zZujMFV2mCpbZ%2B6%2F1PE%2FeUEh1NQld5%2Bg%2BxAWQK29BNtxK6uOJ8nr%2FsS85u8OHa3c62yVTaqhJEl1VSdYUaSearbHxfYvF3m60RX%2Bes1EYWxMxs6ILmqKXFrAiHZZ8GJNST48f6aLUgbqDZE4dc%3D",
+      "url": "https://www.ebay.com/itm/287342098777?_skw=Brooks+Brothers+men%27s+sweatshirt&hash=item42e6ec7959:g:SYIAAeSwHpNqDUMp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nMB2jrYXLsoMO2PzV9v710xZuAOzxh4RYDQXLNDo%2BW7md55aOG1Xpv4ms%2FrGHqzcGVO4kCHmJ2UHKKTnPE9PkV1nN1UZnG93cERvNX3oD82kowBQflrpjPtThlWxYpkZiu6UUjlUTLsjfSdSr6JBTE5dt%2Fsu08ZM0PiKzZrAiyzqFnWvKrffPy%2Bnd5yQQ0bfF3TcEqwkkmnWsu72LekVtsOqM91kFxxrhoTYbNlxWq8OemeAZ6%2BYgj6NTOI8SPfXclSLyQEckZvgmKA2J6r2MPVyevG8oFQ2vOtUW%2FOYX%2FJKKx2vOgwolFkWUzikvzRkQ%3D",
       "image_url": "https://i.ebayimg.com/images/g/SYIAAeSwHpNqDUMp/s-l225.jpg",
       "color": "Brooks Brothers Sweatshirt Mens XL Grey Blue Quarter Zip Mock Neck Pullover NWOT",
       "available_sizes": [
@@ -1067,28 +940,12 @@
       "original_price": 115,
       "discount_percent": 76.5,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/820236705684?_skw=Vineyard+Vines+men%27s+t-shirt&hash=itembef9eadf94:g:2~MAAeSwXKFqzt4F&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n9Ijv%2BMQG2CFv%2F65aE3wXekfMSTddoTTwo6%2BXOoGjPYBS%2FVQ6U9yfDLUe6Y1lM%2BzY7klj%2BL3uCDCciSam5v2F1xTWY86XPLTYTiKgarJbNpWyVuqGhaL5J1G9bbOxSriGnNNciD%2BTQ7eWwdTtyxY9yKqGxQYaNH1oBqg9uZDWBM04QTAXDvY6IUzKcJpNDSFtlcvpCCYDNww2K3SmxGBAsF36EiK6Kx1E9k7teMm9bYrWWvXY8SyYItLqw40C%2FT78%2FXD2ekuNXSf9nGQT8sdnzxPcL7vMYRhmFJMqkT8lvWIIR04%2FxoiZ3nzFvSnbhepo%3D",
+      "url": "https://www.ebay.com/itm/820236705684?_skw=Vineyard+Vines+men%27s+t-shirt&hash=itembef9eadf94:g:2~MAAeSwXKFqzt4F&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n9Ijv%2BMQG2CFv%2F65aE3wXekfMSTddoTTwo6%2BXOoGjPYBS%2FVQ6U9yfDLUe6Y1lM%2BzY7klj%2BL3uCDCciSam5v2F1xTWY86XPLTYTiKgarJbNpWyVuqGhaL5J1G9bbOxSriHTbtspqcyqCBmapOamLHkO%2F5RdMkbDJiR%2F3akkORL%2FFRjEqucvX4uX8%2Fw%2BRi8AqMYX7ZkzorxxZNG6rs4sw7u4uQ7zOFY75yXJt36hZNCFG2Q4LZyJD5QYfEZhtsxDqp%2BfCwa%2FV9VPIn61Z6YE56pSfl2aZIkZztzMMqQl0k3H8swgNLDGRauKMD2QWWoZQMQ%3D",
       "image_url": "https://i.ebayimg.com/images/g/2~MAAeSwXKFqzt4F/s-l225.jpg",
       "color": "Vineyard Vines Men\u2019s Large Grey Shirt Football Whale Pocket T-Shirt- BRAND NEW",
       "available_sizes": [
         "S",
         "L"
-      ]
-    },
-    {
-      "title": "Polo Ralph Lauren Men's XL Khaki Tan Crew Neck T-Shirt NWT",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 31.49,
-      "original_price": 130,
-      "discount_percent": 75.8,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/307309588527?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=item478d14302f:g:ZxYAAeSwWMxrDQTI",
-      "image_url": "https://i.ebayimg.com/images/g/ZxYAAeSwWMxrDQTI/s-l225.jpg",
-      "color": "Polo Ralph Lauren Men's XL Khaki Tan Crew Neck T-Shirt NWT",
-      "available_sizes": [
-        "S",
-        "XL"
       ]
     },
     {
@@ -1123,18 +980,19 @@
       ]
     },
     {
-      "title": "NWT Brooks Brothers Mens T Shirt Gray M Henry Gifts Graphic Knit 100% Cotton",
-      "brand": "Brooks Brothers",
-      "tier": "A",
-      "price": 29.99,
-      "original_price": 120,
-      "discount_percent": 75.0,
+      "title": "NWT Banana Republic Soft-Wash Tee Men's XL Black Cotton Knit Crew Neck T-Shirt",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 23.99,
+      "original_price": 95,
+      "discount_percent": 74.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/297823702731?_skw=Brooks+Brothers+men%27s+t-shirt&hash=item4557ad0ecb:g:0zsAAeSwfCJpNK5g&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lH%2BvnRJeNsYRfZ1tHMRVfEICxhFRbekTPNIFka5Cfvmhblpv%2B%2FKHObCAZ0MOvq7dKiR5Qym%2BhiRkdakaWayV4HfW1dZBoqwAx0u%2FGsJRr6AvqPWK6TzPjdiYelp1GXtxiZDurkN0YTpw%2FhlrxfngOVF0uza8%2FRqGZtjUbWcltx%2Bnq9%2FHSqUgOaiOuOR0%2B%2FuIQnmJJ5o21KKm7PgAGUtONhO8FVs%2BhmGTEpnqbqol3uA1N%2FpyECDGjJBE4vL4SVMPUt7Dn8vEorIcmOMtsbs43rTPFqHE%2FO%2FhvACkrAMDHkB8K4pkJbvrbyFBLXcYMYefY%3D",
-      "image_url": "https://i.ebayimg.com/images/g/0zsAAeSwfCJpNK5g/s-l225.jpg",
-      "color": "NWT Brooks Brothers Mens T Shirt Gray M Henry Gifts Graphic Knit 100% Cotton",
+      "url": "https://www.ebay.com/itm/168898816825?_skw=Banana+Republic+men%27s+t-shirt&hash=item2753276b39:g:KkAAAeSwh7hrDzhJ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kt2tx95w7IUQ%2FZt1R9fDPpAe7DcX5h1SVQJhgAIVFtqHQht2oDwqZhH4sdCoqhPCclgIgSs4ilcgbbMreI4l20olXeeu28EtRUVRBHt13Noy3xubM3lmUCIUW4tiC3fsq7Q%2BvirlBX0lMh2EdJP2aGwVycVixUB3gl9frJnK%2Beb63fXV7SFLzpH1he%2BCq7VuQAJaHc48LNK7AtLKH8%2BQDToSN48y2euu5xrfka660N3bJLRYERNZYehUbjGhcPDLFt1x1UMfCK6nxD%2BuQIO39XPzXA1pXl%2BWwVvrwPh1ttGntAzYmIuy8R5nvrRsMV2uo%3D",
+      "image_url": "https://i.ebayimg.com/images/g/KkAAAeSwh7hrDzhJ/s-l225.jpg",
+      "color": "NWT Banana Republic Soft-Wash Tee Men's XL Black Cotton Knit Crew Neck T-Shirt",
       "available_sizes": [
-        "M"
+        "S",
+        "XL"
       ]
     },
     {
@@ -1193,10 +1051,26 @@
       "original_price": 230,
       "discount_percent": 73.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/366810484066?_skw=Barbour+men%27s+t-shirt&hash=item55679bcd62:g:OvEAAeSwIPdq-Nge&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lmL9ct1kU%2FQHo7MRgTXn4VOqZnNi5%2FO%2Fjq%2BrwEoXtgKTnWGH6lp%2BqORV98SHVknNgCx1WeiqHR96XrXXOenFapeBtcJVxwqcoK0vCQQDg%2Be4K6il6wuNKn8BYm3EkFfS8SGUYTmhDb2rN1Bc547VrnClmw%2Fp3cF5H2yVxYuYaAfQWqIBkR%2BQOL6FLLpMxU7eDLJrimvCQOoSgOepbppiXIvob3hjVyNGJ6EhXu8ZFWBfBiNvG0%2F79uN6shI6DEBuhRqYNfLFm1HFoqnlc3%2FuvSIBLmaigLiOSUVOdpxT3T8w%3D%3D",
+      "url": "https://www.ebay.com/itm/366810484066?_skw=Barbour+men%27s+t-shirt&hash=item55679bcd62:g:OvEAAeSwIPdq-Nge&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lmL9ct1kU%2FQHo7MRgTXn4VOqZnNi5%2FO%2Fjq%2BrwEoXtgKTnWGH6lp%2BqORV98SHVknNgCx1WeiqHR96XrXXOenFapeBtcJVxwqcoK0vCQQDg%2Be4K6il6wuNKn8BYm3EkFfS%2FM%2Bh1NRS2G08AoDH083P9HZ6qYmYU9OVHQSuA%2FhoUYTQ09E7Tz9WXLwaWMl1eY8JdyM43TnQ6cZ4gacc6hw7A00cyH11G3yOxg0UOCZq67lbDJyWNB4ICuwjJNV2UbUfN6tJDIYECJomKm105clJ%2BkPKx5t9R4G1OAyE5BUVwPUQ%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/OvEAAeSwIPdq-Nge/s-l225.jpg",
       "color": "Barbour Mens Long Sleeve Waffle Knit Henley Shirt Navy Blue Size M NWT Thermal ",
       "available_sizes": [
+        "M"
+      ]
+    },
+    {
+      "title": "Vineyard Vines Men's 7\" Surfside Pull-On Shorts Light Khaki/ White Beach M",
+      "brand": "Vineyard Vines",
+      "tier": "S",
+      "price": 29.99,
+      "original_price": 115,
+      "discount_percent": 73.9,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/128164940698?_skw=Vineyard+Vines+men%27s+chino&hash=item1dd739cb9a:g:msAAAeSwhcFq6gU8",
+      "image_url": "https://i.ebayimg.com/images/g/msAAAeSwhcFq6gU8/s-l225.jpg",
+      "color": "Vineyard Vines Men's 7\" Surfside Pull-On Shorts Light Khaki/ White Beach M",
+      "available_sizes": [
+        "S",
         "M"
       ]
     },
@@ -1217,33 +1091,18 @@
       ]
     },
     {
-      "title": "Vineyard Vines Men's 7\" Surfside Pull-On Shorts Light Khaki/ White Beach M",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 29.99,
-      "original_price": 115,
-      "discount_percent": 73.9,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/128164940698?_skw=Vineyard+Vines+men%27s+short&hash=item1dd739cb9a:g:msAAAeSwhcFq6gU8",
-      "image_url": "https://i.ebayimg.com/images/g/msAAAeSwhcFq6gU8/s-l225.jpg",
-      "color": "Vineyard Vines Men's 7\" Surfside Pull-On Shorts Light Khaki/ White Beach M",
-      "available_sizes": [
-        "S",
-        "M"
-      ]
-    },
-    {
-      "title": "NEW Lululemon City Sweat Hoodie Mens Medium Black Performance Sweatshirt Gym ..",
+      "title": "lululemon Men\u2019s Bowline beige Athletic Shorts Size M",
       "brand": "Lululemon",
       "tier": "?",
-      "price": 24.88,
+      "price": 25.0,
       "original_price": 95,
-      "discount_percent": 73.8,
+      "discount_percent": 73.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/287472824109?_skw=Lululemon+men%27s+sweatshirt&hash=item42eeb72f2d:g:eWIAAeSwQw5qUclX&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m94UqKFDrzeuv%2FpTJufBFZrvvatxD6CJTEumx1EDZX4mLHDcUraCZTJjhdobOnCgqbbE0m3ZGys3UtsVXzFArrPlZJS7JQOt%2Buoo5sMcleRd1l4sZ3xGHBEMYCX28e7y4uNVfU4YSzx1VqqKmvbzi0Kavz3xmEhPSeGqVZa87%2FO1s6qCnZR%2BVQ%2F0DRMcTrlAdx3r174L7gfIrk1xDPEPMM347R5c2K%2B80mL2GO3kW3Pi%2FN5ARV0leNogTN2Ghdy6MbnvcVTYXi6JgmuU6mrDkqtlFR6YR7793nUZkhGCUIXhPkqqZLGOkJJeWfhHKnUdU%3D",
-      "image_url": "https://i.ebayimg.com/images/g/eWIAAeSwQw5qUclX/s-l225.jpg",
-      "color": "NEW Lululemon City Sweat Hoodie Mens Medium Black Performance Sweatshirt Gym ..",
+      "url": "https://www.ebay.com/itm/137979090441?_skw=Lululemon+men%27s+short&hash=item202031d609:g:OW8AAeSwB9NrDxQW",
+      "image_url": "https://i.ebayimg.com/images/g/OW8AAeSwB9NrDxQW/s-l225.jpg",
+      "color": "lululemon Men\u2019s Bowline beige Athletic Shorts Size M",
       "available_sizes": [
+        "S",
         "M"
       ]
     },
@@ -1279,6 +1138,37 @@
       ]
     },
     {
+      "title": "Banana Republic Men's waffle Quarter zip pullover sweater black size-M",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 24.99,
+      "original_price": 95,
+      "discount_percent": 73.7,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/137910631219?_skw=Banana+Republic+men%27s+sweater&hash=item201c1d3b33:g:mCEAAeSwQVRpoQTO",
+      "image_url": "https://i.ebayimg.com/images/g/mCEAAeSwQVRpoQTO/s-l225.jpg",
+      "color": "Banana Republic Men's waffle Quarter zip pullover sweater black size-M",
+      "available_sizes": [
+        "S",
+        "M"
+      ]
+    },
+    {
+      "title": "Banana Republic Core Temp Quarter Zip Sweater Men M Dark Gray Mock Neck Pullover",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 24.99,
+      "original_price": 95,
+      "discount_percent": 73.7,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/237100571280?_skw=Banana+Republic+men%27s+quarter+zip&hash=item37344b9a90:g:Yg8AAeSwF79qvnSZ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nOlx40PJQIfkiyhYL%2FVPPDIHMIWY9giHn3%2Fn9DQ5%2FYs7WRqbniIZxMvAEsfpzoDb%2FFZzi6195MNSnTs94fLWfmN7NzCusZIf5OgMnBIIkfKomhwBDb8DEOO9fgnL0t%2Bu8sayjGVS03kjZRcdX9hJDmS2%2FcLXnczCLBUVgocjYsa8sNGE9%2Bzy083ol8NBtuHt2myxEcSCDVGhYWzdr8mArGq8FuF%2FOJfCubwSuUAVahQvxfJT6W%2BsXc3XX3RvJwfrukr5MoAjgE5xAD1W4goQskAkNu4MWc5dt2vOy6TmXQb9zG%2B%2BH14J8bGkwDcMCR9Gk%3D",
+      "image_url": "https://i.ebayimg.com/images/g/Yg8AAeSwF79qvnSZ/s-l225.jpg",
+      "color": "Banana Republic Core Temp Quarter Zip Sweater Men M Dark Gray Mock Neck Pullover",
+      "available_sizes": [
+        "M"
+      ]
+    },
+    {
       "title": "Banana Republic Eco Sweater Quarter Zip Adult Medium Black NWT",
       "brand": "Banana Republic",
       "tier": "?",
@@ -1286,7 +1176,7 @@
       "original_price": 95,
       "discount_percent": 73.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/398444386621?_skw=Banana+Republic+men%27s+quarter+zip&hash=item5cc522d93d:g:1ikAAeSwFRlqvAJa&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lwYIbLaXOqP%2Bpm8xh45WBtmh73U1%2BpPch%2BpspnVphb7aPglzIcc3wN9s5Da%2Bsr%2Bb13hmYF4%2BP1txQZ%2Btz%2BIknNHmYY7%2BT%2BFIZ2SU4G2vgDsCOMYevhid%2F2kYY2ZFP2ziVM7SMF746h67PObXQq3WJ3YhKMiDYh4Z0i6Fl4AoaFalfV0hccciD5FzpZK6Qh63Lm%2BTKk3k3zFnIKCJX52tZrIyC5D8NjNUwn1jnNG8H2qbVrQ523Y0sPKPmQGHijbBiz97DNsg5RYClqeBZnNmUIAfUVgA%2F12pkZ%2ByCxn0Pt%2BeTPLYz1jl6E5Ex%2Bv0g9Rck%3D",
+      "url": "https://www.ebay.com/itm/398444386621?_skw=Banana+Republic+men%27s+quarter+zip&hash=item5cc522d93d:g:1ikAAeSwFRlqvAJa&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lwYIbLaXOqP%2Bpm8xh45WBtmh73U1%2BpPch%2BpspnVphb7aPglzIcc3wN9s5Da%2Bsr%2Bb13hmYF4%2BP1txQZ%2Btz%2BIknNHmYY7%2BT%2BFIZ2SU4G2vgDsCOMYevhid%2F2kYY2ZFP2ziVKZTmSfTWo1SgnRIlNKpna2vWJqjpssbiexnwA6nsWQvX7rhqdq0CFgH5jtZnZs9DgUDJfpzpRULBULAjt%2BS9zDhGlF2dyXoWKgLbAwN2%2BqmUqskpSlr%2BX12K8E8FbqcDZMFfP55nMcf%2FuXru7Yeh12NOuSRcCYOB7GxcOVAgbwI4AqhDOB1M6XXVPHjP1b3E%3D",
       "image_url": "https://i.ebayimg.com/images/g/1ikAAeSwFRlqvAJa/s-l225.jpg",
       "color": "Banana Republic Eco Sweater Quarter Zip Adult Medium Black NWT",
       "available_sizes": [
@@ -1326,35 +1216,18 @@
       ]
     },
     {
-      "title": "J.CREW Performance Polo Navy Solid Short Sleeve Collared Button Men\u2019s L",
+      "title": "J.Crew Mens Dock Shorts Khaki American Flag Embroidered 6\" Inseam Medium NWT",
       "brand": "J.Crew",
       "tier": "A",
       "price": 25.0,
       "original_price": 90,
       "discount_percent": 72.2,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/800983277906?_skw=J.Crew+men%27s+short&hash=itemba7e52e152:g:VTcAAeSwOF1rBk~N",
-      "image_url": "https://i.ebayimg.com/images/g/VTcAAeSwOF1rBk~N/s-l225.jpg",
-      "color": "J.CREW Performance Polo Navy Solid Short Sleeve Collared Button Men\u2019s L",
+      "url": "https://www.ebay.com/itm/237221198862?_skw=J.Crew+men%27s+short&hash=item373b7c3c0e:g:6LIAAeSwiAdrD4dV",
+      "image_url": "https://i.ebayimg.com/images/g/6LIAAeSwiAdrD4dV/s-l225.jpg",
+      "color": "J.Crew Mens Dock Shorts Khaki American Flag Embroidered 6\" Inseam Medium NWT",
       "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
-      "title": "J.Crew Men\u2019s Broken In Long Sleeve Pocket T-Shirt Navy Blue Large Cotton NWT",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 25.0,
-      "original_price": 90,
-      "discount_percent": 72.2,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/227638449843?_skw=J.Crew+men%27s+t-shirt&hash=item35004f16b3:g:i9MAAeSwLSdrDG-P",
-      "image_url": "https://i.ebayimg.com/images/g/i9MAAeSwLSdrDG-P/s-l225.jpg",
-      "color": "J.Crew Men\u2019s Broken In Long Sleeve Pocket T-Shirt Navy Blue Large Cotton NWT",
-      "available_sizes": [
-        "S",
-        "L"
+        "M"
       ]
     },
     {
@@ -1374,19 +1247,19 @@
       ]
     },
     {
-      "title": "Barbour Men's Gray Fair Isle Wool Pullover Sweater Size XXL",
+      "title": "$223 Barbour Men's Gray Wool Regis Fairisle Crewneck Sweater Size XL",
       "brand": "Barbour",
       "tier": "S",
-      "price": 42.27,
-      "original_price": 150.95,
+      "price": 43.95,
+      "original_price": 156.95,
       "discount_percent": 72.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/335744380188?_skw=Barbour+men%27s+sweater&hash=item4e2becad1c:g:y8cAAOSwlsdnauhA",
-      "image_url": "https://i.ebayimg.com/images/g/y8cAAOSwlsdnauhA/s-l225.jpg",
-      "color": "Barbour Men's Gray Fair Isle Wool Pullover Sweater Size XXL",
+      "url": "https://www.ebay.com/itm/335205961812?_skw=Barbour+men%27s+sweater&hash=item4e0bd51054:g:6moAAOSwyl9loFzJ",
+      "image_url": "https://i.ebayimg.com/images/g/6moAAOSwyl9loFzJ/s-l225.jpg",
+      "color": "$223 Barbour Men's Gray Wool Regis Fairisle Crewneck Sweater Size XL",
       "available_sizes": [
-        "XXL",
-        "S"
+        "S",
+        "XL"
       ]
     },
     {
@@ -1413,9 +1286,25 @@
       "original_price": 230,
       "discount_percent": 71.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/880147151620?_skw=Barbour+men%27s+short&hash=itemccecdbbb04:g:FV4AAeSwbNxpc6lK&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nf%2BkTvb5c78bC7xABV8UzBE5%2F9G3UCyWZVKexFVDLL1%2FjTO5LZ%2Bp9Xe9MmljGIYcqkgXEVEJBSI6ISKWidL%2BuqRgbmEUJ6umHWpcgw4gxBrhOMv2cC5FazuClnEMF5V2OsrQBFEjVl5EYh2Rx%2BcTNYiT4spnvlyja2IQsLgSj394HdwO%2FlZx8g4dQ0rdV--LAYQ3DAgEFB0%2Fv%2F4VizLfJNV6yiWxj7jxMs7BIUoXxlV%2BBd4BKzs%2By%2Fpiyfrm7KY91E57kJ64jvIPr4UtdipVfMZExk0hH5c8VQnCEI0ozsgw%3D%3D",
+      "url": "https://www.ebay.com/itm/880147151620?_skw=Barbour+men%27s+short&hash=itemccecdbbb04:g:FV4AAeSwbNxpc6lK&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nf%2BkTvb5c78bC7xABV8UzBE5%2F9G3UCyWZVKexFVDLL1%2FjTO5LZ%2Bp9Xe9MmljGIYcqkgXEVEJBSI6ISKWidL%2BuqRgbmEUJ6umHWpcgw4gxBrhOMv2cC5FazuClnEMF5V2MZ%2FMi3a9VpWiN%2FbylYiSucVwYRF8JcRqxAbeu6wXYlgDgoQmTAvcbDiW25ghY%2FU9JJRP6bE1W9wtIEYISfHuVjiY1KbuksGl1Ub2NxrxsEQ7JEuvyY1bsgwGX7eC%2BfSOShiDKVmepPlUUkTrb8poiLbktZKcHGDMQfvPtCoSicWQ%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/FV4AAeSwbNxpc6lK/s-l225.jpg",
       "color": "Barbour Men's Straight fit Oxtown Shorts Beige Large",
+      "available_sizes": [
+        "S",
+        "L"
+      ]
+    },
+    {
+      "title": "Brooks Brothers Men\u2019s Gray V-Neck Pullover Knit Cotton Sweater L Logo",
+      "brand": "Brooks Brothers",
+      "tier": "A",
+      "price": 33.99,
+      "original_price": 120,
+      "discount_percent": 71.7,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/820424143808?_skw=Brooks+Brothers+men%27s+sweater&hash=itembf0516f3c0:g:VpgAAeSwasFrD3b~",
+      "image_url": "https://i.ebayimg.com/images/g/VpgAAeSwasFrD3b~/s-l225.jpg",
+      "color": "Brooks Brothers Men\u2019s Gray V-Neck Pullover Knit Cotton Sweater L Logo",
       "available_sizes": [
         "S",
         "L"
@@ -1429,9 +1318,24 @@
       "original_price": 120,
       "discount_percent": 71.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/196917477713?_skw=Brooks+Brothers+men%27s+jogger&hash=item2dd9324151:g:i3wAAOSwClZncKbZ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lNbZ391FaDlJcTeS1TTXE7hBhWx9A%2BS9hNFtRsNuEQd4FvAqgNl76tj4SHv86iAUjtkB5UwUKnnkzF1cAfEbe6vbINAf5oBtizY6%2FegbjZj%2BfjLRbaKomiAlz%2FDY618WWu8kiSOkHw8pn7JvIet6UfTlll0mF1QcZ0z%2Fb%2BFeZO2%2FbhTT3AP4FCeftDH9vlUQALvbn5cRRIyWpG02JtANdB9%2FG01OGmsaJ4uPxm00VBM6njMPR%2Bm%2FnuC8IWhoOz8%2BOYBppjcy%2FYbzTP%2FS4mDEba6izlExGCofFNs4HcmYpZ9sT6IqDKs5rf3gZ7JhBGkWw%3D",
+      "url": "https://www.ebay.com/itm/196917477713?_skw=Brooks+Brothers+men%27s+jogger&hash=item2dd9324151:g:i3wAAOSwClZncKbZ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lNbZ391FaDlJcTeS1TTXE7hBhWx9A%2BS9hNFtRsNuEQd4FvAqgNl76tj4SHv86iAUjtkB5UwUKnnkzF1cAfEbe6vbINAf5oBtizY6%2FegbjZj%2BfjLRbaKomiAlz%2FDY618WVRSWYxnz%2BL16BaieoY9neM2A61nFiHA5Y0%2B2LZx4w93WXx%2B%2FTrUaHh5unSP3Jbsf3dptFqxjgVVwqycLDHHipmyhQfZSTZAo8DoA9TBeKyZ1DPpoET8SDOWU%2BxPUKbNB%2BSI8z%2Flyv%2FgX7y8vzGu%2BZXp1XbD8E2Hd0CAJ6zYM6Lv%2FQPTcsqQd7pfFi6QdA5%2BpE%3D",
       "image_url": "https://i.ebayimg.com/images/g/i3wAAOSwClZncKbZ/s-l225.jpg",
       "color": "Brooks Brothers Joggers Mens Large Navy Sweatpants Drawstring Cotton Pants NWT",
+      "available_sizes": [
+        "L"
+      ]
+    },
+    {
+      "title": "Brooks Brothers Mens Navy Blue Cotton Golden Fleece Logo T-Shirt Large NEW",
+      "brand": "Brooks Brothers",
+      "tier": "A",
+      "price": 34.0,
+      "original_price": 120,
+      "discount_percent": 71.7,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/820144412437?_skw=Brooks+Brothers+men%27s+t-shirt&hash=itembef46a9715:g:9rYAAeSwErFqrejS",
+      "image_url": "https://i.ebayimg.com/images/g/9rYAAeSwErFqrejS/s-l225.jpg",
+      "color": "Brooks Brothers Mens Navy Blue Cotton Golden Fleece Logo T-Shirt Large NEW",
       "available_sizes": [
         "L"
       ]
@@ -1460,7 +1364,7 @@
       "original_price": 130,
       "discount_percent": 70.8,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/287697313537?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=item42fc189f01:g:YCAAAeSw071q53RY&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mxShQT4AnWt2kx%2BHK3FnJyNb9BtCJqc0LzTnHq5M25x7ooHYTAT%2Bbe9DTeQMQEqKMbpzwj2WljWY42pMhceqpD3EjLjRJA0sbxCCaPuFWhrhaAVgmiAVpaCKHqQVGIh5nHitdPfwVOY4Vd%2BNo%2FkjSf7nNqpyuZL3wNOvYxyEN0HWhwo1C5vtKq4KZFtW%2BslmdUF%2FgTogVKkbyKW%2Bv45lh7MyE8TmvYOxaMTJlTVAkYMr9TbBACtFUKszKeINWkEUsu%2BKBVuJkBi82UOzH%2FG1k3%2FITnb%2BRMWVPceunXE%2BH5GWwJua2vm5ASsADfNZU9DIk%3D",
+      "url": "https://www.ebay.com/itm/287697313537?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=item42fc189f01:g:YCAAAeSw071q53RY&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mxShQT4AnWt2kx%2BHK3FnJyNb9BtCJqc0LzTnHq5M25x7ooHYTAT%2Bbe9DTeQMQEqKMbpzwj2WljWY42pMhceqpD3EjLjRJA0sbxCCaPuFWhrhaAVgmiAVpaCKHqQVGIh5la6Fu0VlZ%2BLlB%2FVv4D1UcBgdmlJ--3KVyBHBuasAR4A0hm2oQxkx5G0QVVRrrsa%2F%2BPvK1NIXlnwsgKDUX7mnnUMEOzouF8cF8q6nj%2BrsLAg01CgGJLwiWKBqbtv7kq81VQcL7TG%2BDBcF27nkxHZ42aHZhHKuOs0Z6e2WHouEcYzv71bxLY299vYZs0CbByRs0%3D",
       "image_url": "https://i.ebayimg.com/images/g/YCAAAeSw071q53RY/s-l225.jpg",
       "color": "Polo Ralph Lauren Men\u2019s Classic Fit T Shirt L Navy Embroidered Logo NWT",
       "available_sizes": [
@@ -1501,22 +1405,6 @@
       ]
     },
     {
-      "title": "Vineyard Vines new Men's Navy shorts,  size L. Great gift! NWT",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 34.0,
-      "original_price": 115,
-      "discount_percent": 70.4,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/147696413694?_skw=Vineyard+Vines+men%27s+short&hash=item2263646bfe:g:8AgAAeSwCL5rBidW",
-      "image_url": "https://i.ebayimg.com/images/g/8AgAAeSwCL5rBidW/s-l225.jpg",
-      "color": "Vineyard Vines new Men's Navy shorts,  size L. Great gift! NWT",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
       "title": "Short-Sleeve Linen Sweater Polo - Navy Cedar Stripe",
       "brand": "Faherty",
       "tier": "A",
@@ -1548,6 +1436,22 @@
       "image_url": "https://i.ebayimg.com/images/g/5bEAAOSwpqpiWCAI/s-l225.jpg",
       "color": "BARBOUR Mens Navy NICO Drawstring Cotton Jogger Lounge Pants XL NWT",
       "available_sizes": [
+        "XL"
+      ]
+    },
+    {
+      "title": "Vineyard Vines Performance Men's 1/4 Zip Mock Neck Knit Sweatshirt Khaki XL",
+      "brand": "Vineyard Vines",
+      "tier": "S",
+      "price": 35.0,
+      "original_price": 115,
+      "discount_percent": 69.6,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/307312944861?_skw=Vineyard+Vines+men%27s+quarter+zip&hash=item478d4766dd:g:r14AAeSw-UNrDzNN",
+      "image_url": "https://i.ebayimg.com/images/g/r14AAeSw-UNrDzNN/s-l225.jpg",
+      "color": "Vineyard Vines Performance Men's 1/4 Zip Mock Neck Knit Sweatshirt Khaki XL",
+      "available_sizes": [
+        "S",
         "XL"
       ]
     },
@@ -1584,38 +1488,6 @@
       ]
     },
     {
-      "title": "NEW - Banana Republic Men's Beige Midweight Cotton Slub Crew-Neck T-Shirt L $50",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 29.0,
-      "original_price": 95,
-      "discount_percent": 69.5,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/206643989210?_skw=Banana+Republic+men%27s+t-shirt&hash=item301cf10ada:g:FA0AAeSwNJ9q2RJF",
-      "image_url": "https://i.ebayimg.com/images/g/FA0AAeSwNJ9q2RJF/s-l225.jpg",
-      "color": "NEW - Banana Republic Men's Beige Midweight Cotton Slub Crew-Neck T-Shirt L $50",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
-      "title": "Banana Republic Men's Half-Zip Pullover Sweatshirt, Black - Size L",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 28.99,
-      "original_price": 95,
-      "discount_percent": 69.5,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/940071406260?_skw=Banana+Republic+men%27s+sweatshirt&hash=itemdae09f4ab4:g:SjUAAeSwcJNq7kSq",
-      "image_url": "https://i.ebayimg.com/images/g/SjUAAeSwcJNq7kSq/s-l225.jpg",
-      "color": "Banana Republic Men's Half-Zip Pullover Sweatshirt, Black - Size L",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
       "title": "Brooks Brothers Striped Fleece Sweatshirt Medium Navy Red Lamb Logo",
       "brand": "Brooks Brothers",
       "tier": "A",
@@ -1623,7 +1495,7 @@
       "original_price": 120,
       "discount_percent": 68.5,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/237189986593?_skw=Brooks+Brothers+men%27s+sweatshirt&hash=item37399ff921:g:MGkAAeSwNn5oqEKS&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lLcWhBg%2BE30iP6BF6aJDgWgHHvZO1UAVQ4sfPo08jWtirov20tYZQveYH7E7N8iCdXz%2BSg16gZp%2BxlaNT7VVLaD3DVXiQYXqJ8vxf%2BxbUVVFSnSCKlYQQGEqf6fN%2ByD7LCv9y0qwmVdJIpqfji9l2HSTqRKvUY62PnuQalFJ0H0kNk7W3N9q1N%2BGMYaWDqIS3kQl%2FeC%2BiEgWE6qQDt7hJ1IfUvyPN55q3Y0RU7H3qvt0HHz5gs9JmxJzr43naBJWx6TJNH516cHLu24wWjCePVrRo5YmkxkHsyD6oW%2B0SIGpIdVpB%2Bjo7Yj7Qd7iK3GHg%3D",
+      "url": "https://www.ebay.com/itm/237189986593?_skw=Brooks+Brothers+men%27s+sweatshirt&hash=item37399ff921:g:MGkAAeSwNn5oqEKS&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lLcWhBg%2BE30iP6BF6aJDgWgHHvZO1UAVQ4sfPo08jWtirov20tYZQveYH7E7N8iCdXz%2BSg16gZp%2BxlaNT7VVLaD3DVXiQYXqJ8vxf%2BxbUVVFSnSCKlYQQGEqf6fN%2ByD7IYEXp2U3BqZ8Ruf55DhTfPXP8rOv%2FjXgbevOloETLF2DWPgKUPtZtYh%2BLgsYl%2BREZJaJPimMievU%2B0Ol25RBiT6OV87OHet3ZuLPN9G%2BmvqxI6Xf%2F3RGgq7lT3lEQlqcCks4IhgSHMflOCkLcpIpStuPfbPqe7hDrcXqwWECULUr%2BxiXmVbpuV6DvVLT8sWpA%3D",
       "image_url": "https://i.ebayimg.com/images/g/MGkAAeSwNn5oqEKS/s-l225.jpg",
       "color": "Brooks Brothers Striped Fleece Sweatshirt Medium Navy Red Lamb Logo",
       "available_sizes": [
@@ -1631,49 +1503,34 @@
       ]
     },
     {
-      "title": "NWT Lululemon Fast And Free Short Sleeve Shirt Men\u2019s XL Gray Pelotonia Stretch",
-      "brand": "Lululemon",
-      "tier": "?",
-      "price": 29.95,
-      "original_price": 95,
-      "discount_percent": 68.5,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/820351519992?_skw=Lululemon+men%27s+t-shirt&hash=itembf00c2ccf8:g:ibAAAeSwJD9q92j7&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mTsdKiRMjGIzp6VVw6b5qeVxfkfsdqa2bVTZAjQ0RHNU8XAAHwLJ%2BJry0kCEyODxiJ8Na8W7APLSNxyXkPTgWPPs0uiczwO8ZCuOlhSavKM4xZQ69dyagFhxdSnbahXad7l8ZRmEuv6EKXX6B%2BysioOPs3VHFoJY%2BBfVNly412JC4AwUbewzpHEzG2bmqdcwQe6h%2B4dFJORhnlE1fiMLYk9A5wSkr5qHE%2B01x7csyx0WoC6J9jXgPKKybBBWeCeEgxkWo2YTmZIq5JzQ8hgmEKX1E36nEAZ5g26g5t38xb8Nipaw9q9XwZi%2F0ASEfQgUs%3D",
-      "image_url": "https://i.ebayimg.com/images/g/ibAAAeSwJD9q92j7/s-l225.jpg",
-      "color": "NWT Lululemon Fast And Free Short Sleeve Shirt Men\u2019s XL Gray Pelotonia Stretch",
-      "available_sizes": [
-        "S",
-        "XL"
-      ]
-    },
-    {
-      "title": "Lululemon Men's L Gray Lightweight Raglan Crewneck Athletic T-Shirt",
+      "title": "lululemon Metal Vent Tech Men's M Black T-Shirt Crew Short Sleeve Stretch Logo",
       "brand": "Lululemon",
       "tier": "?",
       "price": 30.0,
       "original_price": 95,
       "discount_percent": 68.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/307309532732?_skw=Lululemon+men%27s+t-shirt&hash=item478d13563c:g:pfYAAeSwaO5rDPJT",
-      "image_url": "https://i.ebayimg.com/images/g/pfYAAeSwaO5rDPJT/s-l225.jpg",
-      "color": "Lululemon Men's L Gray Lightweight Raglan Crewneck Athletic T-Shirt",
+      "url": "https://www.ebay.com/itm/407402796529?_skw=Lululemon+men%27s+t-shirt&hash=item5edb1955f1:g:7VsAAeSweZ9rDywd&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kCNI9URFLm6%2FJfCpGfSeFgNJRTjpCGx6JwqDSIjYmBe5pWb3QnI5YHixrC%2BRlwsJBTDyrl7ktsK7EguditMR73EwuqmL%2FxtdsLPic5xWi02pJfLJbhP36igK6AJnX2uJYy3nWnUlrAWC5EZWUnDQsKTFWu7lieiOYch%2BF4HHX9BCIZjRfrp3h1s97kF1hATMW7%2BKcs2mvWs4ruUrD7fGy1YlR0vs40Uyv%2BMbkwDnkmaffP6a2bWAyL0W1xtwHzOnFfPuJMeGaVk3pRd%2BcoxB4%2BlmvXr5aSOGtuQC25CNuVZg%3D%3D",
+      "image_url": "https://i.ebayimg.com/images/g/7VsAAeSweZ9rDywd/s-l225.jpg",
+      "color": "lululemon Metal Vent Tech Men's M Black T-Shirt Crew Short Sleeve Stretch Logo",
       "available_sizes": [
         "S",
-        "L"
+        "M"
       ]
     },
     {
-      "title": "Lululemon evolution short sleeve polo shirt light blue size large?",
-      "brand": "Lululemon",
+      "title": "Banana Republic Quarter Zip Pullover Sweatshirt Navy Men's L NWT",
+      "brand": "Banana Republic",
       "tier": "?",
       "price": 30.0,
       "original_price": 95,
       "discount_percent": 68.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/257879861747?_skw=Lululemon+men%27s+t-shirt&hash=item3c0ad669f3:g:EAYAAeSwEalrDjhK",
-      "image_url": "https://i.ebayimg.com/images/g/EAYAAeSwEalrDjhK/s-l225.jpg",
-      "color": "Lululemon evolution short sleeve polo shirt light blue size large?",
+      "url": "https://www.ebay.com/itm/336925167264?_skw=Banana+Republic+men%27s+sweater&hash=item4e724e0ea0:g:bYgAAeSwFRlrD0Y2",
+      "image_url": "https://i.ebayimg.com/images/g/bYgAAeSwFRlrD0Y2/s-l225.jpg",
+      "color": "Banana Republic Quarter Zip Pullover Sweatshirt Navy Men's L NWT",
       "available_sizes": [
+        "S",
         "L"
       ]
     },
@@ -1685,7 +1542,7 @@
       "original_price": 95,
       "discount_percent": 68.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/237204889743?_skw=Banana+Republic+men%27s+sweater&hash=item373a83608f:g:8DAAAeSwfPZrBgju&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lO6sDXt9szdzIgz4ay9z9%2FRqeXOgwpwj7c3kC6OsTUkonAtzql8jJBEjfJQR3TrUXWno1nnLrVp7G7H7ndzzOQWDFlKOnr%2B01rVN%2F7tHKs4A91JptaFwmVYEfO30cJY4Yuclo9hvjfz%2BjxZICROajmKbpoGClUrnm5Di5yOQQZxO4ssdvBJAYranSmFHGLqfXRfZah37yZUg8QlE2haatM%2Bhc7eKxA%2BRLgYF%2FpRMLm9%2BIZdWWQ6UrlliD1%2FrTCRx%2By69WA8vyhxruxr5KWJadgG0GYAH52gbjWn0pnhgCztOIfgx6GJjoXkxOnGmE3BF8%3D",
+      "url": "https://www.ebay.com/itm/237204889743?_skw=Banana+Republic+men%27s+sweater&hash=item373a83608f:g:8DAAAeSwfPZrBgju&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lO6sDXt9szdzIgz4ay9z9%2FRqeXOgwpwj7c3kC6OsTUkonAtzql8jJBEjfJQR3TrUXWno1nnLrVp7G7H7ndzzOQWDFlKOnr%2B01rVN%2F7tHKs4A91JptaFwmVYEfO30cJY4ZJBh67AQyIn8i0P82qbOeUT%2BwnivsrXKo5tORgG%2FgPzdMczBelt0%2BdFPFnABD7Gq4%2F99HCToS6MrzbC%2Ff6RA8OqJScUlVCNtjsKtqU88EMkeJ2ErOd77b9PDx6%2F9yxO6hkYOFhC1ilqLDqT1OmoR0xnhKHhVEgxsalnOOAX4o3goKGBg8cdDyOA%2BGt9wN1mEQ%3D",
       "image_url": "https://i.ebayimg.com/images/g/8DAAAeSwfPZrBgju/s-l225.jpg",
       "color": "Banana Republic Factory Sweater Men's L Crewneck Brown Cream Marled Knit NWT",
       "available_sizes": [
@@ -1717,7 +1574,7 @@
       "original_price": 95,
       "discount_percent": 68.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/227639120659?_skw=Banana+Republic+men%27s+sweatshirt&hash=item3500595313:g:IRIAAeSwaw5rDShx&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lGmvuDBCjmnlzlIxIj5l%2BcVZCtAAD1igsZBr%2BdQXUjsvTlpUn9h4k4gyeGnVqP1FG7XNTYLDD9eN%2Bf00wU4rCFyNcbijzJPE2oyvQav8wpZPkjRTxXEayQf8%2BJtroOndIv8G5yWjvzjLOO%2FDcOwIhOlf8xU%2Br00%2F%2BrAikDP0E6tSS7p7OY7b29c3p4Qe%2BziYsV%2FRchG5blmOp4unvt%2B86NpPz3VDt%2FBTz3P8q97fTYn8U6BDR%2BfIRK8a5rGr6Md07tcPuSE%2F7%2BcfWRvBdEy2sgIhp9CFlO7IjvzBaSOjMDT74Y2KgxXY1VNlJFFrOeF%2Fo%3D",
+      "url": "https://www.ebay.com/itm/227639120659?_skw=Banana+Republic+men%27s+sweatshirt&hash=item3500595313:g:IRIAAeSwaw5rDShx&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lGmvuDBCjmnlzlIxIj5l%2BcVZCtAAD1igsZBr%2BdQXUjsvTlpUn9h4k4gyeGnVqP1FG7XNTYLDD9eN%2Bf00wU4rCFyNcbijzJPE2oyvQav8wpZPkjRTxXEayQf8%2BJtroOndKdZqLvWUQL8HqDCp9Z1J01mJRKmjuGfORnsQsifeXSeylaBVBKTSZk6MpkOvjMdz8WJLF4JZOHFfbVnC5jyDRtY1ihAdw%2BdiKRKx5hCF12llWAj02xqHhjhTQgcNHmJDSpgkrv%2BpJK0zcu9JCohYxVr2HCLQcDDagz0PoBw84jqWsg9L5zj2FcdC8FvvjlEXU%3D",
       "image_url": "https://i.ebayimg.com/images/g/IRIAAeSwaw5rDShx/s-l225.jpg",
       "color": "Banana Republic NEW - Beige pullover sweatshirt men's size -L",
       "available_sizes": [
@@ -1743,6 +1600,23 @@
       ]
     },
     {
+      "title": "Peter Millar Crown Sweater Full-Zip Fleece Vest Navy Blue Men's XL X-Large, NEW",
+      "brand": "Peter Millar",
+      "tier": "S",
+      "price": 49.95,
+      "original_price": 155,
+      "discount_percent": 67.8,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/178258124903?_skw=Peter+Millar+men%27s+sweater&hash=item2981032067:g:OXwAAeSwA8BqPtqt",
+      "image_url": "https://i.ebayimg.com/images/g/OXwAAeSwA8BqPtqt/s-l225.jpg",
+      "color": "Peter Millar Crown Sweater Full-Zip Fleece Vest Navy Blue Men's XL X-Large, NEW",
+      "available_sizes": [
+        "S",
+        "XL",
+        "L"
+      ]
+    },
+    {
       "title": "Peter Millar Crown Sport Active Atlas Performance Jogger Pants Navy Blue Mens XL",
       "brand": "Peter Millar",
       "tier": "S",
@@ -1758,32 +1632,34 @@
       ]
     },
     {
-      "title": "J Crew The Sporting Life Joggers Pants Men M 31 X 27 Beige Cotton Blend",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 28.95,
-      "original_price": 90,
-      "discount_percent": 67.8,
+      "title": "Polo Ralph Lauren Men's Stretch Classic Fit Polo Prepster Shorts Stone SZ. L NWT",
+      "brand": "Polo Ralph Lauren",
+      "tier": "S",
+      "price": 41.99,
+      "original_price": 130,
+      "discount_percent": 67.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/205744059773?_skw=J.Crew+men%27s+jogger&hash=item2fe74d357d:g:pMwAAeSwqBpo1CyA",
-      "image_url": "https://i.ebayimg.com/images/g/pMwAAeSwqBpo1CyA/s-l225.jpg",
-      "color": "J Crew The Sporting Life Joggers Pants Men M 31 X 27 Beige Cotton Blend",
+      "url": "https://www.ebay.com/itm/128227674260?_skw=Polo+Ralph+Lauren+men%27s+short&hash=item1ddaf70894:g:110AAOSwFd1ma~St",
+      "image_url": "https://i.ebayimg.com/images/g/110AAOSwFd1ma~St/s-l225.jpg",
+      "color": "Polo Ralph Lauren Men's Stretch Classic Fit Polo Prepster Shorts Stone SZ. L NWT",
       "available_sizes": [
-        "M"
+        "S",
+        "L"
       ]
     },
     {
-      "title": "Peter Millar Seaside Pocket T-Shirt Mens Medium Gray Tee MA23K67B NEW",
-      "brand": "Peter Millar",
+      "title": "Polo Ralph Lauren Men's \u00bc Zip Sweatshirt Long-sleeve Black M Polyester/Cotton",
+      "brand": "Polo Ralph Lauren",
       "tier": "S",
-      "price": 50.0,
-      "original_price": 155,
+      "price": 42.0,
+      "original_price": 130,
       "discount_percent": 67.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/227630440653?_skw=Peter+Millar+men%27s+t-shirt&hash=item34ffd4e0cd:g:RE0AAeSwxktrBd1g&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mkU%2BSXJxYXK6%2FWtZmepT8E5g3X36lg3CTPefw1QBgiHvOPHZtouB2dpjkxh%2BHAerpHXkHUl9L49ShdosUQN9eCOA1inMHGSKHC6wk83f8LV2WAy4tNy45Q8AMQnLg5nBGxlv9BJMYYIcpYSiBPPalPXd435rk6eL2QTRisiYkncDAOlsJoHhgxeYxfy0kGZnigx1n2aK%2FpnOCE6CZeF33iwQGiff6rrz3wSky3RunmwjRw4GTbsi5vvrl6zTZXOaN4EVU%2Fq4xV1pRo2dynbwKOwxrk4GN2U8mE%2BESGE820UnqEHw3EutpTm1DOO7w14j0%3D",
-      "image_url": "https://i.ebayimg.com/images/g/RE0AAeSwxktrBd1g/s-l225.jpg",
-      "color": "Peter Millar Seaside Pocket T-Shirt Mens Medium Gray Tee MA23K67B NEW",
+      "url": "https://www.ebay.com/itm/198838771868?_skw=Polo+Ralph+Lauren+men%27s+sweatshirt&hash=item2e4bb6e09c:g:NQQAAeSwncRrD3Lx",
+      "image_url": "https://i.ebayimg.com/images/g/NQQAAeSwncRrD3Lx/s-l225.jpg",
+      "color": "Polo Ralph Lauren Men's \u00bc Zip Sweatshirt Long-sleeve Black M Polyester/Cotton",
       "available_sizes": [
+        "S",
         "M"
       ]
     },
@@ -1846,8 +1722,8 @@
       "image_url": "https://i.ebayimg.com/images/g/wv0AAeSw7LZp9c9j/s-l225.jpg",
       "color": "Men\u2019s J.Crew Gray Sweatpants XXL Tall Jogger Lounge Athletic Pants Cozy Casual",
       "available_sizes": [
-        "XXL",
-        "S"
+        "S",
+        "XXL"
       ]
     },
     {
@@ -1897,22 +1773,6 @@
       ]
     },
     {
-      "title": "Vineyard Vines Core Blank Men\u2019s Hoodie Grey Heather Size XL NWT",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 39.95,
-      "original_price": 115,
-      "discount_percent": 65.3,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/168382101350?_skw=Vineyard+Vines+men%27s+sweatshirt&hash=item27345af766:g:F1MAAeSwZZBqCfYe",
-      "image_url": "https://i.ebayimg.com/images/g/F1MAAeSwZZBqCfYe/s-l225.jpg",
-      "color": "Vineyard Vines Core Blank Men\u2019s Hoodie Grey Heather Size XL NWT",
-      "available_sizes": [
-        "S",
-        "XL"
-      ]
-    },
-    {
       "title": "Banana Republic Relaxed Fit Surplus Overshirt Utility Neutral Khaki XXL NWT",
       "brand": "Banana Republic",
       "tier": "?",
@@ -1950,7 +1810,7 @@
       "original_price": 115,
       "discount_percent": 65.2,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/900020636466?_skw=Vineyard+Vines+men%27s+overshirt&hash=itemd18d690b32:g:4wIAAeSwzkRq09Lc&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mPVIgGx%2BOw9eZgR4E678UbkzxnDVSO36C9RHckwOgPCJ%2FhaRKM0M%2B0WuWyt5W%2BlucFFA3J7I8vf4UHKo40v%2Bb8F%2BRNDbjiHC0UpXSkMKLaPe9hKZfY6HmmlYFPp6ZVTtotiUn7O77BwZueiA8YXdadHH8zqmkm9udt4MPu9J1HaO0eadiRAv552V77ZVWyZqccy2l2NJyYtA1yXLzElILe47aZjRmQGwHvtFnxC7ph6dlde2NbJ5ekaUT2BCPeVRBQfR%2BObKZGlVgg9K%2BM0kGnK06SKUCpB3wzdb7%2Bi0W1StQSaS3qvch86%2Bll9mRC22g%3D",
+      "url": "https://www.ebay.com/itm/900020636466?_skw=Vineyard+Vines+men%27s+overshirt&hash=itemd18d690b32:g:4wIAAeSwzkRq09Lc&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mPVIgGx%2BOw9eZgR4E678UbkzxnDVSO36C9RHckwOgPCJ%2FhaRKM0M%2B0WuWyt5W%2BlucFFA3J7I8vf4UHKo40v%2Bb8F%2BRNDbjiHC0UpXSkMKLaPe9hKZfY6HmmlYFPp6ZVTtoyO2KvaoH2uBBo0JYyJZwVEPzQSYsWXgfiyuk4mfxmXL3a3pCoCHhrSB3OMTyAdsulzT2wRnnaLw%2BlEfhqLw4lo%2Fc4mvIvK5TLGlB%2B3KxMj%2FqaWcMyKlEu0zFEVdxfMdKcFxxdsMpg0Vuoy4T91bS6LaeNQ%2BjqhWdZoxcrTE1f%2FcxPiHhzmfHqGJaWsYOh0Ps%3D",
       "image_url": "https://i.ebayimg.com/images/g/4wIAAeSwzkRq09Lc/s-l225.jpg",
       "color": "Vineyard Vines On The Go Overshirt Photo Ultimate Gray Men's Size Large New",
       "available_sizes": [
@@ -1966,7 +1826,7 @@
       "original_price": 155,
       "discount_percent": 64.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/940120310107?_skw=Peter+Millar+men%27s+jogger&hash=itemdae389815b:g:Lz8AAeSwkuZqAJaD&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk1SgLQiGGFpOCAtQ5JTKFx2vjVWTj%2Bpxy1LosRjvDv3WJ8P81OVpkrYoLJCM6XoPSNKTHRLZBaCyIBLyovQzalfYh5A8bfGltdyFK6159mU8ZhjW5YXMy5O%2BcMH3c3mnMbXEKMbhZ7W1o%2Fe%2F0QWHZw%2Fxh91M07rQPvU2wqLRDCBJb6GhFGJ5dF9Av6pPf2%2FTWegoW1NRLm3Uc8T0UXY2hUv3vN41%2F6FmU5gakDuTLdfzzKls1OnNhCFOEN4yvJ7DDKkagCmn3kpangHrI1ZzMh9RO18BjhOoZTE7Uiyjpaw%3D%3D",
+      "url": "https://www.ebay.com/itm/940120310107?_skw=Peter+Millar+men%27s+jogger&hash=itemdae389815b:g:Lz8AAeSwkuZqAJaD&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk1SgLQiGGFpOCAtQ5JTKFx2vjVWTj%2Bpxy1LosRjvDv3WJ8P81OVpkrYoLJCM6XoPSNKTHRLZBaCyIBLyovQzalfYh5A8bfGltdyFK6159mU8ZhjW5YXMy5O%2BcMH3c3mkZnoVt0%2B4wapdwT1NRCC6SwXjc8DycILXvgaRipCqbYTVnThkpvX944b8laktGk0nVBFrgtwbCCME5CuXL49E8YmXsFlZ44%2FDcH1UZ4ZWBhxoYRQ9zDwCBrF9Y63U5DY5feTJ6XNL2cc6r2kXNF6I9kZistDJ0%2BAMBAaUwA2l09w%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/Lz8AAeSwkuZqAJaD/s-l225.jpg",
       "color": "Peter Millar Pants Joggers Crown Pocket Logo XXL Navy Blue Cotton NWT MSRP $135",
       "available_sizes": [
@@ -1990,19 +1850,19 @@
       ]
     },
     {
-      "title": "Peter Millar Men's Large Hoodie Sweatshirt Lava Wash Navy Blue Long Sleeve",
+      "title": "Peter Millar Men's XL Hoodie Lava Wash Golf Sweatshirt Navy Blue LS",
       "brand": "Peter Millar",
       "tier": "S",
       "price": 54.99,
       "original_price": 155,
       "discount_percent": 64.5,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/377685308722?_skw=Peter+Millar+men%27s+sweatshirt&hash=item57efcc7532:g:qxIAAeSw-FFrC3FK",
-      "image_url": "https://i.ebayimg.com/images/g/qxIAAeSw-FFrC3FK/s-l225.jpg",
-      "color": "Peter Millar Men's Large Hoodie Sweatshirt Lava Wash Navy Blue Long Sleeve",
+      "url": "https://www.ebay.com/itm/377685301024?_skw=Peter+Millar+men%27s+sweatshirt&hash=item57efcc5720:g:n6gAAeSwxPdrC3AN",
+      "image_url": "https://i.ebayimg.com/images/g/n6gAAeSwxPdrC3AN/s-l225.jpg",
+      "color": "Peter Millar Men's XL Hoodie Lava Wash Golf Sweatshirt Navy Blue LS",
       "available_sizes": [
         "S",
-        "L"
+        "XL"
       ]
     },
     {
@@ -2029,10 +1889,26 @@
       "original_price": 95,
       "discount_percent": 64.3,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/267838927834?_skw=Banana+Republic+men%27s+jogger&hash=item3e5c71b3da:g:xD0AAeSwR~9q8hz2&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lE4rbAHZArSwXsnAM1ezae5czy6hjlILnISLB8WSMxgiQy6yRh%2FZIPNb1iLGSfaPOZma37rSbI2kjArlO%2FVnnUl1BQvfiF2FFzk6nOgzWBngG%2BNoyNhqFzuMoWvx7g%2FlRQUQBykFybFwjPlFAB9FiWI0VwAtU3pzBknCuQHd5G%2BUeB51%2BosiDAfUUKXIxRTbPXer6CkCKtqLttlFN4S6asYEv8fqGhNC0AMkZ86VnqG7D%2BrdXXJmn%2FgXfDbwqV3ZpWr%2BRl6tRPFE%2FSbBlmFmmzo%2BiLLtaJliJf%2FBlv9f36qO8Z9oSHGESd%2BQFroGOZp88%3D",
+      "url": "https://www.ebay.com/itm/267838927834?_skw=Banana+Republic+men%27s+jogger&hash=item3e5c71b3da:g:xD0AAeSwR~9q8hz2",
       "image_url": "https://i.ebayimg.com/images/g/xD0AAeSwR~9q8hz2/s-l225.jpg",
       "color": "NWT Banana Republic BR Standard Sz L Joggers Performance Pant Navy Blue Relaxed",
       "available_sizes": [
+        "L"
+      ]
+    },
+    {
+      "title": "Brooks Brothers Men's Sweater L V-Neck Black Supima Cotton Pullover NWT",
+      "brand": "Brooks Brothers",
+      "tier": "A",
+      "price": 43.0,
+      "original_price": 120,
+      "discount_percent": 64.2,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/880059620505?_skw=Brooks+Brothers+men%27s+sweater&hash=itemcce7a41c99:g:2CEAAeSwVnJq4jWo",
+      "image_url": "https://i.ebayimg.com/images/g/2CEAAeSwVnJq4jWo/s-l225.jpg",
+      "color": "Brooks Brothers Men's Sweater L V-Neck Black Supima Cotton Pullover NWT",
+      "available_sizes": [
+        "S",
         "L"
       ]
     },
@@ -2084,6 +1960,21 @@
       ]
     },
     {
+      "title": "Banana Republic Sweater Mens M 100% Cotton Slub Raglan Gray Lightweight",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 34.3,
+      "original_price": 95,
+      "discount_percent": 63.9,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/198803123038?_skw=Banana+Republic+men%27s+sweater&hash=item2e4996eb5e:g:EQYAAeSwDhxqWmoE&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ljThVjF6ermOpETeNDMZnZGqyWit1LrH1L3wLXVyJQSFnhGO9PKD%2BMdV4ZSc4UDzY2L3AoAlLjtVDeNS9ogZudfPiUctiCVSq4yYePzXUncp24c%2B7XZ1LNck7T97NVPUsEgKWg95%2FMy5rPdOVukzfld8L5HPAIUBAfsqoqsjvlpkyR9W2W2wvtO5oJY%2BJBut5QqnIfufwHHJHt97a%2B6bZDAv5egatvIqSwmQMmbrB8%2ByvSmJGrBuHcp0FPXOIz3ddHtzLkvRP0IYSI0n0v3LsF%2FK1oTaEZdnruLKT4rbh3vZMLysPfPLREfpGa3ZASbwg%3D",
+      "image_url": "https://i.ebayimg.com/images/g/EQYAAeSwDhxqWmoE/s-l225.jpg",
+      "color": "Banana Republic Sweater Mens M 100% Cotton Slub Raglan Gray Lightweight",
+      "available_sizes": [
+        "M"
+      ]
+    },
+    {
       "title": "Whitewater Hoodie - Ivory Desert Stripe",
       "brand": "Faherty",
       "tier": "A",
@@ -2099,22 +1990,6 @@
         "M",
         "S",
         "XL"
-      ]
-    },
-    {
-      "title": "Lululemon ABC Jogger Skinny Men\u2019s Sz L Black Warpstreme Pants 30 Inseam Lm5aljs",
-      "brand": "Lululemon",
-      "tier": "?",
-      "price": 35.0,
-      "original_price": 95,
-      "discount_percent": 63.2,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/237191017127?_skw=Lululemon+men%27s+jogger&hash=item3739afb2a7:g:3d8AAeSwskNq~hcI",
-      "image_url": "https://i.ebayimg.com/images/g/3d8AAeSwskNq~hcI/s-l225.jpg",
-      "color": "Lululemon ABC Jogger Skinny Men\u2019s Sz L Black Warpstreme Pants 30 Inseam Lm5aljs",
-      "available_sizes": [
-        "S",
-        "L"
       ]
     },
     {
@@ -2150,6 +2025,21 @@
       ]
     },
     {
+      "title": "Polo Ralph Lauren Big & Tall Polo Sport Logo Fleece Shorts Black 3XB NWT",
+      "brand": "Polo Ralph Lauren",
+      "tier": "S",
+      "price": 48.0,
+      "original_price": 130,
+      "discount_percent": 63.1,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/336925069786?_skw=Polo+Ralph+Lauren+men%27s+short&hash=item4e724c91da:g:-NAAAeSwWGhrDynp",
+      "image_url": "https://i.ebayimg.com/images/g/-NAAAeSwWGhrDynp/s-l225.jpg",
+      "color": "Polo Ralph Lauren Big & Tall Polo Sport Logo Fleece Shorts Black 3XB NWT",
+      "available_sizes": [
+        "TALL"
+      ]
+    },
+    {
       "title": "Barbour Stonebeck Fairisle Crew Neck Sweater Men's XXL Navy MKN1579NY91 NWT",
       "brand": "Barbour",
       "tier": "S",
@@ -2161,8 +2051,8 @@
       "image_url": "https://i.ebayimg.com/images/g/cRAAAeSwOdBq~PLn/s-l225.jpg",
       "color": "Barbour Stonebeck Fairisle Crew Neck Sweater Men's XXL Navy MKN1579NY91 NWT",
       "available_sizes": [
-        "XXL",
-        "S"
+        "S",
+        "XXL"
       ]
     },
     {
@@ -2205,7 +2095,7 @@
       "original_price": 90,
       "discount_percent": 62.2,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/407345453476?_skw=J.Crew+men%27s+jogger&hash=item5ed7ae59a4:g:tQcAAeSwmItqxWiE&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mUwqs4XTLBryjcAkWifDFZ4kAFOy7pfQL6JoXqqtTTg3XmvchmJc1DC56MBqcDFMcWBFBXw2%2FtZDCB8nGh7GCFxE0JGfaBj9%2F5TwVfMGk2%2FHOWTMUU7LnVFMW%2FCQYX%2BEjkKHfbbnxOi%2BKUgNqJbAeFqwd1gHo1%2FWLfqm%2BONxlK7BKZFpnDazA6%2BijNedUysG3IUj%2B2uVlV7QU6zMUxjAe8GLbC9pNh6yQcaKs%2BEhC%2F5cRGIIMdA9yORlCRVe8CeUfZs%2BRuf%2FpF46nh9UxaizNQqRv5oywW81egt7xBgh5veA%3D%3D",
+      "url": "https://www.ebay.com/itm/407345453476?_skw=J.Crew+men%27s+jogger&hash=item5ed7ae59a4:g:tQcAAeSwmItqxWiE&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mUwqs4XTLBryjcAkWifDFZ4kAFOy7pfQL6JoXqqtTTg3XmvchmJc1DC56MBqcDFMcWBFBXw2%2FtZDCB8nGh7GCFxE0JGfaBj9%2F5TwVfMGk2%2FHOWTMUU7LnVFMW%2FCQYX%2BEiiut7fw%2Bx%2BvGEJ8BEMlWTDZkO8kGiVCdCJEjlqtx%2FNhweNY0mPiGUnDjee%2Fv1ePybTwpxPgSTSBu1Qg3skWjpL9SyLwL1G4bkhMQMps3dI1kIdo%2Fsu65JQxls3kbNPKfpHkONA%2BSfu0mSCZOfa13ifLO5cembcTQDL71FFGO7jQA%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/tQcAAeSwmItqxWiE/s-l225.jpg",
       "color": "J.Crew Mens Gray Textured Knit Drawstring Jogger Sweatpants Size L NEW",
       "available_sizes": [
@@ -2213,18 +2103,17 @@
       ]
     },
     {
-      "title": "Polo Ralph Lauren Men\u2019s Classic Fit Black PRL POLO White Logo T-Shirt Sz L",
-      "brand": "Polo Ralph Lauren",
+      "title": "Barbour Overshirt Mens Large New Long Sleeve Snap Button Light Gray Vented",
+      "brand": "Barbour",
       "tier": "S",
-      "price": 49.99,
-      "original_price": 130,
-      "discount_percent": 61.5,
+      "price": 88.0,
+      "original_price": 230,
+      "discount_percent": 61.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/900135591634?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=itemd194431ed2:g:NvkAAeSws5RrDhTf&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n7459RhEx8RTue6wRg43XSU0LCV8QnenTQnm3MaUr208VvpX7o0k%2FQI1LqAAf9cW7SMSncSjocViTfb2kk3vFN%2BVfMLTgwc9gFO%2FjwR%2BKGEGjPRg0ezr4OXTEhTH81I5S6gttYSUFUHXypiiD6z96ZYXaBUgIcTqslu%2BqOaDkQgr6RNmnHv8LPk9abHlUk2FtfRuAyVDMVY7ZVH1HIYuyNEl2leC8jn4T6EKBRyJNGBiUGBNHIHcUl0MYqkdIQDmtZChlKY7Yw6C07keHhP0%2BsEwQgtYQzyMaxE%2F6aFmBE86F7lrm8x19HneO40lUbWQk%3D",
-      "image_url": "https://i.ebayimg.com/images/g/NvkAAeSws5RrDhTf/s-l225.jpg",
-      "color": "Polo Ralph Lauren Men\u2019s Classic Fit Black PRL POLO White Logo T-Shirt Sz L",
+      "url": "https://www.ebay.com/itm/880167213215?_skw=Barbour+men%27s+overshirt&hash=itemccee0dd89f:g:iJYAAeSwrclqB8QX",
+      "image_url": "https://i.ebayimg.com/images/g/iJYAAeSwrclqB8QX/s-l225.jpg",
+      "color": "Barbour Overshirt Mens Large New Long Sleeve Snap Button Light Gray Vented",
       "available_sizes": [
-        "S",
         "L"
       ]
     },
@@ -2260,6 +2149,51 @@
       ]
     },
     {
+      "title": "J.Crew Mens Speckled Shacket Gray Button Front Overshirt CO288 Size M NEW",
+      "brand": "J.Crew",
+      "tier": "A",
+      "price": 35.0,
+      "original_price": 90,
+      "discount_percent": 61.1,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/128200694540?_skw=J.Crew+men%27s+overshirt&hash=item1dd95b5b0c:g:p7kAAeSw48Fq~GM-",
+      "image_url": "https://i.ebayimg.com/images/g/p7kAAeSw48Fq~GM-/s-l225.jpg",
+      "color": "J.Crew Mens Speckled Shacket Gray Button Front Overshirt CO288 Size M NEW",
+      "available_sizes": [
+        "M"
+      ]
+    },
+    {
+      "title": "J Crew Seaboard Soft-Knit Shirt Mens XL Heathered Navy Lightweight Overshirt NWT",
+      "brand": "J.Crew",
+      "tier": "A",
+      "price": 34.99,
+      "original_price": 90,
+      "discount_percent": 61.1,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/158267886513?_skw=J.Crew+men%27s+overshirt&hash=item24d9804bb1:g:ItEAAeSwrUVqntx2",
+      "image_url": "https://i.ebayimg.com/images/g/ItEAAeSwrUVqntx2/s-l225.jpg",
+      "color": "J Crew Seaboard Soft-Knit Shirt Mens XL Heathered Navy Lightweight Overshirt NWT",
+      "available_sizes": [
+        "XL"
+      ]
+    },
+    {
+      "title": "J Crew Mens Double-Knit Jogger Pant Cotton Pockets Elastic Waist Black M",
+      "brand": "J.Crew",
+      "tier": "A",
+      "price": 34.99,
+      "original_price": 90,
+      "discount_percent": 61.1,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/257818308660?_skw=J.Crew+men%27s+jogger&hash=item3c072b3034:g:K80AAeSwVnJq3xZW",
+      "image_url": "https://i.ebayimg.com/images/g/K80AAeSwVnJq3xZW/s-l225.jpg",
+      "color": "J Crew Mens Double-Knit Jogger Pant Cotton Pockets Elastic Waist Black M",
+      "available_sizes": [
+        "M"
+      ]
+    },
+    {
       "title": "J.crew Wallace & Barnes Men's Black Crewneck Pullover Sweatshirt Size M",
       "brand": "J.Crew",
       "tier": "A",
@@ -2276,21 +2210,6 @@
       ]
     },
     {
-      "title": "J.Crew Flat Front Chino Pants Gray Men M Travel Casual Jogger Work Pants NWT",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 35.1,
-      "original_price": 90,
-      "discount_percent": 61.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/237172662907?_skw=J.Crew+men%27s+jogger&hash=item373897a27b:g:J8YAAeSwSqxqqkFq",
-      "image_url": "https://i.ebayimg.com/images/g/J8YAAeSwSqxqqkFq/s-l225.jpg",
-      "color": "J.Crew Flat Front Chino Pants Gray Men M Travel Casual Jogger Work Pants NWT",
-      "available_sizes": [
-        "M"
-      ]
-    },
-    {
       "title": "NWT barbour regis fair isle 100% wool crewneck sweater XL charcoal grey marl",
       "brand": "Barbour",
       "tier": "S",
@@ -2298,7 +2217,7 @@
       "original_price": 230,
       "discount_percent": 60.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/128173639312?_skw=Barbour+men%27s+sweater&hash=item1dd7be8690:g:PJwAAeSwIHhrAw7S&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nYpW9KepPjZYlZXN8FyRjmAJilPvh4FWw%2Fq5Oxl4vPXWnnCyJsO%2FPp54L%2FKL7cGQlPIszZXb0JTi9mgadRcqWoh1osgUU2Hcn3cROluRk4HQfimdfBT9Bb68KHBRgD6Tnawoh6ygb%2BKymXW2ZWBiYxRAHAq2xSXwzpQOVjL43vEsfGPLs%2BeQ7nTIuh5BqPO27t6IC%2FHNBUtXpqKGFUEmONzXoZY44cf5ow0wiH8fzD%2F1MDYg66VsCVCqc8Yojc2HaxPmq1%2BZiic2vYTMokikvH36x7AKTLyFwA%2BeuGO1dLvQ%3D%3D",
+      "url": "https://www.ebay.com/itm/128173639312?_skw=Barbour+men%27s+sweater&hash=item1dd7be8690:g:PJwAAeSwIHhrAw7S&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nYpW9KepPjZYlZXN8FyRjmAJilPvh4FWw%2Fq5Oxl4vPXWnnCyJsO%2FPp54L%2FKL7cGQlPIszZXb0JTi9mgadRcqWoh1osgUU2Hcn3cROluRk4HQfimdfBT9Bb68KHBRgD6TmfLPXIn1v5Q0Q7AzBmUTWvc9SyE9OASVAXZyrEdBGuqAfUg2SiX10GjSBlkzQU9X0hGrmQfusj%2Bb6b3oRsqsSgavGi%2B%2BurCBSyfMfaU9hk7GPueEioFx20zRo%2F3%2BJjP40g0L3crSEFNQvu5BvX%2F6mvPGo9hTO1AD%2FrrKeR%2Fg%2FGdQ%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/PJwAAeSwIHhrAw7S/s-l225.jpg",
       "color": "NWT barbour regis fair isle 100% wool crewneck sweater XL charcoal grey marl",
       "available_sizes": [
@@ -2344,7 +2263,7 @@
       "original_price": 115,
       "discount_percent": 60.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/306908814860?_skw=Vineyard+Vines+men%27s+overshirt&hash=item477530de0c:g:4AEAAeSwwilp8jDo&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lUv3WGF53DAqFjqTn0124UCLQhbU8ECSeRr48bLu6BPQO7FTYq%2FcvKIQrdTk3AJNlM7DnejvaGK9hMiIdNe6ctvYo53vYS6He%2FCrKxPXAnOow02MW0She77efpcLdp37W%2FcQZNDPhlvnPr6hSDBrJK9EKUVG7rAQdnklJC6%2FqByPV1QXI0ubSfASx6m2pG9WE61Jgt3BE0PYZgBYD8d953iYwqZKgvSYzQsoqwZY2HGN13Mc%2BgtakNmrbWD%2BViyIcM6c%2FOJLiLd3pyHxRSLcy1W%2FUdvJw2rdmGJZjchjgLU2vybIfGW51SSKsvA8zkIE8%3D",
+      "url": "https://www.ebay.com/itm/306908814860?_skw=Vineyard+Vines+men%27s+overshirt&hash=item477530de0c:g:4AEAAeSwwilp8jDo&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lUv3WGF53DAqFjqTn0124UCLQhbU8ECSeRr48bLu6BPQO7FTYq%2FcvKIQrdTk3AJNlM7DnejvaGK9hMiIdNe6ctvYo53vYS6He%2FCrKxPXAnOow02MW0She77efpcLdp37VegBVE0KdMgo%2BwU3QtfRjXiGiTkmT6Pqn%2B7PgxEucYvqG4wBeP095jEt54nyYS3J3pvMJH4m9LyhP0sUYwqwEiJKNv2PoEXlqKEYzvvV2CNE3vrS7IraPklOejg%2BOk0%2BdfNnfyF954ARrrrynZaPIsKFLbB9aN3eqZWL8uEU7SxyAt8yvhEjqADjGAaJLMMas%3D",
       "image_url": "https://i.ebayimg.com/images/g/4AEAAeSwwilp8jDo/s-l225.jpg",
       "color": "Vineyard Vines On The Go Overshirt Photo Ultimate Gray Men's Medium New",
       "available_sizes": [
@@ -2368,8 +2287,7 @@
         "M",
         "S",
         "XL",
-        "XS",
-        "XXL"
+        "XS"
       ]
     },
     {
@@ -2412,26 +2330,10 @@
       "original_price": 95,
       "discount_percent": 60.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/860153311415?_skw=Banana+Republic+men%27s+overshirt&hash=itemc84521f0b7:g:M6UAAeSwmjdq-JS7&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mcodsBL3%2Fl5H47%2FUWw4SWqUjd%2B3JIPCfKz0ktF7jT7g%2FAvjC2RYciZkD7RLO942THjWVHBtwNe3cgtLWs5HSPXshyMDgWR%2BrfNuXZaLrww%2B1cscXyEhD%2BiN9cFqGJ7aELkl7wDfHjwG6BLQV%2BUzkDJztYmrEIXj1ZvkI7Bg0X%2FqFCfESylXrpJzax98uabQ2d5DVz9--IUtnR8AD57n032M%2BmG%2B8OWktAiAgf45grN5N07avPyrzXMI30mfNFax3sZ%2B6qKm5lTjen%2B2jNznxwtJtbkeyOeMfFn3zU2ZJTyKhPYLaScaPw6q%2Fpp6MODKMs%3D",
+      "url": "https://www.ebay.com/itm/860153311415?_skw=Banana+Republic+men%27s+overshirt&hash=itemc84521f0b7:g:M6UAAeSwmjdq-JS7&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mcodsBL3%2Fl5H47%2FUWw4SWqUjd%2B3JIPCfKz0ktF7jT7g%2FAvjC2RYciZkD7RLO942THjWVHBtwNe3cgtLWs5HSPXshyMDgWR%2BrfNuXZaLrww%2B1cscXyEhD%2BiN9cFqGJ7aELelc4UC5svxEGRWv5p%2BtGARggEz8Ne%2BcjerHgXqr8CJ4Y6g40tBnjzzzt%2BN3RuFwLdXgujomEoRlMXy5x2RXiPuubpvzAeRu0BEPnHzQAi3PwRtQKyeziGrhu3hzKwJxK7fxR66%2FqmDuBK3WbG3S0eHgcnAeGLA8aA1wK%2FzcBpohJII8ThmbQM0%2BQJN0bTY%2BE%3D",
       "image_url": "https://i.ebayimg.com/images/g/M6UAAeSwmjdq-JS7/s-l225.jpg",
       "color": "Banana Republic Relaxed Vegan Suede Overshirt Jacket Mens L Cream Button Front",
       "available_sizes": [
-        "L"
-      ]
-    },
-    {
-      "title": "NWT Polo Ralph Lauren Men\u2019s Navy Jogger Pants Size L Cotton Knit ",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 52.99,
-      "original_price": 130,
-      "discount_percent": 59.2,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/128196478385?_skw=Polo+Ralph+Lauren+men%27s+jogger&hash=item1dd91b05b1:g:sRcAAeSwZKlq-bt1&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nMekWRdVgoee9yE9rKHN%2BhGVxEi4M7MAf8CFH5HZSFjYs3BaS9YPzy%2F7vDy%2BiT6%2FU%2Fx%2BKV%2Bg5hvt4fkNylgG2Df%2FXhKv8fCv1tUjCi%2FweYZw9ZkbS7bBaSbA3fkn361dzFDhv6vLJWL5wOy%2FgM0J1Eiml0bQt6Bu7z9WU%2FPK6tDdnmeTUCfPM1ZgOYpAjn5DqideawtqUnaJLmUGZxCrzdIPm4PjlDZ8i%2BvKFlGlhMjG81AuxjHX05D%2FX%2BQUqkTks9J3mNWpMZtDY8x55%2BqXKNgJcJwOFi5YJ%2FRDSBLJjpfkp5ZpH3bUlqYY3b0TuF7zc%3D",
-      "image_url": "https://i.ebayimg.com/images/g/sRcAAeSwZKlq-bt1/s-l225.jpg",
-      "color": "NWT Polo Ralph Lauren Men\u2019s Navy Jogger Pants Size L Cotton Knit ",
-      "available_sizes": [
-        "S",
         "L"
       ]
     },
@@ -2467,22 +2369,6 @@
       ]
     },
     {
-      "title": "NEW Polo Ralph Lauren Men\u2019s Beige Waffle-Knit Cotton Crewneck Size L",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 54.0,
-      "original_price": 130,
-      "discount_percent": 58.5,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/227630180519?_skw=Polo+Ralph+Lauren+men%27s+sweater&hash=item34ffd0e8a7:g:yCwAAeSwOFVrBbU1",
-      "image_url": "https://i.ebayimg.com/images/g/yCwAAeSwOFVrBbU1/s-l225.jpg",
-      "color": "NEW Polo Ralph Lauren Men\u2019s Beige Waffle-Knit Cotton Crewneck Size L",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
       "title": "Short-Sleeve Linen Sweater Polo - Ivory Steel Feeder",
       "brand": "Faherty",
       "tier": "A",
@@ -2499,22 +2385,6 @@
       ]
     },
     {
-      "title": "Peter Millar Crown Sport Men's XL Navy Herringbone 1/4 Zip Mock Neck Pullover",
-      "brand": "Peter Millar",
-      "tier": "S",
-      "price": 64.5,
-      "original_price": 155,
-      "discount_percent": 58.4,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/960259115991?_skw=Peter+Millar+men%27s+quarter+zip&hash=itemdf93e74bd7:g:hnIAAeSw50hrDiAS&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mHBiDwy3A%2B%2B9tmNC0NfnEvXbQarJnVTAFnB7NIEpg3V%2BkZvhOKoUw4ic8yyicwyIMSEV8W0ob5cVeKF2Tzrhn7ApqeMLs4fN0mZU1xteq9yh97lnFlXbn150R5sMsIO9X9GOo52ZNI5lKVqNQKi%2Bn4%2F%2BKtZFlchY%2BqXbVSr3uxEQfvg8aumjv7vN0JE8iJh7d2YHRsPIuTfgPVLeAbC9jqmDDNqshV4DyY%2F%2Bv6OQ24rhjNLI8cbREG3fMQT8N8u2HHPxWWOojgkUR2jlSrL43y6rHVDpUMZwuGBOw5AVjUT%2BdqKHl%2F6CEZcA8CO3b8frg%3D",
-      "image_url": "https://i.ebayimg.com/images/g/hnIAAeSw50hrDiAS/s-l225.jpg",
-      "color": "Peter Millar Crown Sport Men's XL Navy Herringbone 1/4 Zip Mock Neck Pullover",
-      "available_sizes": [
-        "S",
-        "XL"
-      ]
-    },
-    {
       "title": "New Lululemon Half Zip Pullover Mens XL Light Blue Colorblock Active Running Top",
       "brand": "Lululemon",
       "tier": "?",
@@ -2522,7 +2392,7 @@
       "original_price": 95,
       "discount_percent": 58.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/287765868313?_skw=Lululemon+men%27s+quarter+zip&hash=item43002eaf19:g:BuoAAeSwF8Rq~mE5&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nozNNZn8Opw8ct4RmLEIg%2B%2F%2BE3tdfGhI1QdNpFRexW0AH8cj9677L%2BOebFGbssSprE16cIR%2FwNhMCScgk43zzNIJbQk2IQRs3q8gmXkfSHwaBXgpgyQA5k%2FsMNnVIMWSxzKs5kWKIwJBYDTdk0JPHUtocmElpr%2F8Fcc%2FxCw%2BJ13fbUIb7FRNfKlSpzVZ9qJ5MpYf%2B2nx676whBMmQHUPIPzoy80j6ldUmWYgor2lx5LhGCUFRH2sV4ZQORG%2FvAUrFmtPB9D4vfGySzPjH2oh0G9SOe1Jg5eGhkotYQpoKpxv4fSc1hmJ7t0BejKbd4eKg%3D",
+      "url": "https://www.ebay.com/itm/287765868313?_skw=Lululemon+men%27s+quarter+zip&hash=item43002eaf19:g:BuoAAeSwF8Rq~mE5",
       "image_url": "https://i.ebayimg.com/images/g/BuoAAeSwF8Rq~mE5/s-l225.jpg",
       "color": "New Lululemon Half Zip Pullover Mens XL Light Blue Colorblock Active Running Top",
       "available_sizes": [
@@ -2578,32 +2448,16 @@
       ]
     },
     {
-      "title": "Lululemon Men's Navy Blue Short Sleeve Camp Collar Button-Up Shirt M",
-      "brand": "Lululemon",
-      "tier": "?",
-      "price": 40.0,
-      "original_price": 95,
-      "discount_percent": 57.9,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/820418559935?_skw=Lululemon+men%27s+short&hash=itembf04c1bfbf:g:7~4AAeSwTh1rDdm~",
-      "image_url": "https://i.ebayimg.com/images/g/7~4AAeSwTh1rDdm~/s-l225.jpg",
-      "color": "Lululemon Men's Navy Blue Short Sleeve Camp Collar Button-Up Shirt M",
-      "available_sizes": [
-        "S",
-        "M"
-      ]
-    },
-    {
-      "title": "Banana Republic NEW - Gray pullover sweatshirt men's size -L",
+      "title": "TWO Banana Republic Men's Pull On Short, Color: Gray -  Blue, Size: L",
       "brand": "Banana Republic",
       "tier": "?",
-      "price": 40.0,
+      "price": 39.95,
       "original_price": 95,
       "discount_percent": 57.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/227639125258?_skw=Banana+Republic+men%27s+sweatshirt&hash=item350059650a:g:cnoAAeSwAd5rDSlY&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lYnLgqDRECxEgVkBUIG8wUgLZdpBlJcpkRyfS%2B0vhKpDsdXN9SLiTK9ey%2BonfI9J8ENZ%2FxZCbFy4MMn4RgfC4yNsWClqc7PZ%2BDz2x4vvv4%2B2J4FOzm8v%2FyYvc6P0JeZNM%2ByNvSSPy9jjBzONp8hA1oLuVanXieDL9L6W9RFSHmL3goHiAAWDR%2BuDcmmQ2uZ0XhbwH485nWBgzSPlqq2TEztArHR2ebpXgTfuFTmJCblPz43K%2BvMGJMH475EqrVfqaVXbV9HxxFN1MIdtMOCpfvDWuqgUWNbPO7J2GsYDYNYGxTnAa65d4jFyTuJlhRwOE%3D",
-      "image_url": "https://i.ebayimg.com/images/g/cnoAAeSwAd5rDSlY/s-l225.jpg",
-      "color": "Banana Republic NEW - Gray pullover sweatshirt men's size -L",
+      "url": "https://www.ebay.com/itm/298715085001?_skw=Banana+Republic+men%27s+short&hash=item458cce78c9:g:2HkAAeSwS8Jqutkm",
+      "image_url": "https://i.ebayimg.com/images/g/2HkAAeSwS8Jqutkm/s-l225.jpg",
+      "color": "TWO Banana Republic Men's Pull On Short, Color: Gray -  Blue, Size: L",
       "available_sizes": [
         "S",
         "L"
@@ -2617,7 +2471,7 @@
       "original_price": 95,
       "discount_percent": 57.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/298728541984?_skw=Banana+Republic+men%27s+sweatshirt&hash=item458d9bcf20:g:430AAeSwcttqvygu&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nmL9bUC81xWLLIe5tv7Y%2Ffg%2BlLoHcIHJIz8iDmpCNA1Ud2yGu4WmW8acifx9YeYKDHnxEQO6PkymEWl0Y0ehEcLYdjuYadU%2Fq6NpJ5qcqGaE%2BBvOXt7CDHJ0g0n6xjpX357%2Blw095E%2BCkcaPS7w6PCYbUqi29EPNT3r3bM91tvrA9LkWVBkOU3l6njNwHBx9OGH6AwQx%2BxRAB%2Bi7CJKS4gfyXK8lJLu9UmC8qedujwje2N1mmenGbfgU4BdTJ2ebl%2BgwRdlpKasg3O4qccgchbRav7cNHWz2o74mvO71piPmwT%2F1jeEVjcfC%2FF64WBdGg%3D",
+      "url": "https://www.ebay.com/itm/298728541984?_skw=Banana+Republic+men%27s+sweatshirt&hash=item458d9bcf20:g:430AAeSwcttqvygu&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nmL9bUC81xWLLIe5tv7Y%2Ffg%2BlLoHcIHJIz8iDmpCNA1Ud2yGu4WmW8acifx9YeYKDHnxEQO6PkymEWl0Y0ehEcLYdjuYadU%2Fq6NpJ5qcqGaE%2BBvOXt7CDHJ0g0n6xjpX0e%2BVWB65MJ2%2BmVy9sxQi9vxbew13ig8RVH6STIdEdNO6yyQdD9R1PfFPhjYwpIhkrPk97LYtoQeYRzHPiE6Uyl7m1GCArr0VGesOluygh7F72zJ5nLfi19qWAGDFOcnvPEuSG3eqjjDEB8aJ3iDxgZxoyZWLWLyHtO1UJdGrc2a7TEP0JuCURyV88P5Fi67QQ%3D",
       "image_url": "https://i.ebayimg.com/images/g/430AAeSwcttqvygu/s-l225.jpg",
       "color": "Banana Republic Sweatshirt Mens Large Gray Travel Safari Crewneck Pullover NEW",
       "available_sizes": [
@@ -2625,16 +2479,16 @@
       ]
     },
     {
-      "title": "Polo Ralph Lauren Men's Cotton Cable Knit 1/4 Zip Pullover Sweater Ivory Large",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 55.0,
-      "original_price": 130,
-      "discount_percent": 57.7,
+      "title": "Banana Republic NEW - Gray pullover sweatshirt men's size -L",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 40.0,
+      "original_price": 95,
+      "discount_percent": 57.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/147702609956?_skw=Polo+Ralph+Lauren+men%27s+sweater&hash=item2263c2f824:g:ygIAAeSw-WFrCewm",
-      "image_url": "https://i.ebayimg.com/images/g/ygIAAeSw-WFrCewm/s-l225.jpg",
-      "color": "Polo Ralph Lauren Men's Cotton Cable Knit 1/4 Zip Pullover Sweater Ivory Large",
+      "url": "https://www.ebay.com/itm/227639125258?_skw=Banana+Republic+men%27s+sweatshirt&hash=item350059650a:g:cnoAAeSwAd5rDSlY&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lYnLgqDRECxEgVkBUIG8wUgLZdpBlJcpkRyfS%2B0vhKpDsdXN9SLiTK9ey%2BonfI9J8ENZ%2FxZCbFy4MMn4RgfC4yNsWClqc7PZ%2BDz2x4vvv4%2B2J4FOzm8v%2FyYvc6P0JeZNMrzuTvm78lizDqP2p%2B%2FwJ8OWVp9U5z7dr1oFaL54YhKomicGD1gWDbVoOWTAQiW%2B9iB5pKn32rfEcuFlM7bjOKvVi5rvCzwO%2BwwuTqxpY%2BPFN0zRjhgdQDS3%2Fhk%2BQTF1Nf8i6AgJEpTRI9csO9So2z6KD6ZGtQFmddeCNnQ5KU7B3Yu%2FOslpVB%2BpDHRSKoVhQ%3D",
+      "image_url": "https://i.ebayimg.com/images/g/cnoAAeSwAd5rDSlY/s-l225.jpg",
+      "color": "Banana Republic NEW - Gray pullover sweatshirt men's size -L",
       "available_sizes": [
         "S",
         "L"
@@ -2656,38 +2510,6 @@
       ]
     },
     {
-      "title": "J.CREW Men's Merino Blend Knit Collared Pullover Sweater Navy Blue L BK247 NWT",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 39.0,
-      "original_price": 90,
-      "discount_percent": 56.7,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/267856706649?_skw=J.Crew+men%27s+sweater&hash=item3e5d80fc59:g:zm8AAeSw4HJrCikD&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m%2FCv40GG%2FT8jZXQY6R97AwtDYMqYaqwqP7J4BMln6QMsSIKo6lBvY9hq9eL4FIwGZ605qWdbND8SSMWPc98y1%2FE1Lcw%2F0ZhPN4hEGHrsLqu1qZ5HixQSWMbLGcHexBN0Nq2m1jWqzCJ7q0d9w3sCZJITEsfODUn34GBPRB5ZB081wivRWXKLhNlKdrQ4uSn7HQXcxGabDjRP5NZ2G0my9%2FOvoTyOV2NjmUlcsvy%2B0Sg%2BNEJMcoD55%2BogEXmPf8dcGCGY5T4oTa8YTwBiMr9ypGL5VbmgNEK03fL%2BVVeeu7%2FA%3D%3D",
-      "image_url": "https://i.ebayimg.com/images/g/zm8AAeSw4HJrCikD/s-l225.jpg",
-      "color": "J.CREW Men's Merino Blend Knit Collared Pullover Sweater Navy Blue L BK247 NWT",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
-      "title": "J Crew Men\u2019s Large 100% Merino Wool Quarter Zip Sweater Grey NWOT Warm",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 38.99,
-      "original_price": 90,
-      "discount_percent": 56.7,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/206573299772?_skw=J.Crew+men%27s+quarter+zip&hash=item3018ba683c:g:8SIAAeSwdeNo58ra",
-      "image_url": "https://i.ebayimg.com/images/g/8SIAAeSwdeNo58ra/s-l225.jpg",
-      "color": "J Crew Men\u2019s Large 100% Merino Wool Quarter Zip Sweater Grey NWOT Warm",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
       "title": "J.Crew Knit Goods Men\u2019s Large Gray Jogger Sweatpants NWT BJ862",
       "brand": "J.Crew",
       "tier": "A",
@@ -2695,27 +2517,12 @@
       "original_price": 90,
       "discount_percent": 56.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/398431198371?_skw=J.Crew+men%27s+jogger&hash=item5cc4599ca3:g:Ht4AAeSwVBZqtpea&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nBJtRRU0mb1GFfLQ%2FjldxIQQXHFaj%2FP6KgEO7Up27jFETef0ttmGMBHFxFeIikQPr2ygchqkYlZvVt%2BHzBSJvmfbgdpBukBaNkcIKV%2BvzH2GJ0R1%2FQ9M%2Fy7d%2BrWjtYSRVfOEAc9bZjFue%2FUHJajGhm7fkZvNP8wJ6mwYgu%2B5NXooIIZjDqcXAP%2BtOc2Ws5rrHDo6BThQoME3Ef1k0ExZk60a4mHlQsLOBoXdmaZDGDI1uwtnphYx7G%2FKhTYVxNDSk%2FWqonG2mUlVM%2BjAUgJHaG1Fl4GvocI6SivvABt%2BSHqA%3D%3D",
+      "url": "https://www.ebay.com/itm/398431198371?_skw=J.Crew+men%27s+jogger&hash=item5cc4599ca3:g:Ht4AAeSwVBZqtpea",
       "image_url": "https://i.ebayimg.com/images/g/Ht4AAeSwVBZqtpea/s-l225.jpg",
       "color": "J.Crew Knit Goods Men\u2019s Large Gray Jogger Sweatpants NWT BJ862",
       "available_sizes": [
         "S",
         "L"
-      ]
-    },
-    {
-      "title": "J.Crew Mens Size Medium '83 Fleece Sweatpants Navy Blue Joggers CO177 NEW",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 39.0,
-      "original_price": 90,
-      "discount_percent": 56.7,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/820304248798?_skw=J.Crew+men%27s+jogger&hash=itembefdf17fde:g:aAEAAeSwMcdqlzIP",
-      "image_url": "https://i.ebayimg.com/images/g/aAEAAeSwMcdqlzIP/s-l225.jpg",
-      "color": "J.Crew Mens Size Medium '83 Fleece Sweatpants Navy Blue Joggers CO177 NEW",
-      "available_sizes": [
-        "M"
       ]
     },
     {
@@ -2742,7 +2549,7 @@
       "original_price": 115,
       "discount_percent": 56.6,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/287654893810?_skw=Vineyard+Vines+men%27s+sweatshirt&hash=item42f99158f2:g:pukAAeSwioRoA5Ya&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kyS%2FlIXknIIMDT51aWJEcUOAxT9aOsF%2F5w37ZvTORTuycw1whc7EmoTznLQYoZlTQme94QEukcYJkD3pN7eDvgKx1x%2FIZmKDsJH82nOxCZpz6uk598dMtAw5CV0x0SxZpi2Ca6UO4QbsXvOR%2BPePSPijF2Lv%2BFqHW6RIb8kyI6lpMRLjvYBPVRlSHaThxbXaoWoD%2BNUVpwc2P2U%2BlsOlInOWrW%2F1j0m2Nl7Exll1HwxLVuYoBFqEP6FG4I6EV6SgWGwEwHJeaqZNegA4A%2FkCPbU%2BxICmaFMfxUaJGEd%2FrEQhxhOm0mfXEYQLezLOQitvI%3D",
+      "url": "https://www.ebay.com/itm/287654893810?_skw=Vineyard+Vines+men%27s+sweatshirt&hash=item42f99158f2:g:pukAAeSwioRoA5Ya&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kyS%2FlIXknIIMDT51aWJEcUOAxT9aOsF%2F5w37ZvTORTuycw1whc7EmoTznLQYoZlTQme94QEukcYJkD3pN7eDvgKx1x%2FIZmKDsJH82nOxCZpz6uk598dMtAw5CV0x0SxZpb14juvHgqM6t13xD0vtj7Lp%2BgRGxuYlEw7Y0NZOJFIDW4SuyelCiJAAgNQfEJlFiwAYoKh92p2IaSTTprjOOjwV7pEAsUrtb2qBh86dWHGA9k9ljR6GWYnottw78jnlO1bYwKhvNkeKOronJK5EIpYwqa3src4zx96ZSKjpcN035CH0HSZt33Qc1RkOEhHRE%3D",
       "image_url": "https://i.ebayimg.com/images/g/pukAAeSwioRoA5Ya/s-l225.jpg",
       "color": "NWT Vineyard Vines Men\u2019s LARGE Colorblock Fleece Crewneck Sweatshirt, Navy Blue",
       "available_sizes": [
@@ -2763,6 +2570,21 @@
       "color": "NWT Vineyard Vines Performance Club 1/4 Zip Men\u2019s Size MEDIUM Jet Black NEW",
       "available_sizes": [
         "S",
+        "M"
+      ]
+    },
+    {
+      "title": "Vineyard Vines On The Go Ultimate Gray Button Overshirt Jacket Mens Medium $148",
+      "brand": "Vineyard Vines",
+      "tier": "S",
+      "price": 49.99,
+      "original_price": 115,
+      "discount_percent": 56.5,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/407343282715?_skw=Vineyard+Vines+men%27s+overshirt&hash=item5ed78d3a1b:g:oXEAAOSwQJFncCFZ",
+      "image_url": "https://i.ebayimg.com/images/g/oXEAAOSwQJFncCFZ/s-l225.jpg",
+      "color": "Vineyard Vines On The Go Ultimate Gray Button Overshirt Jacket Mens Medium $148",
+      "available_sizes": [
         "M"
       ]
     },
@@ -2810,7 +2632,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MKF2609-DUY_Faherty_x_Parks_Project_National_Parks_Ss_Sunwashed_Tee_OM_FRONT_CROP_1_Web.jpg?v=1785154397",
       "color": "Dune Navy",
       "available_sizes": [
-        "L",
         "M",
         "S",
         "XL"
@@ -2867,6 +2688,53 @@
         "M",
         "XL",
         "XS",
+        "XXL"
+      ]
+    },
+    {
+      "title": "Peter Millar Men's XXL Cotton Navy/Green Striped Short Sleeve Polo Shirt NEW",
+      "brand": "Peter Millar",
+      "tier": "S",
+      "price": 68.5,
+      "original_price": 155,
+      "discount_percent": 55.8,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/168871290417?_skw=Peter+Millar+men%27s+short&hash=item2751836631:g:bEEAAeSwmkpqLdXE",
+      "image_url": "https://i.ebayimg.com/images/g/bEEAAeSwmkpqLdXE/s-l225.jpg",
+      "color": "Peter Millar Men's XXL Cotton Navy/Green Striped Short Sleeve Polo Shirt NEW",
+      "available_sizes": [
+        "S",
+        "XXL"
+      ]
+    },
+    {
+      "title": "Banana Republic Repreve Men's Navy Blue Knit Crewneck Pullover Sweater XL",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 42.0,
+      "original_price": 95,
+      "discount_percent": 55.8,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/920204058850?_skw=Banana+Republic+men%27s+sweater&hash=itemd6406fa0e2:g:tOgAAeSw0K9rDkj0",
+      "image_url": "https://i.ebayimg.com/images/g/tOgAAeSw0K9rDkj0/s-l225.jpg",
+      "color": "Banana Republic Repreve Men's Navy Blue Knit Crewneck Pullover Sweater XL",
+      "available_sizes": [
+        "S",
+        "XL"
+      ]
+    },
+    {
+      "title": "Long-Sleeve Sunwashed Tee - Dune Navy",
+      "brand": "Faherty",
+      "tier": "A",
+      "price": 39.0,
+      "original_price": 88.0,
+      "discount_percent": 55.7,
+      "source": "Faherty",
+      "url": "https://www.fahertybrand.com/products/ls-sunwashed-tee-dune-navy",
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/HO25-FAHERTY-Mens-MKS2513-DUY-Ls_Sunwashed_Tee-Dune_Navy_OM_FRONT_CROP_1_Web.jpg?v=1765382619",
+      "color": "Dune Navy",
+      "available_sizes": [
         "XXL"
       ]
     },
@@ -2928,8 +2796,8 @@
       "image_url": "https://i.ebayimg.com/images/g/f94AAOSwli9m8jxN/s-l225.jpg",
       "color": "NWT $79 J.Crew Men's XXL Fleece Jogger Sweatpants Cotton Deep Navy Loungewear",
       "available_sizes": [
-        "XXL",
-        "S"
+        "S",
+        "XXL"
       ]
     },
     {
@@ -2940,7 +2808,7 @@
       "original_price": 155,
       "discount_percent": 54.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/147695766062?_skw=Peter+Millar+men%27s+t-shirt&hash=item22635a8a2e:g:sd0AAeSwzkRqmhvg&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mfmbGD91Sfb0Wnz%2F44NGjo1xn8eXz2NcWekO0LrD6mDTaWlWsWxLRbfxmrciQ7ltIJP4ziu4ygpXVrjvHCo7DO%2FryP3dJTt%2F1rvzAQHq%2BDoofs%2BXG6pE1Bhms%2BtGx4Gc%2BCY2L5VPIXjNKTqe1pvHPVpmaECy8tDiX6H5O%2FQIhTYb9h87aTamiVAutwTAwdbSKrK09wU0KhibBojs7eJrQaIfbKEVsuU18FMGyXlwObEWRnr3JevqmrorPF1D64YuT4z6AfzRhJCS92K0dy%2BFDbF7Zt%2BW5sM%2Blt8lvODyXNXC46tdf20Mj6op5ydkUFRzc%3D",
+      "url": "https://www.ebay.com/itm/147695766062?_skw=Peter+Millar+men%27s+t-shirt&hash=item22635a8a2e:g:sd0AAeSwzkRqmhvg&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mfmbGD91Sfb0Wnz%2F44NGjo1xn8eXz2NcWekO0LrD6mDTaWlWsWxLRbfxmrciQ7ltIJP4ziu4ygpXVrjvHCo7DO%2FryP3dJTt%2F1rvzAQHq%2BDoofs%2BXG6pE1Bhms%2BtGx4Gc8o0roAaHXVhbb2KkhKoT%2FIXvjx19cWZvfWrZYOfUAx0vS%2FePMZYVT0SIwjdlWsU39w3T99Gs08%2FMI3ppUmJKHGR3eSEz3eD11RCdzEPKIDdFv11vdx5xovpdhn6WgmYMMdYIT%2F9DyCdJEthwM3Ek2%2FWd9AjGbHTDmJOjvcY%2BIykNw1gh0aFVEaZHbskoDwjVI%3D",
       "image_url": "https://i.ebayimg.com/images/g/sd0AAeSwzkRqmhvg/s-l225.jpg",
       "color": "PETER MILLAR Men's LARGE Colt Short Sleeve Striped T-Shirt Summer Ivory NEW $160",
       "available_sizes": [
@@ -3020,7 +2888,7 @@
       "original_price": 120,
       "discount_percent": 54.2,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/168135986994?_skw=Brooks+Brothers+men%27s+sweatshirt&hash=item2725af8f32:g:wnIAAeSw01Fpgv~m&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m%2Bm%2F3nL7mTPi1Z%2F%2BD4LyQr2J%2FXvwWfLjmfH4BtESvP5E96qFj5TO8gDi0CYCBF0zVdvWPzA3sdkwbSDmZdQndO74ui0zluKfJkfotAerjQmGRlas8cYARlc5zAmUKcLOyJpIQ87x%2Fi9An5XqbcRWe2YI0G%2FH2Iic01Qi2BxTtiNEq99H%2B9tIsc9dsruaIQpfISOIwFvLEZIXBcuDphGf3z4jgTPcN%2Fu0RzdRNK9SHw%2BNChyE7eIdlCNFtEmrBDt8d2YsKymmzc5Bq2A0E%2F07E9DvRhXsbMo%2B9u7Z6Vf7rpY9u6Qr%2BR9gdBKjysuwewNbk%3D",
+      "url": "https://www.ebay.com/itm/168135986994?_skw=Brooks+Brothers+men%27s+sweatshirt&hash=item2725af8f32:g:wnIAAeSw01Fpgv~m&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m%2Bm%2F3nL7mTPi1Z%2F%2BD4LyQr2J%2FXvwWfLjmfH4BtESvP5E96qFj5TO8gDi0CYCBF0zVdvWPzA3sdkwbSDmZdQndO74ui0zluKfJkfotAerjQmGRlas8cYARlc5zAmUKcLOza79vt00EBT0yzI9e9eKs1D%2Bh7eqG6rhD5Xc4iRj9c8X75kBbc6zT8nhlD1K4v2iSQsq3sBYGzgNoZ7pqa7P0uEvhRw4rUG%2FGQONb7lGiimQOLHBdkQ%2FGaG4EQTdW%2BgAQgB9D%2FzfNUrbDnuq5rBczmxDKGExEzOewEFzsYOzHce3ObSwXe3aDn0xFBEzS5Hms%3D",
       "image_url": "https://i.ebayimg.com/images/g/wnIAAeSw01Fpgv~m/s-l225.jpg",
       "color": "Brooks Brothers Sweatshirt Mens XL Gray Full Zip Mock Neck Lined Logo Stretch",
       "available_sizes": [
@@ -3059,22 +2927,6 @@
       ]
     },
     {
-      "title": "Classic Fit Long Sleeve Crew Sweatshirt \u2013 Black",
-      "brand": "Bills Khakis",
-      "tier": "A",
-      "price": 73.0,
-      "original_price": 158.0,
-      "discount_percent": 53.8,
-      "source": "Bills Khakis",
-      "url": "https://billskhakis.com/products/classic-fit-long-sleeve-crew-sweatshirt-black",
-      "image_url": "https://cdn.shopify.com/s/files/1/0159/3242/4246/files/LSCS-_COBL.jpg?v=1756221309",
-      "color": "Black",
-      "available_sizes": [
-        "L",
-        "M"
-      ]
-    },
-    {
       "title": "Lululemon Mens Medium Jersey Short 6\"In Heathered Navy Blue",
       "brand": "Lululemon",
       "tier": "?",
@@ -3082,7 +2934,7 @@
       "original_price": 95,
       "discount_percent": 53.7,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/840021789597?_skw=Lululemon+men%27s+short&hash=itemc395334b9d:g:SDwAAeSwjiZqz81c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nE9oySwz4nzNtE7jn6bMepMu4s7QieiB6BrnSTL9iOT9BeHMAUSYwTuaL2UT7%2FVt%2FRu5USksSivpM7X7ecvyadtlOljofOiHZdThzHDmElNA96iKoWzuhZIlIAGfyGrqQ6WtG3pGwQxafuw86Jl5tCWZm1GPK%2FOUvdOw1qw7UKovFbDG1TNRdaUyK4HcCZg7xP%2F4kpkexATh8gNBdokB7By3FfCOI8dSQ61H7rwcagiV8fYcmfYLLd5%2B18I5tkWAY8jZRtXtEpkLJOIkImR1afz9vSG7zLlHxxlKBArCOOMA%3D%3D",
+      "url": "https://www.ebay.com/itm/840021789597?_skw=Lululemon+men%27s+short&hash=itemc395334b9d:g:SDwAAeSwjiZqz81c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nE9oySwz4nzNtE7jn6bMepMu4s7QieiB6BrnSTL9iOT9BeHMAUSYwTuaL2UT7%2FVt%2FRu5USksSivpM7X7ecvyadtlOljofOiHZdThzHDmElNA96iKoWzuhZIlIAGfyGrqQLYkoGlvGeHIVWlrKZobYhF3KAI0MJ3Zxkgs7B24rfuwjrO849zPoU%2BbzsrZ88xFt7jvEF5J8hBpQKqVsTg6v%2FWHCIrn6N1A1AuLlJVt0GYh771j11T5u0SnT0dPCzZ1njDpSfFl8%2BFzYagC1upJOHcn8ah%2FrqzZWyJMqqE4eahA%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/SDwAAeSwjiZqz81c/s-l225.jpg",
       "color": "Lululemon Mens Medium Jersey Short 6\"In Heathered Navy Blue",
       "available_sizes": [
@@ -3156,8 +3008,23 @@
       "available_sizes": [
         "L",
         "M",
-        "XL",
         "XS"
+      ]
+    },
+    {
+      "title": "Whitewater Hoodie - Stone Brown Stripe",
+      "brand": "Faherty",
+      "tier": "A",
+      "price": 89.0,
+      "original_price": 188.0,
+      "discount_percent": 52.7,
+      "source": "Faherty",
+      "url": "https://www.fahertybrand.com/products/whitewater-hoodie-stone-brown-stripe",
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MQF2623-ZBZ_Whitewater_Hoodie_OM_FRONT_CROP_1_Web.jpg?v=1786714041",
+      "color": "Stone Brown Stripe",
+      "available_sizes": [
+        "S",
+        "XXL"
       ]
     },
     {
@@ -3210,24 +3077,6 @@
       ]
     },
     {
-      "title": "Linen Shirt \u2013 Standard Fit",
-      "brand": "Bills Khakis",
-      "tier": "A",
-      "price": 111.0,
-      "original_price": 228.0,
-      "discount_percent": 51.3,
-      "source": "Bills Khakis",
-      "url": "https://billskhakis.com/products/linen-shirt-standard-fit",
-      "image_url": "https://cdn.shopify.com/s/files/1/0159/3242/4246/files/LSSF-LNHGHEATHERGREYLINEN.jpg?v=1772725544",
-      "color": "Heather Grey",
-      "available_sizes": [
-        "L",
-        "M",
-        "XL",
-        "XXL"
-      ]
-    },
-    {
       "title": "Barbour Mens Large Charcoal Gray 100% Lambswool Sweater Scotland D1208 NWT",
       "brand": "Barbour",
       "tier": "S",
@@ -3254,9 +3103,9 @@
       "image_url": "https://i.ebayimg.com/images/g/JC0AAeSwQdhp~fif/s-l225.jpg",
       "color": "Barbour Glendale Overshirt Jacket  Stone New U.K  XXX-Large XXXL (U.S XXL)",
       "available_sizes": [
-        "XXL",
         "S",
-        "L"
+        "L",
+        "XXL"
       ]
     },
     {
@@ -3306,7 +3155,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MBS2641-IDI_0060_Web.jpg?v=1776890366",
       "color": "Ivory Desert Stripe",
       "available_sizes": [
-        "L",
         "M",
         "S",
         "XL"
@@ -3421,7 +3269,6 @@
       "color": "Heather Grey",
       "available_sizes": [
         "L",
-        "M",
         "XL",
         "XS"
       ]
@@ -3459,7 +3306,6 @@
       "available_sizes": [
         "L",
         "M",
-        "XL",
         "XS",
         "XXL"
       ]
@@ -3635,18 +3481,19 @@
       ]
     },
     {
-      "title": "Polo Ralph Lauren Mens XXL Heather Gray Crewneck Fleece Sweatshirt NWT 0277",
+      "title": "*NEW- POLO RALPH LAUREN MENS CLASSIC \u00bd Zip COTTON SWEATER - BLACK/GREEN - M - XL",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
-      "price": 65.0,
-      "original_price": 130,
+      "price": 49.99,
+      "original_price": 99.99,
       "discount_percent": 50.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/137973009264?_skw=Polo+Ralph+Lauren+men%27s+sweatshirt&hash=item201fd50b70:g:9xQAAeSwcUFrDCi2",
-      "image_url": "https://i.ebayimg.com/images/g/9xQAAeSwcUFrDCi2/s-l225.jpg",
-      "color": "Polo Ralph Lauren Mens XXL Heather Gray Crewneck Fleece Sweatshirt NWT 0277",
+      "url": "https://www.ebay.com/itm/226469660665?_skw=Polo+Ralph+Lauren+men%27s+sweater&hash=item34baa4c7f9:g:1a4AAeSwBgVq4yy~",
+      "image_url": "https://i.ebayimg.com/images/g/1a4AAeSwBgVq4yy~/s-l225.jpg",
+      "color": "*NEW- POLO RALPH LAUREN MENS CLASSIC \u00bd Zip COTTON SWEATER - BLACK/GREEN - M - XL",
       "available_sizes": [
-        "XXL"
+        "M",
+        "XL"
       ]
     },
     {
@@ -3661,8 +3508,8 @@
       "image_url": "https://i.ebayimg.com/images/g/IkkAAeSw4TxpXIw0/s-l225.jpg",
       "color": "NWT Barbour Rhobell Tailored Check Overshirt XL Men\u2019s Fleece Jacket Grey Marl",
       "available_sizes": [
-        "XL",
-        "S"
+        "S",
+        "XL"
       ]
     },
     {
@@ -3715,51 +3562,18 @@
       ]
     },
     {
-      "title": "J.Crew Men's Beige Textured Terry Knit Crewneck Sweatshirt Cotton Blend Large",
+      "title": "J.Crew Mens Performance Half-Zip Pullover Gray UPF 50+ Size M NWT $98",
       "brand": "J.Crew",
       "tier": "A",
-      "price": 24.99,
-      "original_price": 49.99,
+      "price": 45.0,
+      "original_price": 90,
       "discount_percent": 50.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/366753488437?_skw=J.Crew+men%27s+sweatshirt&hash=item5564361e35:g:oTAAAeSwyLdq18x-",
-      "image_url": "https://i.ebayimg.com/images/g/oTAAAeSwyLdq18x-/s-l225.jpg",
-      "color": "J.Crew Men's Beige Textured Terry Knit Crewneck Sweatshirt Cotton Blend Large",
+      "url": "https://www.ebay.com/itm/227630799505?_skw=J.Crew+men%27s+quarter+zip&hash=item34ffda5a91:g:Nx8AAeSwM95rBhsR&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mllldcT5Kqjb1RmRE73V%2F8dTMeK1nDANclvvCCzg4Mzwhs6ReBPMSViW2bn8ry0qGM06lnmV8ewAnoXRZzHvDYuMboNHC6mU6an7cY7vmc9hJZ3O5VLXOI%2F31SnxNz1oGir5MUazFHQZUP9hGCx0CAjrvcqflugUavyiN%2FkOMy6rEDMKN9oQdU4mA%2FTq%2FJ01ZhX82%2B7c%2FfqGxE35nmn%2F04xIhuyDxrh1k85GluoPBerKeYCkUp9%2FetDLiQ6hdkhaEAlqkRhiFig%2F3QWYp7NxMDjVxnqv3zzuY33JBVoeaghg%3D%3D",
+      "image_url": "https://i.ebayimg.com/images/g/Nx8AAeSwM95rBhsR/s-l225.jpg",
+      "color": "J.Crew Mens Performance Half-Zip Pullover Gray UPF 50+ Size M NWT $98",
       "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
-      "title": "J.Crew Men's Charcoal Gray Waffle Knit Crewneck Sweatshirt Cotton Blend Medium",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 24.99,
-      "original_price": 49.99,
-      "discount_percent": 50.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/860073954835?_skw=J.Crew+men%27s+sweatshirt&hash=itemc840670e13:g:2ZMAAeSwBWNq19Ny",
-      "image_url": "https://i.ebayimg.com/images/g/2ZMAAeSwBWNq19Ny/s-l225.jpg",
-      "color": "J.Crew Men's Charcoal Gray Waffle Knit Crewneck Sweatshirt Cotton Blend Medium",
-      "available_sizes": [
-        "S",
         "M"
-      ]
-    },
-    {
-      "title": "Banana Republic Men's Navy Quarter-Zip Sweater Size L",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 25.0,
-      "original_price": 50.0,
-      "discount_percent": 50.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/358626803391?_skw=Banana+Republic+men%27s+quarter+zip&hash=item537fd2bebf:g:jZEAAeSwyF9qHfA3&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lZG17bVBGfRcOLp1hFJqVEK2uj2aAPtg9%2FAc1R65OoGAPX69nKc0KLkeECVgEgv5cecxUK5K%2FXbwPAP1LvWAX3epYf3Q8Yfo08SIptDvYCnyEDgG8DlNlCWd%2FdMgeT3yiONf8SN0VziJymycVLUonatSzFxFBC6u0BRR7EFacCOSg2f1Dg%2BzO%2FVRfFeIFN9rZGf0tgxwgWbsGAOj1k5hU7x9pVH7hQx57P%2BBSbo94SmlK0%2BkqCkUpYH1OA2dYLga2U9wo9BeX1QLa%2Fcyou%2FTQXLDpXXQCKCF%2F01Lc2sl94Cfe%2FDaIPK2qM9AfizTvn0hg%3D",
-      "image_url": "https://i.ebayimg.com/images/g/jZEAAeSwyF9qHfA3/s-l225.jpg",
-      "color": "Banana Republic Men's Navy Quarter-Zip Sweater Size L",
-      "available_sizes": [
-        "S",
-        "L"
       ]
     },
     {
@@ -3775,22 +3589,6 @@
       "color": "Vineyard Vines Mens Saltwater Fleece Joggers Gray 1L001082-039 Medium NWT",
       "available_sizes": [
         "M"
-      ]
-    },
-    {
-      "title": "NWT MEN'S PETER MILLAR CREW NECK SWEATER, SIZE: L, COLOR: NAVY (M7.29)",
-      "brand": "Peter Millar",
-      "tier": "S",
-      "price": 80.0,
-      "original_price": 155,
-      "discount_percent": 48.4,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/398355267563?_skw=Peter+Millar+men%27s+sweater&hash=item5cbfd2ffeb:g:d9gAAeSwWoVqmZF6",
-      "image_url": "https://i.ebayimg.com/images/g/d9gAAeSwWoVqmZF6/s-l225.jpg",
-      "color": "NWT MEN'S PETER MILLAR CREW NECK SWEATER, SIZE: L, COLOR: NAVY (M7.29)",
-      "available_sizes": [
-        "S",
-        "L"
       ]
     },
     {
@@ -3810,18 +3608,33 @@
       ]
     },
     {
-      "title": "Lululemon Metal Vent Tech Mens L Beige Abstract Crew Neck Breathable Stretch Tee",
+      "title": "Lululemon T-Shirt Mens L Black Metal Vent Tech SS 2.0 Breathable Stretch",
       "brand": "Lululemon",
       "tier": "?",
       "price": 49.0,
       "original_price": 95,
       "discount_percent": 48.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/198833750929?_skw=Lululemon+men%27s+t-shirt&hash=item2e4b6a4391:g:FbgAAeSwPARrDImj",
-      "image_url": "https://i.ebayimg.com/images/g/FbgAAeSwPARrDImj/s-l225.jpg",
-      "color": "Lululemon Metal Vent Tech Mens L Beige Abstract Crew Neck Breathable Stretch Tee",
+      "url": "https://www.ebay.com/itm/198833859502?_skw=Lululemon+men%27s+t-shirt&hash=item2e4b6bebae:g:3foAAeSwfRFrDJ~r",
+      "image_url": "https://i.ebayimg.com/images/g/3foAAeSwfRFrDJ~r/s-l225.jpg",
+      "color": "Lululemon T-Shirt Mens L Black Metal Vent Tech SS 2.0 Breathable Stretch",
       "available_sizes": [
         "L"
+      ]
+    },
+    {
+      "title": "Hoodie At Ease Textured Grey Mens XL Lululemon (not sun-faded)",
+      "brand": "Lululemon",
+      "tier": "?",
+      "price": 49.0,
+      "original_price": 95,
+      "discount_percent": 48.4,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/227642414179?_skw=Lululemon+men%27s+sweatshirt&hash=item35008b9463:g:sroAAeSwxQ5rD6mV",
+      "image_url": "https://i.ebayimg.com/images/g/sroAAeSwxQ5rD6mV/s-l225.jpg",
+      "color": "Hoodie At Ease Textured Grey Mens XL Lululemon (not sun-faded)",
+      "available_sizes": [
+        "XL"
       ]
     },
     {
@@ -3836,8 +3649,8 @@
       "image_url": "https://i.ebayimg.com/images/g/kxEAAeSwMFJq46ds/s-l225.jpg",
       "color": "Barbour Carn Baffle Sweater Jacket Black MKN1104BK31 New XX-Large XXL",
       "available_sizes": [
-        "XXL",
-        "L"
+        "L",
+        "XXL"
       ]
     },
     {
@@ -3865,7 +3678,7 @@
       "original_price": 95,
       "discount_percent": 47.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/128009034665?_skw=Lululemon+men%27s+sweater&hash=item1dcdeedba9:g:WC8AAeSw8vVqcNgH&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7my9l7Nd1ayc775J6q5%2FFlj4cmgzJfbtR0n4r%2Fxm1bS3bYUUf0bUqWZ1LmjnAy0Eq%2F47lm8XeoT0YuLbjfLuteeVvWH0lzzBlJlOACw0tyrTB1PEwBzU4RRCMyfkhcl3pZjjZszR48yQeoZyXhChgZDyFSlB0UG%2FuhVa71cZvYFANt52xmC%2BhB0V%2BrT1lW6%2F3W74IF5D7QY%2FeogwXx12am7wZdJqv2ZooKjvLe6GD7UfAG5jA8AcABAhT%2Bvx0PQ2xol0voSWIq2ownpWpeqJfIDtwTV20gjbdkw2hGENxnEgA%3D%3D",
+      "url": "https://www.ebay.com/itm/128009034665?_skw=Lululemon+men%27s+sweater&hash=item1dcdeedba9:g:WC8AAeSw8vVqcNgH&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7my9l7Nd1ayc775J6q5%2FFlj4cmgzJfbtR0n4r%2Fxm1bS3bYUUf0bUqWZ1LmjnAy0Eq%2F47lm8XeoT0YuLbjfLuteeVvWH0lzzBlJlOACw0tyrTB1PEwBzU4RRCMyfkhcl3pZudwmNsdiYjVYLGdTtWd00WPNarGs6sTz4ns%2BZWQCC4KgPc1wQBQ04U364a0ncD4qzMhhsT5Q7%2F5rFkqFcrvht9b2mnbOAS35hJVENZsLfGT6r1iXX2W7waEBpXkFl1uW7vb55iaMkPwo1HLQ2EFRgG7a%2FiDVFC8UHrpSHeMB%2FUw%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/WC8AAeSw8vVqcNgH/s-l225.jpg",
       "color": "Lululemon Men's Textured Knit Sweater Medium Crewneck, Heathered Ivory",
       "available_sizes": [
@@ -3881,7 +3694,7 @@
       "original_price": 95,
       "discount_percent": 47.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/920106711272?_skw=Lululemon+men%27s+overshirt&hash=itemd63aa238e8:g:BUAAAeSwKnFq6-Y9&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nD2G3d9AriFEdpfbH6wtkdH8oaC1wr3UUcPszsOIlejn7JEDPYwJgBomc1vErcxM%2B6QnCuebHvXnkN8DvAPABMajW--4KrG%2FzBcK03lHqfhlFp1yj849uTFd1FBZdPo1MyaWqT6g9XkuIhqOb6WjyUyPn2NkkYug7JqpqqKvASf1iyULNu85NrxWR6Md94Ue7%2FmKXFAhrlffAmbpNt8%2FpYuzxEzSmNiBwFb45qUIX%2FuIBkfIfMRDgnezXrbTFZcwj%2FNNbHyqUwXSN3J5O8Pr5E22MMGG%2BP%2Fzp8BqxbE%2Fjm66pGigQciIDZVQ8HIeH7mOE%3D",
+      "url": "https://www.ebay.com/itm/920106711272?_skw=Lululemon+men%27s+overshirt&hash=itemd63aa238e8:g:BUAAAeSwKnFq6-Y9",
       "image_url": "https://i.ebayimg.com/images/g/BUAAAeSwKnFq6-Y9/s-l225.jpg",
       "color": "Lululemon Soft Knit Overshirt Men XL Gray Black Plaid Snap Front Shirt NWOT",
       "available_sizes": [
@@ -3889,32 +3702,16 @@
       ]
     },
     {
-      "title": "Lululemon Men's GridLiner Fleece Overshirt Cream White Opal Bone XL",
+      "title": "Lululemon Athletica Men's Black Athletic Joggers Size M",
       "brand": "Lululemon",
       "tier": "?",
       "price": 50.0,
       "original_price": 95,
       "discount_percent": 47.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/168583708021?_skw=Lululemon+men%27s+overshirt&hash=item27405f3d75:g:u3UAAeSwe41qb6Km",
-      "image_url": "https://i.ebayimg.com/images/g/u3UAAeSwe41qb6Km/s-l225.jpg",
-      "color": "Lululemon Men's GridLiner Fleece Overshirt Cream White Opal Bone XL",
-      "available_sizes": [
-        "S",
-        "XL"
-      ]
-    },
-    {
-      "title": "Lululemon Men's Pace Breaker Linerless Shorts 7in Black Medium",
-      "brand": "Lululemon",
-      "tier": "?",
-      "price": 50.0,
-      "original_price": 95,
-      "discount_percent": 47.4,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/307309552159?_skw=Lululemon+men%27s+short&hash=item478d13a21f:g:SxwAAeSwOf9rDPfk",
-      "image_url": "https://i.ebayimg.com/images/g/SxwAAeSwOf9rDPfk/s-l225.jpg",
-      "color": "Lululemon Men's Pace Breaker Linerless Shorts 7in Black Medium",
+      "url": "https://www.ebay.com/itm/820419100910?_skw=Lululemon+men%27s+jogger&hash=itembf04ca00ee:g:t8oAAeSwIk9rDgg8",
+      "image_url": "https://i.ebayimg.com/images/g/t8oAAeSwIk9rDgg8/s-l225.jpg",
+      "color": "Lululemon Athletica Men's Black Athletic Joggers Size M",
       "available_sizes": [
         "S",
         "M"
@@ -3931,22 +3728,6 @@
       "url": "https://www.ebay.com/itm/860188371350?_skw=Lululemon+men%27s+t-shirt&hash=itemc84738e996:g:v4QAAeSwtzFrDKQv",
       "image_url": "https://i.ebayimg.com/images/g/v4QAAeSwtzFrDKQv/s-l225.jpg",
       "color": "Lululemon Men's L Zeroed In Long Sleeve T-Shirt Gray Crew Neck Stretch Jersey",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
-      "title": "NWT Banana Republic Men\u2019s 100% Merino Wool Crewneck Sweater Navy Blue Size Large",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 50.0,
-      "original_price": 95,
-      "discount_percent": 47.4,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/407394519239?_skw=Banana+Republic+men%27s+sweater&hash=item5eda9b08c7:g:~iEAAeSw9mZrClle",
-      "image_url": "https://i.ebayimg.com/images/g/~iEAAeSw9mZrClle/s-l225.jpg",
-      "color": "NWT Banana Republic Men\u2019s 100% Merino Wool Crewneck Sweater Navy Blue Size Large",
       "available_sizes": [
         "S",
         "L"
@@ -3983,22 +3764,6 @@
       ]
     },
     {
-      "title": "Polo Ralph Lauren Men's Navy Double Knit Jogger Sweat Pants Size L",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 70.0,
-      "original_price": 130,
-      "discount_percent": 46.2,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/800982167440?_skw=Polo+Ralph+Lauren+men%27s+jogger&hash=itemba7e41ef90:g:X9wAAOSwgjxmf0gu&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l4MWbqr5UM29cCZxH6B%2BqgjO9tdWN18axYMezzk7mjGs%2BHxPhsMVNavgo%2BNUm6T9qeZYnIfhnxUrrL3MV24DNkm3nJPwS4XWVoR%2Bdz4OXQDxc5Xk7G0N9FKbhJLc62zBCSFpC5zLo646YqogHCTWE5e2d%2FMdEocjfBZk7n6CZ2bvcV5beOgVYqeXZALEsgwI01SkD196t%2FQD4kD3D6FPynIoDjPTPpUBbvoC39D8B%2FgesSSPCyYv81Re%2BuL662WWEB4NGwTuJixOKtGHMR2NJGAvRINvJ%2FhbbVd96BtjhkcCvo3pef0gA3YYGV1ghJuOA%3D",
-      "image_url": "https://i.ebayimg.com/images/g/X9wAAOSwgjxmf0gu/s-l225.jpg",
-      "color": "Polo Ralph Lauren Men's Navy Double Knit Jogger Sweat Pants Size L",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
       "title": "Polo Ralph Lauren Men's Double-Knit Jogger Pants Beige Size XL $130 NEW",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
@@ -4031,6 +3796,22 @@
       ]
     },
     {
+      "title": "Polo Ralph Lauren Men's Polo Bear 6 \"Stretch Classic Fit Prepster Short Navy- XL",
+      "brand": "Polo Ralph Lauren",
+      "tier": "S",
+      "price": 69.94,
+      "original_price": 130,
+      "discount_percent": 46.2,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/176117603026?_skw=Polo+Ralph+Lauren+men%27s+short&hash=item29016d5ad2:g:HVUAAOSwQphkHle-",
+      "image_url": "https://i.ebayimg.com/images/g/HVUAAOSwQphkHle-/s-l225.jpg",
+      "color": "Polo Ralph Lauren Men's Polo Bear 6 \"Stretch Classic Fit Prepster Short Navy- XL",
+      "available_sizes": [
+        "S",
+        "XL"
+      ]
+    },
+    {
       "title": "Polo Ralph Lauren Men's Gray Fleece Crewneck Sweatshirt Polo Pony Logo M",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
@@ -4054,7 +3835,7 @@
       "original_price": 43.19,
       "discount_percent": 46.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/198416380963?_skw=Brooks+Brothers+men%27s+sweatshirt&hash=item2e3289b423:g:HmgAAeSwIAdqKZMw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mnmJO5y%2FCdiQHuDeu0N85Wufbv2J1lNXJgebQaABpwEir9qiTgiMtixwjAGiMv2%2BO3WxH1SRP8yC8zBNtfmuQ8KQE%2BiTo3uYB8SI4DASb2D80NA1I4SPAUxYrbuNwcedyKWkxygyPc5c%2BIfG%2F2kWTw7yGibhNQ8ZMabFyDvt43lzAFJzh2CxElhhdsRkN2q6FB54%2BvX0i9gTxDhckzcBOufTxUUXpRYn1Wn%2Fn7VmfLpdCNKoCSNKB%2FO0edAXD4awu3ycPJY%2F4cq8sjcsBrYhuXzh2yR%2BUd81GaE9i%2Bn7P8%2BNugc1Hz4j53gB7nG4x5Q1w%3D",
+      "url": "https://www.ebay.com/itm/198416380963?_skw=Brooks+Brothers+men%27s+sweatshirt&hash=item2e3289b423:g:HmgAAeSwIAdqKZMw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mnmJO5y%2FCdiQHuDeu0N85Wufbv2J1lNXJgebQaABpwEir9qiTgiMtixwjAGiMv2%2BO3WxH1SRP8yC8zBNtfmuQ8KQE%2BiTo3uYB8SI4DASb2D80NA1I4SPAUxYrbuNwcedyQqKDbbKcpLcINMQkyWNX93mTn747chesZEm2BcJNsPqGVl9Ma29aVTUU3GC72lWUYnSC1yjgyD6kmp9oaLgoTSTcq2ebK76vo38VSjoDUk0idbJldbHIRaQYK2xfw5SicChBKsAJnrFur%2FC7hDxh%2BSo9%2BKuVnsikIpGVQ49fdnF14KA83VwYZlyqxd1KLZOE%3D",
       "image_url": "https://i.ebayimg.com/images/g/HmgAAeSwIAdqKZMw/s-l225.jpg",
       "color": "NWOT Brooks Brothers XL Acuren Logo 1/4 Zip Pullover Sweatshirt Black Cotton Bld",
       "available_sizes": [
@@ -4166,12 +3947,12 @@
       "original_price": 90,
       "discount_percent": 44.5,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/377550606103?_skw=J.Crew+men%27s+trouser&hash=item57e7c50f17:g:iAAAAeSwTklpNOT6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lQktfidKap%2FDqP2Jt%2BeC59KzMO0M%2FTIp7s3RATCoGEepJDvqmwNGoDWm4sUwjUQTYTa4B%2FDLuMVlzbIeu3n4r%2FFDla47zSU6HY8b6wU39lhTBF2ICW%2FSbXomroFmuRWOXecBFAQzx7ptfh%2FZIzeLcRpjvRWuZ%2BYoK6V0Q3lMWJxyau8W%2BYNCtgJerLOFIK8YjiLsaP%2BZe07j6mMzg1PCxoSOhxF5gteeKqCxQy6KqqkX5DkZJ2Aq4B6cp4De0bHemvInDpC4QHpzyqkGNmzsUrQWANyXQNPovh%2BpbW4w40jw%3D%3D",
+      "url": "https://www.ebay.com/itm/377550606103?_skw=J.Crew+men%27s+trouser&hash=item57e7c50f17:g:iAAAAeSwTklpNOT6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lQktfidKap%2FDqP2Jt%2BeC59KzMO0M%2FTIp7s3RATCoGEepJDvqmwNGoDWm4sUwjUQTYTa4B%2FDLuMVlzbIeu3n4r%2FFDla47zSU6HY8b6wU39lhTBF2ICW%2FSbXomroFmuRWOWq8UdCl43torUWCnwQ%2Bx%2BFcOqDREypsFIWaMZWNJwi%2FxLHZyzDbwWXDMabgzd8ss0QYA687xG2P93%2BlvTIfH8mG0TgjKxGIa%2FX%2FljIHAAQZZhfzlGHEP4TJJyKko5LAoQ7XYs5%2BX9DcU16wW6c%2FyMfuH%2BPt9Go8eijlThGUcLp1g%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/iAAAAeSwTklpNOT6/s-l225.jpg",
       "color": "J.CREW Men\u2019s Slim-Fit Flex Chino Pant 32/34 Navy Blue Cotton Blend NWT",
       "available_sizes": [
-        "32/34",
-        "S"
+        "S",
+        "32/34"
       ]
     },
     {
@@ -4187,6 +3968,22 @@
       "color": "J.Crew 83 Fleece Sweatpants Mens XL Gray Cotton Blend Jogger Athleisure",
       "available_sizes": [
         "XL"
+      ]
+    },
+    {
+      "title": "J.Crew Men's Heather Gray Textured Knit Crewneck Sweatshirt Cotton Blend Size L",
+      "brand": "J.Crew",
+      "tier": "A",
+      "price": 49.99,
+      "original_price": 90,
+      "discount_percent": 44.5,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/860073877399?_skw=J.Crew+men%27s+sweatshirt&hash=itemc84065df97:g:buYAAeSwumNq18il",
+      "image_url": "https://i.ebayimg.com/images/g/buYAAeSwumNq18il/s-l225.jpg",
+      "color": "J.Crew Men's Heather Gray Textured Knit Crewneck Sweatshirt Cotton Blend Size L",
+      "available_sizes": [
+        "S",
+        "L"
       ]
     },
     {
@@ -4206,21 +4003,6 @@
         "XL",
         "XS",
         "XXL"
-      ]
-    },
-    {
-      "title": "NWT J. Crew Quilted Quarter-Zip Heather Deep Navy L",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 50.0,
-      "original_price": 90,
-      "discount_percent": 44.4,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/117438406023?_skw=J.Crew+men%27s+quarter+zip&hash=item1b57dfdd87:g:NYgAAeSwPV5qvCS8",
-      "image_url": "https://i.ebayimg.com/images/g/NYgAAeSwPV5qvCS8/s-l225.jpg",
-      "color": "NWT J. Crew Quilted Quarter-Zip Heather Deep Navy L",
-      "available_sizes": [
-        "L"
       ]
     },
     {
@@ -4286,21 +4068,6 @@
       ]
     },
     {
-      "title": "Lululemon Fundamental T Shirt Black Size Medium NWT",
-      "brand": "Lululemon",
-      "tier": "?",
-      "price": 54.0,
-      "original_price": 95,
-      "discount_percent": 43.2,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/168892183695?_skw=Lululemon+men%27s+t-shirt&hash=item2752c2348f:g:N6gAAeSw~xtrCuSI",
-      "image_url": "https://i.ebayimg.com/images/g/N6gAAeSw~xtrCuSI/s-l225.jpg",
-      "color": "Lululemon Fundamental T Shirt Black Size Medium NWT",
-      "available_sizes": [
-        "M"
-      ]
-    },
-    {
       "title": "Polo Ralph Lauren Navy Blue Cable-Knit 1/4 Zip Mock Neck Pullover Sweater M",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
@@ -4316,21 +4083,6 @@
       ]
     },
     {
-      "title": "Lululemon Metal Vent Tech 1/4 Zip Pullover Mens Large Black Performance",
-      "brand": "Lululemon",
-      "tier": "?",
-      "price": 55.0,
-      "original_price": 95,
-      "discount_percent": 42.1,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/227618544105?_skw=Lululemon+men%27s+quarter+zip&hash=item34ff1f59e9:g:S~YAAeSw9R5q~Eqp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ll%2FEJV954V1V9eajQY4NITaHhkFEtj9Rvg3FjCeZfBLKggVcf%2BmnZ%2FFz5muzv2ymchfDOARMiqxFPKctXADl2WXoSQpqUWBvBffFl7YFVwI6hWPoSbjvEthUQbyrBOFCZcvYGy6%2BUkGIcBOSKK6oiy3D%2FQqdyaZ5fY0Eis3HPtaNAvvhkzSD8QoMsN8pEIBwjh%2FXVqlYLNCiE%2F2nfb453Why9MyUtO9dTZS%2BeUk18uJH2zLe32wuSQTu6k0PtcopDa6OeB0PyuA%2FDcfp%2BRHa0nezV2sczUFhcu8Ixh5gPMyYMGy7zKrVR087NLwKVmkcU%3D",
-      "image_url": "https://i.ebayimg.com/images/g/S~YAAeSw9R5q~Eqp/s-l225.jpg",
-      "color": "Lululemon Metal Vent Tech 1/4 Zip Pullover Mens Large Black Performance",
-      "available_sizes": [
-        "L"
-      ]
-    },
-    {
       "title": "Lululemon Men's Pace Breaker Linerless Short 7\" Perforated Black Red Size M",
       "brand": "Lululemon",
       "tier": "?",
@@ -4343,6 +4095,21 @@
       "color": "Lululemon Men's Pace Breaker Linerless Short 7\" Perforated Black Red Size M",
       "available_sizes": [
         "S",
+        "M"
+      ]
+    },
+    {
+      "title": "Brooks Brothers Supima Cotton Knit Geometric Polo Navy Red White Short Sleeve M",
+      "brand": "Brooks Brothers",
+      "tier": "A",
+      "price": 70.0,
+      "original_price": 120,
+      "discount_percent": 41.7,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/960262678734?_skw=Brooks+Brothers+men%27s+short&hash=itemdf941da8ce:g:SwMAAeSw-0drD1Dh",
+      "image_url": "https://i.ebayimg.com/images/g/SwMAAeSw-0drD1Dh/s-l225.jpg",
+      "color": "Brooks Brothers Supima Cotton Knit Geometric Polo Navy Red White Short Sleeve M",
+      "available_sizes": [
         "M"
       ]
     },
@@ -4374,6 +4141,7 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/SP26-Faherty-Mens-MOH2420-KST-InletKnitTweedBlazer-KhakiStoneHerringbone_OM_FRONT_CROP_1_Web.jpg?v=1771360956",
       "color": "Khaki Stone Herringbone",
       "available_sizes": [
+        "L",
         "XL",
         "XXL"
       ]
@@ -4391,7 +4159,6 @@
       "color": "Grey Night Stars",
       "available_sizes": [
         "S",
-        "XL",
         "XXL"
       ]
     },
@@ -4425,27 +4192,13 @@
       "available_sizes": [
         "L",
         "M",
+        "S",
         "XL",
+        "XLT",
         "XXL",
         "XXLT",
         "XXXL",
         "XXXLT"
-      ]
-    },
-    {
-      "title": "$150 Ralph Lauren Men\u2019s Stretch Jersey Quarter Zip Pullover Sweatshirt Navy L",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 90.0,
-      "original_price": 150.0,
-      "discount_percent": 40.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/820289424227?_skw=Polo+Ralph+Lauren+men%27s+quarter+zip&hash=itembefd0f4b63:g:tuAAAeSw8dVq4o0d&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ln9nq2ryRMORG8pQskHhgFfyK2BD7CRWV13dBDGYKJFFuvrl9t5qCrQDwHBmluB7cJF5GUwAPUhsWVufTcRYNnBo7ZsdJimKFj%2ByNmxCbxO%2BXgYtIRHgdbJtJhxuA%2BxkDO%2B1SaO1C6W0Zj1H3zBf5EENL4yuT%2F8B4wnKMrggFYxRKji46a7Gv1sCOT8lxyiBtXrxMEHBphwuHAIEOUmSPvd6X4Vm9WA%2FZeAJJLLL0yg0C91gR%2FnfqoQZ7Q10aYF6G7DaJuDIYPa%2FGiIIx%2B1siIsNwSiLyJh7ELjc18RlrgS56E%2FTifVHJeN3%2FTVB21UIk%3D",
-      "image_url": "https://i.ebayimg.com/images/g/tuAAAeSw8dVq4o0d/s-l225.jpg",
-      "color": "$150 Ralph Lauren Men\u2019s Stretch Jersey Quarter Zip Pullover Sweatshirt Navy L",
-      "available_sizes": [
-        "S",
-        "L"
       ]
     },
     {
@@ -4456,9 +4209,25 @@
       "original_price": 148.0,
       "discount_percent": 40.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/820377346983?_skw=Polo+Ralph+Lauren+men%27s+overshirt&hash=itembf024ce3a7:g:Bg8AAeSw8E1rAHSA&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l1x31kkcwfEiG3kcAT8p1y50S%2B%2BJpgaGfOB5Eiw%2BjJkZYkWHjnlB7XnSSnWUZicMnxa97erSE%2BhsFXoLy1JxnL2FSI5ZfJkoyjX9PxBH%2BCDZ0pBWcuhhaZRPmiN1MotWsPLJGJwLew9faVKYr2lHOiK49l%2Be9tgwcILXT6A7RuK%2FjyJ0C2ZrlkofdB9r6SCfD9UeaMRE4hGvOOcvtz2JcUtk7nJqTyWf5acxHVMYXFpEgq3IpH9zvoO7aoFPvVSSp81UeZgrtHVxWU5RzfVXPhwyP03XgaB0gaRB2%2Bwbswj2TmKmP1g1eGoOLIPl5ITlA%3D",
+      "url": "https://www.ebay.com/itm/820377346983?_skw=Polo+Ralph+Lauren+men%27s+overshirt&hash=itembf024ce3a7:g:Bg8AAeSw8E1rAHSA&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l1x31kkcwfEiG3kcAT8p1y50S%2B%2BJpgaGfOB5Eiw%2BjJkZYkWHjnlB7XnSSnWUZicMnxa97erSE%2BhsFXoLy1JxnL2FSI5ZfJkoyjX9PxBH%2BCDZ0pBWcuhhaZRPmiN1MotWvqbn0ti66pvg5OtRR98VsSB7HsOQNJu50B4tgROgkp3acDtLjf6YB9JXGas1g3rLlv8%2FdrZgI6EurNnidscwFRLp%2BcaPTPnRkSN3jJsVEmUFLphesVYvEY28AEpuls0hCJz%2FW7izIrIxWMenW54XTgYU6pdQ6F24NW6S1jLKm0L2K95sE4kJ8xwymbAsUatH4%3D",
       "image_url": "https://i.ebayimg.com/images/g/Bg8AAeSw8E1rAHSA/s-l225.jpg",
       "color": "$148 Polo Ralph Lauren Men\u2019s Linen-Cotton Over shirt Navy L",
+      "available_sizes": [
+        "S",
+        "L"
+      ]
+    },
+    {
+      "title": "NWT Polo Ralph Lauren Men\u2019s Navy Jogger Pants Size L Cotton Knit ",
+      "brand": "Polo Ralph Lauren",
+      "tier": "S",
+      "price": 31.79,
+      "original_price": 52.99,
+      "discount_percent": 40.0,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/128196478385?_skw=Polo+Ralph+Lauren+men%27s+jogger&hash=item1dd91b05b1:g:sRcAAeSwZKlq-bt1&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nMekWRdVgoee9yE9rKHN%2BhGVxEi4M7MAf8CFH5HZSFjYs3BaS9YPzy%2F7vDy%2BiT6%2FU%2Fx%2BKV%2Bg5hvt4fkNylgG2Df%2FXhKv8fCv1tUjCi%2FweYZw9ZkbS7bBaSbA3fkn361dyOzXtyQpee%2BMutUyKEN2xfyTSHRt3Ui046m8zDvFqF%2BGH--DCib2rKUgKKNP5DilSF37A1cCes1%2FLyZ1sZUUc15LjKBLVp5QY707q2YXhqxUwzcG7Ccghr5nkMjMAQeBp%2Fs5Yf7s6agCGN9jp17ZvFqr8aYA6s%2FQzylc0mATHnrjesfhtyThJOlS5Ho3I7s7s%3D",
+      "image_url": "https://i.ebayimg.com/images/g/sRcAAeSwZKlq-bt1/s-l225.jpg",
+      "color": "NWT Polo Ralph Lauren Men\u2019s Navy Jogger Pants Size L Cotton Knit ",
       "available_sizes": [
         "S",
         "L"
@@ -4472,12 +4241,12 @@
       "original_price": 55.0,
       "discount_percent": 40.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/168302832543?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=item272fa16b9f:g:4GsAAeSwBmRqK-v4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ltLgD2MicUKk59Tcv28kMlSPym2D11kyR%2FAd%2Be7Vq8%2FasVNVFAxxxp8hrjAKbSFSzQgRx0%2BLM1BsSQx0mOJ2XwFM54%2F6Pkx50DeWIzi3E6YxKARSva2giqTlP6bVlIfI7Ga78ScRCelzMbhaxWEqP%2BqIrzT6uZHzWXXRYDF2VAYFEkcV7TshMcsPjjCmd1LTIKxI530rjpNYATka01imQsa%2FeMEfgKtdUunHNR8VoZ37vXgYjntlCCumPav4k6gCzC8LgTxi5UUSbU%2FvMy3Lpb7s93G8dxjYkL4eaxCtZitQeOzwT3HRRRfeoNE8fAvSw%3D",
+      "url": "https://www.ebay.com/itm/168302832543?_skw=Polo+Ralph+Lauren+men%27s+t-shirt&hash=item272fa16b9f:g:4GsAAeSwBmRqK-v4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ltLgD2MicUKk59Tcv28kMlSPym2D11kyR%2FAd%2Be7Vq8%2FasVNVFAxxxp8hrjAKbSFSzQgRx0%2BLM1BsSQx0mOJ2XwFM54%2F6Pkx50DeWIzi3E6YxKARSva2giqTlP6bVlIfI4M%2Bhedh9qc2IiKAErn9zBQkYB6sLjKh2pY4TN%2FG6VkEQbt8nlBg%2BGtG8p1cL2mbUJgmADwH6vASTNpK%2FYhFoBN5EhImHR321fLtYR%2B6j1CSkSV%2FaBDc0E%2Fb6z8LvgsNy%2BFWgt4bfbDS6SPVC2yRKzLAgOM5%2FV1SrrNcsJ0e4XTYZG2z6d2sw47ZH5Us%2F4Y%2BsQ%3D",
       "image_url": "https://i.ebayimg.com/images/g/4GsAAeSwBmRqK-v4/s-l225.jpg",
       "color": "Polo Ralph Lauren Men's Custom Slim Fit Crewneck T-Shirt Navy , Gray -S, -XXL",
       "available_sizes": [
-        "XXL",
-        "S"
+        "S",
+        "XXL"
       ]
     },
     {
@@ -4491,36 +4260,6 @@
       "url": "https://www.ebay.com/itm/318766909244?_skw=Barbour+men%27s+short&hash=item4a37fd073c:g:3PsAAeSwwTlqicsT",
       "image_url": "https://i.ebayimg.com/images/g/3PsAAeSwwTlqicsT/s-l225.jpg",
       "color": "NEW Barbour Blaine Plaid Short Sleeve Polo Shirt Mens M Medium Beige Tan Check",
-      "available_sizes": [
-        "M"
-      ]
-    },
-    {
-      "title": "J Crew Mens Large Gray Donegal Fleck Shirt Jacket Overshirt Shacket NWT",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 42.0,
-      "original_price": 70.0,
-      "discount_percent": 40.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/377633403193?_skw=J.Crew+men%27s+overshirt&hash=item57ecb47139:g:3DMAAeSw66Fq8g37",
-      "image_url": "https://i.ebayimg.com/images/g/3DMAAeSw66Fq8g37/s-l225.jpg",
-      "color": "J Crew Mens Large Gray Donegal Fleck Shirt Jacket Overshirt Shacket NWT",
-      "available_sizes": [
-        "L"
-      ]
-    },
-    {
-      "title": "J Crew Mens Double-Knit Jogger Pant Cotton Pockets Elastic Waist Black M",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 20.99,
-      "original_price": 34.99,
-      "discount_percent": 40.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/257818308660?_skw=J.Crew+men%27s+jogger&hash=item3c072b3034:g:K80AAeSwVnJq3xZW",
-      "image_url": "https://i.ebayimg.com/images/g/K80AAeSwVnJq3xZW/s-l225.jpg",
-      "color": "J Crew Mens Double-Knit Jogger Pant Cotton Pockets Elastic Waist Black M",
       "available_sizes": [
         "M"
       ]
@@ -4553,6 +4292,7 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MWU2600-ILT_Ls_Weightless_Cotton_Shirt_OM_EDITORIAL_1_Web.jpg?v=1779397759",
       "color": "Ivory Lake Stripe",
       "available_sizes": [
+        "L",
         "S",
         "XL",
         "XS",
@@ -4571,6 +4311,7 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/HO25-FAHERTY-Mens-MYF2508-AKK-QuarterButtonSweater-AlpineKhaki_OM_FRONT_CROP_1_Web.jpg?v=1761595421",
       "color": "Alpine Khaki",
       "available_sizes": [
+        "L",
         "XXL"
       ]
     },
@@ -4606,7 +4347,6 @@
       "color": "Light Blue Heather",
       "available_sizes": [
         "S",
-        "XS",
         "XXL"
       ]
     },
@@ -4624,6 +4364,25 @@
       "available_sizes": [
         "L",
         "M",
+        "S",
+        "XL",
+        "XXL",
+        "XXXL"
+      ]
+    },
+    {
+      "title": "Chunky Knit Cardigan",
+      "brand": "UNTUCKit",
+      "tier": "A",
+      "price": 90.0,
+      "original_price": 148.0,
+      "discount_percent": 39.2,
+      "source": "UNTUCKit",
+      "url": "https://untuckit.com/products/cordilac-cardigan-grey",
+      "image_url": "https://cdn.shopify.com/s/files/1/0129/1072/files/CORDILAC-UNTUCKIT-42243Gry-CARDIGAN-SOLID-GREY-1.jpg?v=1761059507",
+      "color": "Grey",
+      "available_sizes": [
+        "L",
         "S",
         "XL",
         "XXL",
@@ -4653,27 +4412,12 @@
       "original_price": 115,
       "discount_percent": 39.1,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/227553623914?_skw=Vineyard+Vines+men%27s+quarter+zip&hash=item34fb40bf6a:g:CowAAeSwfpRpXC24&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lqZ8T8uz%2FHxIRhD9%2FTXQ0imZ5tOwLOqJzFkBukg5c64suO4y374nqxFCsqTR66UaSZrT5ysK0kEQ4%2FfUulclsq66%2B6Rjkqy55M9iNcJHHOmrj5BtZWNL3P99SL0dJ6qLqNXarK60r%2BKg6aLvUdEW3T2aSpJu2r43tD3oDYD5ZbhNjMNAbZbsHdgYOVRBZlAYZ2dlcgEx0ERO%2F3FCCbWcs%2Fs9ULjG3%2FdPUlKvQ44OpzHIkA0ci0ZdiaMLTDen51L9T0lWOma2ZJs9bzXGJgtAqCKz2fMEg5hK5aIP2gfDl1GnD3qxkmP0ir3c2OABVXDGY%3D",
+      "url": "https://www.ebay.com/itm/227553623914?_skw=Vineyard+Vines+men%27s+quarter+zip&hash=item34fb40bf6a:g:CowAAeSwfpRpXC24&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lqZ8T8uz%2FHxIRhD9%2FTXQ0imZ5tOwLOqJzFkBukg5c64suO4y374nqxFCsqTR66UaSZrT5ysK0kEQ4%2FfUulclsq66%2B6Rjkqy55M9iNcJHHOmrj5BtZWNL3P99SL0dJ6qLodbdtpfzNRczZNID1ckUiOXChUYoxRt%2FgV8W0ScdLNJwwL6KD%2FZ02499%2FBaQNEZP5qC0HvwpvSCqPFM%2Fk6%2Fju9n%2FMISVXto3NB9pjDBLXoaYiUOCToh%2BufsQEsSCqk1i0DcOqjQ3WNyAphudW7YWObsqd0Z%2FFMTzCkm0%2Bu2IejV7RPSxlzJTLQbsQM%2Bc%2FRtc0%3D",
       "image_url": "https://i.ebayimg.com/images/g/CowAAeSwfpRpXC24/s-l225.jpg",
       "color": "Vineyard Vines Men's Quarter Zip Sweater M Calm Water Nocturne Gray Long Sleeve",
       "available_sizes": [
         "S",
         "M"
-      ]
-    },
-    {
-      "title": "Vineyard Vines Clubhouse Performance Hoodie Mens L -navy",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 69.99,
-      "original_price": 115,
-      "discount_percent": 39.1,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/880102632157?_skw=Vineyard+Vines+men%27s+sweatshirt&hash=itemccea346add:g:THIAAeSwbd9q80EU",
-      "image_url": "https://i.ebayimg.com/images/g/THIAAeSwbd9q80EU/s-l225.jpg",
-      "color": "Vineyard Vines Clubhouse Performance Hoodie Mens L -navy",
-      "available_sizes": [
-        "L"
       ]
     },
     {
@@ -4693,6 +4437,22 @@
       ]
     },
     {
+      "title": "J.Crew Men's Fisherman Rib Knit Sweater Large Navy Blue 100% Cotton Heavyweight",
+      "brand": "J.Crew",
+      "tier": "A",
+      "price": 54.99,
+      "original_price": 90,
+      "discount_percent": 38.9,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/327487091770?_skw=J.Crew+men%27s+sweater&hash=item4c3fc0743a:g:udwAAeSwHSNrDuqo",
+      "image_url": "https://i.ebayimg.com/images/g/udwAAeSwHSNrDuqo/s-l225.jpg",
+      "color": "J.Crew Men's Fisherman Rib Knit Sweater Large Navy Blue 100% Cotton Heavyweight",
+      "available_sizes": [
+        "S",
+        "L"
+      ]
+    },
+    {
       "title": "Performance Polo",
       "brand": "UNTUCKit",
       "tier": "A",
@@ -4700,12 +4460,14 @@
       "original_price": 69.5,
       "discount_percent": 38.8,
       "source": "UNTUCKit",
-      "url": "https://untuckit.com/products/clavidor-black",
-      "image_url": "https://cdn.shopify.com/s/files/1/0129/1072/files/CLAVIDOR-UNTUCKIT-31436Bla-PERF-POLO-SOLID-BLACK-1.jpg?v=1762202018",
-      "color": "Black",
+      "url": "https://untuckit.com/products/clavidor-navy",
+      "image_url": "https://cdn.shopify.com/s/files/1/0129/1072/files/CLAVIDOR-UNTUCKIT-31436Nav-PERF-POLO-NAVY-1.jpg?v=1762199349",
+      "color": "Navy",
       "available_sizes": [
         "M",
-        "S"
+        "S",
+        "XL",
+        "XXL"
       ]
     },
     {
@@ -4722,21 +4484,6 @@
       "available_sizes": [
         "S",
         "L"
-      ]
-    },
-    {
-      "title": "Polo Ralph Lauren 1/2 Zip Sweater Mens Medium Navy Blue Quarter Logo Knit NWT",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 79.98,
-      "original_price": 130,
-      "discount_percent": 38.5,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/860187486205?_skw=Polo+Ralph+Lauren+men%27s+quarter+zip&hash=itemc8472b67fd:g:jHkAAeSwlslqW-Av&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7moDAgfbwqMeCayhuSIbw%2FzH0NUQ9rGcJ0ghx8GpZXsJta8N2lHlj8Gmu7XSSrn9TGuxZtwHf%2FIIfSiFAXKC6MEdbUOe8JFYaIn3i1mPGMFQKL2OGc07rE0HhMrinhwQpQGAggIIlRmztMF4hkorclay%2B8uuU58EBEsxs1LRb8bNwpe5RcChpjoGbqxU07FCvra8k5CC%2FfTkmZEbioCA3ySZBroAkeAFjutXtYzDwzP7PDOKZ48MDLDo%2F5%2BllLSn9H3YCqifGJPu2XTL%2FKeGhO8nrXeDLPfXd5f7DXn5Ya2Kuz%2B6mMqUX3cFGtrT%2Fppz9E%3D",
-      "image_url": "https://i.ebayimg.com/images/g/jHkAAeSwlslqW-Av/s-l225.jpg",
-      "color": "Polo Ralph Lauren 1/2 Zip Sweater Mens Medium Navy Blue Quarter Logo Knit NWT",
-      "available_sizes": [
-        "M"
       ]
     },
     {
@@ -4802,6 +4549,8 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0129/1072/files/QUINELL-UNTUCKIT-42281Nav-VINTAGE-WASH-NAVY-1.jpg?v=1771535703",
       "color": "Navy",
       "available_sizes": [
+        "L",
+        "M",
         "S",
         "XL",
         "XXL",
@@ -4824,7 +4573,28 @@
         "M",
         "S",
         "XL",
-        "XXL"
+        "XXL",
+        "XXXL"
+      ]
+    },
+    {
+      "title": "Performance Tee",
+      "brand": "UNTUCKit",
+      "tier": "A",
+      "price": 24.5,
+      "original_price": 39.5,
+      "discount_percent": 38.0,
+      "source": "UNTUCKit",
+      "url": "https://untuckit.com/products/clarendon-ii-5",
+      "image_url": "https://cdn.shopify.com/s/files/1/0129/1072/files/CLARENDON-UNTUCKIT-40004Gry-PERF-TEE-GRAY-1.jpg?v=1762199946",
+      "color": "Grey",
+      "available_sizes": [
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XXL",
+        "XXXL"
       ]
     },
     {
@@ -4904,7 +4674,7 @@
       "original_price": 95,
       "discount_percent": 36.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/398431374821?_skw=Banana+Republic+men%27s+overshirt&hash=item5cc45c4de5:g:g5gAAeSw8sxqtqiU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n%2FOyj2M21jMzQdC8UPo6UFB1JrHJMGp78IZw7XeSBYAyCelB6%2Fjay5%2BPK1u4NiTignYuzHM44d114ekVR5F2Qs6DyTwWlurlg6jmMHDvA1Y92M5fq%2BiWXug5EXvEZsEC23B8BokYahVd3jIYdmhUko2xtBlgvGXEXOGA0rusw5Uzxzd9SfGRrMwsA866tCpCAoAi1wnk6Sotrm8DSXIG%2FaQkoTQdoYELT54q31Ezcu0%2BC3gDpSAnOAyTAd93RFuvY6VLzc0tpwJTiBsMhxqNOpddY%2B3V5bMccY%2FPyyMml4wkRqZBwFS3o6HqGv8GfhSfI%3D",
+      "url": "https://www.ebay.com/itm/398431374821?_skw=Banana+Republic+men%27s+overshirt&hash=item5cc45c4de5:g:g5gAAeSw8sxqtqiU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n%2FOyj2M21jMzQdC8UPo6UFB1JrHJMGp78IZw7XeSBYAyCelB6%2Fjay5%2BPK1u4NiTignYuzHM44d114ekVR5F2Qs6DyTwWlurlg6jmMHDvA1Y92M5fq%2BiWXug5EXvEZsEC158Bz%2B2vQayIghvy6uvG10KrTm1wc4SA1n4Uxih%2FoEpK%2BLCVrpP84zSe6JUK45nsNDaM2MKFtuJOS1vp8PwmeZ6fiYIf7VwuU84VGUUVpKvxts6fIpYYhiZLT261YDk2bcbS2wnd6VXyFkKU1ce7GkkHoxJ%2FligZgozyMbFBoot77ylG3xXzdARdwafmWdhIQ%3D",
       "image_url": "https://i.ebayimg.com/images/g/g5gAAeSw8sxqtqiU/s-l225.jpg",
       "color": "Banana Republic Men\u2019s L Buffalo Plaid Shirt Jacket Shacket Gray Black Overshirt",
       "available_sizes": [
@@ -4920,7 +4690,7 @@
       "original_price": 95,
       "discount_percent": 36.8,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/137937082548?_skw=Lululemon+men%27s+quarter+zip&hash=item201db0d8b4:g:2cEAAeSwDYBq-3NT&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nzLIRJehJ6jWgeKM6Hnvnsm%2Bmln5m1NDM1Tmm%2FOEJPcxk68MLR%2B%2FYoahV0NDenEAFxrQiG73wKu5wcKUG81pixwWkgNaXQ16VoRRGs77rWbpP90tZdj7tS72lB4G6lEPD4RcU75mVbHYCT7GVDLTSo5E9e9N5XlmF1BaNpRGhAkGsuQ1QjnXaYvR3hpclsT2tvooWpBrhZUJhsNjrwe61yLlP1SvEwCS%2BcE4G1VxyVZCieWxO2kAVUgUEh0biBqUPlwDJ85jn%2FCULRYEz%2B%2B9EnZUBEvfdUC%2B9T%2FHOWph2wi0RVMvrBFM6JBeelE48MVaY%3D",
+      "url": "https://www.ebay.com/itm/137937082548?_skw=Lululemon+men%27s+quarter+zip&hash=item201db0d8b4:g:2cEAAeSwDYBq-3NT&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nzLIRJehJ6jWgeKM6Hnvnsm%2Bmln5m1NDM1Tmm%2FOEJPcxk68MLR%2B%2FYoahV0NDenEAFxrQiG73wKu5wcKUG81pixwWkgNaXQ16VoRRGs77rWbpP90tZdj7tS72lB4G6lEPB4T4Q%2F5YylesTUwBrbPDKtw4XqDrpaEortqBy15eFlpJIBzT165CbEVgPurL7mwJj3hf7e%2FxYT1NwWW14o30Hd6bkvKdPTqGdvljZT7jBjgLdNmTgQlC3kxSIFhSazNDvkWfHl5lQ7pZ0vaJ2c9lS6xKnq%2BVm5yVWT4g5tSX90KoNZzomUoQJ0zOqKRkw%2B1fc%3D",
       "image_url": "https://i.ebayimg.com/images/g/2cEAAeSwDYBq-3NT/s-l225.jpg",
       "color": "lululemon Men's Gray Quarter Zip Mock Neck Stretch Logo Pullover XL",
       "available_sizes": [
@@ -4952,7 +4722,7 @@
       "original_price": 155,
       "discount_percent": 35.5,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/147694326051?_skw=Peter+Millar+men%27s+jogger&hash=item2263449123:g:1swAAeSwOa9qmNUk&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lOSjIdvg7Hn5LmgJZ%2BVmpteRBlcMkljcNmoRUYp1FLVsmVtmDgKnbl14uDKmzfuHRQ3%2BfYFT6Yv%2BepvRIZkR5mdLK263mWYUqGlvXGlbrza8iZddCwjHj2cdoah77h4r6wKUQC2eYe4AZAKaew%2Ff029l%2BX9oRrLtUu8jdiGXEsHRn3W9wfBZ0IiKxEdzxQ48XWmX63a%2BYh5cXzs9%2FQC8ct5TpC4dsDEj%2BVC5oZd9rfD--2SRJ9t1AvqexFpILRUI5%2BZdMF46R5KAgZlwAYuYiho3ONfbr7GL7Qlh4JBnuCxx5x33cOOpntmTV5%2FL6O7tM%3D",
+      "url": "https://www.ebay.com/itm/147694326051?_skw=Peter+Millar+men%27s+jogger&hash=item2263449123:g:1swAAeSwOa9qmNUk&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lOSjIdvg7Hn5LmgJZ%2BVmpteRBlcMkljcNmoRUYp1FLVsmVtmDgKnbl14uDKmzfuHRQ3%2BfYFT6Yv%2BepvRIZkR5mdLK263mWYUqGlvXGlbrza8iZddCwjHj2cdoah77h4r74nKy1xoBci4AF%2B%2BhfKrsxMiwLd8K%2Fu81Q2xvIoPODzqEwdQ9DQaEpQv1KIDNukka5QrU2k6Mp0EP4QVQhNXHi%2B3RsPOl5UXLyGfl30wm0p5RZ3rWidXr1CTVBwR%2FQZXzwK%2BgbDfiluUOW5tipH28Uor%2F7hZktZEfwM2Qq7FGXdGfXr2nucxNrPBvsjSbo7YQ%3D",
       "image_url": "https://i.ebayimg.com/images/g/1swAAeSwOa9qmNUk/s-l225.jpg",
       "color": "PETER MILLAR Mens LARGE Atlas Marble Performance Jogger Golf Pants Navy Blue NEW",
       "available_sizes": [
@@ -4960,20 +4730,35 @@
       ]
     },
     {
-      "title": "Ralph Lauren Polo Men's Black Cable Knit Quarter-zip Sweater - Sizes S/M/L",
+      "title": "Peter Millar Crown Comfort Pullover  Men's SZ XL 1/4 Zip Gray Heather $158+",
+      "brand": "Peter Millar",
+      "tier": "S",
+      "price": 99.99,
+      "original_price": 155,
+      "discount_percent": 35.5,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/257881083029?_skw=Peter+Millar+men%27s+sweatshirt&hash=item3c0ae90c95:g:ZQoAAeSwGxxrD0OV&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7km%2FYvSzzbKl42qQvfpx99J1iWqfkRbAseR8qAOdwgWYUiN9kKFbqp1lFrLUHo3Iwm7hffjRW2w7VpefVy2e8Vz708J5pTs%2FRMrwTOPs3CtjjwVnJ0IRnZ4joFedUV0O44Nox9lMHk4zZXVEyw7J5zu13MXiyhYHJn9AQXFf4HUJqsjKA97EAlD0vy%2BCJltvIV%2BPrF0IYiiNZ2%2BdeujbyxzVQGAzteq8eNwldNx3oAG55DO7SC3kGtxfLSQF55LFlooxwSlgdqC0OgiarM2Ph7n1ZNfV9UJOhvFqMUsOo9hMo5TlDDODcdeQWaKe2QKhKM%3D",
+      "image_url": "https://i.ebayimg.com/images/g/ZQoAAeSwGxxrD0OV/s-l225.jpg",
+      "color": "Peter Millar Crown Comfort Pullover  Men's SZ XL 1/4 Zip Gray Heather $158+",
+      "available_sizes": [
+        "S",
+        "XL"
+      ]
+    },
+    {
+      "title": "Ralph Lauren Polo Men's Grey Cable Knit Quarter-zip Sweater - Size Medium",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
       "price": 83.99,
       "original_price": 130,
       "discount_percent": 35.4,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/820397664224?_skw=Polo+Ralph+Lauren+men%27s+quarter+zip&hash=itembf0382e7e0:g:RWIAAeSwJp9rByI3",
-      "image_url": "https://i.ebayimg.com/images/g/RWIAAeSwJp9rByI3/s-l225.jpg",
-      "color": "Ralph Lauren Polo Men's Black Cable Knit Quarter-zip Sweater - Sizes S/M/L",
+      "url": "https://www.ebay.com/itm/820414003746?_skw=Polo+Ralph+Lauren+men%27s+quarter+zip&hash=itembf047c3a22:g:QhQAAeSw7t5q9gXB",
+      "image_url": "https://i.ebayimg.com/images/g/QhQAAeSw7t5q9gXB/s-l225.jpg",
+      "color": "Ralph Lauren Polo Men's Grey Cable Knit Quarter-zip Sweater - Size Medium",
       "available_sizes": [
         "S",
-        "M",
-        "L"
+        "M"
       ]
     },
     {
@@ -5116,38 +4901,6 @@
       ]
     },
     {
-      "title": "Polo Ralph Lauren Men\u2019s Cotton Crew Neck Cable Knit Sweater Grey Size M NWT",
-      "brand": "Polo Ralph Lauren",
-      "tier": "S",
-      "price": 86.0,
-      "original_price": 130,
-      "discount_percent": 33.8,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/398452028062?_skw=Polo+Ralph+Lauren+men%27s+sweater&hash=item5cc597729e:g:L80AAeSw8VZqvuDQ",
-      "image_url": "https://i.ebayimg.com/images/g/L80AAeSw8VZqvuDQ/s-l225.jpg",
-      "color": "Polo Ralph Lauren Men\u2019s Cotton Crew Neck Cable Knit Sweater Grey Size M NWT",
-      "available_sizes": [
-        "S",
-        "M"
-      ]
-    },
-    {
-      "title": "NWOT Brooks Brothers Men\u2019s Cable-Knit 100% Shetland Wool Grey Crewneck Sweater L",
-      "brand": "Brooks Brothers",
-      "tier": "A",
-      "price": 80.0,
-      "original_price": 120,
-      "discount_percent": 33.3,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/257877989689?_skw=Brooks+Brothers+men%27s+sweater&hash=item3c0ab9d939:g:AIAAAeSwuMJrDHHD",
-      "image_url": "https://i.ebayimg.com/images/g/AIAAAeSwuMJrDHHD/s-l225.jpg",
-      "color": "NWOT Brooks Brothers Men\u2019s Cable-Knit 100% Shetland Wool Grey Crewneck Sweater L",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
       "title": "J.Crew 1/4 Quarter Zip Sweater (NWT) Men's Cotton Half Zip Pullover Navy Blue-XL",
       "brand": "J.Crew",
       "tier": "A",
@@ -5223,6 +4976,7 @@
       "color": "Durango Black",
       "available_sizes": [
         "S",
+        "XL",
         "XS",
         "XXL"
       ]
@@ -5255,6 +5009,7 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MWH2508-RRX_Soft_Twill_Movement_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1785286758",
       "color": "Riverstone Pass Plaid",
       "available_sizes": [
+        "L",
         "S",
         "XS",
         "XXL"
@@ -5309,9 +5064,24 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/SP26-Faherty-Mens-MQS2612-ICE-HighlandKnitQuarterZip-IceGrey_OM_FRONT_CROP_1_Web.jpg?v=1771362986",
       "color": "Ice Grey",
       "available_sizes": [
-        "XL",
+        "L",
         "XS",
         "XXL"
+      ]
+    },
+    {
+      "title": "Highland Knit Quarter Zip - Navy Ridge Melange",
+      "brand": "Faherty",
+      "tier": "A",
+      "price": 114.0,
+      "original_price": 168.0,
+      "discount_percent": 32.1,
+      "source": "Faherty",
+      "url": "https://www.fahertybrand.com/products/highland-knit-quarter-zip-navy-ridge-melange",
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/SP26-Faherty-Mens-MQS2612-NAR-HighlandKnitQuarterZip-NavyRidgeMelange_OM_FULL_BODY_1_Web.jpg?v=1771362995",
+      "color": "Navy Ridge Melange",
+      "available_sizes": [
+        "L"
       ]
     },
     {
@@ -5326,12 +5096,27 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/SP26-Faherty-Mens-MWS2515-WSB-SsPalmaLinenShirt-WashedBlackBasketweave_OM_FRONT_CROP_1_Web.jpg?v=1769194995",
       "color": "Washed Black Basketweave",
       "available_sizes": [
-        "L",
         "M",
         "S",
         "XL",
         "XS",
         "XXL"
+      ]
+    },
+    {
+      "title": "Lululemon Men\u2019s Black XL Long Sleeve Crew Neck Logo Activewear T-Shirt",
+      "brand": "Lululemon",
+      "tier": "?",
+      "price": 65.0,
+      "original_price": 95,
+      "discount_percent": 31.6,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/307313465446?_skw=Lululemon+men%27s+sweater&hash=item478d4f5866:g:4SsAAeSwhZRrD6JQ",
+      "image_url": "https://i.ebayimg.com/images/g/4SsAAeSwhZRrD6JQ/s-l225.jpg",
+      "color": "Lululemon Men\u2019s Black XL Long Sleeve Crew Neck Logo Activewear T-Shirt",
+      "available_sizes": [
+        "S",
+        "XL"
       ]
     },
     {
@@ -5345,21 +5130,6 @@
       "url": "https://www.ebay.com/itm/377665036151?_skw=Lululemon+men%27s+sweater&hash=item57ee971f77:g:LEoAAeSwNUBqPc-h",
       "image_url": "https://i.ebayimg.com/images/g/LEoAAeSwNUBqPc-h/s-l225.jpg",
       "color": "Lululemon Textured Knit Crewneck Sweater Sky Blue Mens Size L",
-      "available_sizes": [
-        "L"
-      ]
-    },
-    {
-      "title": "NEW Banana Republic Mens Large Boucle Over Shirt Jacket Gray Button Woiol Blend",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 65.0,
-      "original_price": 95,
-      "discount_percent": 31.6,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/277783568730?_skw=Banana+Republic+men%27s+overshirt&hash=item40ad30e15a:g:LTgAAeSwAANprNbk",
-      "image_url": "https://i.ebayimg.com/images/g/LTgAAeSwAANprNbk/s-l225.jpg",
-      "color": "NEW Banana Republic Mens Large Boucle Over Shirt Jacket Gray Button Woiol Blend",
       "available_sizes": [
         "L"
       ]
@@ -5380,6 +5150,21 @@
       ]
     },
     {
+      "title": "NEW Banana Republic Mens Large Boucle Over Shirt Jacket Gray Button Woiol Blend",
+      "brand": "Banana Republic",
+      "tier": "?",
+      "price": 65.0,
+      "original_price": 95,
+      "discount_percent": 31.6,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/277783568730?_skw=Banana+Republic+men%27s+overshirt&hash=item40ad30e15a:g:LTgAAeSwAANprNbk",
+      "image_url": "https://i.ebayimg.com/images/g/LTgAAeSwAANprNbk/s-l225.jpg",
+      "color": "NEW Banana Republic Mens Large Boucle Over Shirt Jacket Gray Button Woiol Blend",
+      "available_sizes": [
+        "L"
+      ]
+    },
+    {
       "title": "Whitewater Hoodie - Grey Shell Loop",
       "brand": "Faherty",
       "tier": "A",
@@ -5392,6 +5177,7 @@
       "color": "Grey Shell Loop",
       "available_sizes": [
         "L",
+        "M",
         "S",
         "XL",
         "XS",
@@ -5424,22 +5210,6 @@
       ]
     },
     {
-      "title": "New Vineyard Vines Navy Pullover Men\u2019s Large Knit Sweater Fleece Was $148",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 79.0,
-      "original_price": 115,
-      "discount_percent": 31.3,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/128205418837?_skw=Vineyard+Vines+men%27s+sweater&hash=item1dd9a37155:g:~UMAAeSwQ6Rq~1Fq",
-      "image_url": "https://i.ebayimg.com/images/g/~UMAAeSwQ6Rq~1Fq/s-l225.jpg",
-      "color": "New Vineyard Vines Navy Pullover Men\u2019s Large Knit Sweater Fleece Was $148",
-      "available_sizes": [
-        "S",
-        "L"
-      ]
-    },
-    {
       "title": "Short-Sleeve Movement Monterey Shirt - Navy Sundial Bloom",
       "brand": "Faherty",
       "tier": "A",
@@ -5452,8 +5222,7 @@
       "color": "Navy Sundial Bloom",
       "available_sizes": [
         "M",
-        "S",
-        "XS"
+        "S"
       ]
     },
     {
@@ -5468,7 +5237,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MXF2600-RIB_Ss_Waffle_Knit_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1787496676",
       "color": "Ridge Black",
       "available_sizes": [
-        "L",
         "S",
         "XL",
         "XS",
@@ -5494,6 +5262,22 @@
       ]
     },
     {
+      "title": "Polo Ralph Lauren Men\u2019s 1/4 Zip Cable-Knit Mock Neck Wool Sweater Navy XL",
+      "brand": "Polo Ralph Lauren",
+      "tier": "S",
+      "price": 90.0,
+      "original_price": 130,
+      "discount_percent": 30.8,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/407402728335?_skw=Polo+Ralph+Lauren+men%27s+sweater&hash=item5edb184b8f:g:gA0AAeSwh7hrDyHi",
+      "image_url": "https://i.ebayimg.com/images/g/gA0AAeSwh7hrDyHi/s-l225.jpg",
+      "color": "Polo Ralph Lauren Men\u2019s 1/4 Zip Cable-Knit Mock Neck Wool Sweater Navy XL",
+      "available_sizes": [
+        "S",
+        "XL"
+      ]
+    },
+    {
       "title": "Ralph Lauren Polo Men's Black Cable Knit Quarter-zip Sweater - Sizes S/M/L",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
@@ -5511,6 +5295,22 @@
       ]
     },
     {
+      "title": "NWOT Polo Ralph Lauren Men's Black Classic Fit Cotton Quarter Zip Sweater SZ M",
+      "brand": "Polo Ralph Lauren",
+      "tier": "S",
+      "price": 89.99,
+      "original_price": 130,
+      "discount_percent": 30.8,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/298667547391?_skw=Polo+Ralph+Lauren+men%27s+quarter+zip&hash=item4589f91aff:g:ku0AAeSwj6RqpZS3&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kAstWPAi%2B62gZl80ufDyNYETegJHRvtV6LZNf8ZE24ErQGXSu5fBrBzIZcsQ%2BOl2vD1OmxxbN7Wxa13od0vEvwI1gHx93DF31vdB0w96ex70I617l8kAucjxsvoWb60QW2%2B8o29EpQ7NduVZlkIckShj6IUEfEhfWCXnqNPMrfRUJK%2B1OeMAXAOnWzwiOiDRfLDyawfyncTUjpRRGFS4UAl8deWYOE7fjYfoP%2FOKRgEeckvSXZh24SbN6j88%2BK8YOtVNo2y%2BtUT6K%2B0RrnB59DW8jzkwz5zHN1K5LIvlhKNgTl9WRrOvbOXMVe7x0Rqbo%3D",
+      "image_url": "https://i.ebayimg.com/images/g/ku0AAeSwj6RqpZS3/s-l225.jpg",
+      "color": "NWOT Polo Ralph Lauren Men's Black Classic Fit Cotton Quarter Zip Sweater SZ M",
+      "available_sizes": [
+        "S",
+        "M"
+      ]
+    },
+    {
       "title": "Polo Ralph Lauren Men's  SZ L Double Knit Jogger Pants Black Gray Camo",
       "brand": "Polo Ralph Lauren",
       "tier": "S",
@@ -5518,12 +5318,28 @@
       "original_price": 130,
       "discount_percent": 30.8,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/267852131088?_skw=Polo+Ralph+Lauren+men%27s+jogger&hash=item3e5d3b2b10:g:7NMAAeSwICtrBIJO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kokfq%2BWma3ksdjxk%2Bo7KA%2FsbsfYx3O%2BglbcdB3LxQkInvdZZvqndClPWL6x49LlrLfwivYiB8og6uWaCCJuBuILtyos%2B6%2B0Ij854fAQzmpDFR8fEXeptZSo5ibcP%2B%2Fp8RLnbXGmbQlgHb0u%2BPPc81QtRaYVjHxPoRRtrBMtFzES78eRfQg%2Bf6MtWlf9cMXDnpgwC00F6volra134BNWvqm%2Bte29K%2BSw7iAP40oMMh1%2FLzE4ZwenHqfoDU2lqTi%2FGwwZkeysQCTFVpdJhcm8oxuEP%2FOHQgLDcxAUZHfMlqX54yfFoOCJB5umzagmgjcl70%3D",
+      "url": "https://www.ebay.com/itm/267852131088?_skw=Polo+Ralph+Lauren+men%27s+jogger&hash=item3e5d3b2b10:g:7NMAAeSwICtrBIJO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kokfq%2BWma3ksdjxk%2Bo7KA%2FsbsfYx3O%2BglbcdB3LxQkInvdZZvqndClPWL6x49LlrLfwivYiB8og6uWaCCJuBuILtyos%2B6%2B0Ij854fAQzmpDFR8fEXeptZSo5ibcP%2B%2Fp8TDf20wPtEmNbw37iGTK37aWGMoRnpZifPzm3pX%2B2y8E10JwH2tL5ldGDIVwhSHSc6gh7jwhSk3Vea%2FQlhf7pFqulxlmjXHtVTUVP2tNYJYCHTp6A3cnwBJyAYnjX4nxpZk2Neadx6TyP9CvcJ7KLGnbCtjkzV5endxmJLmEpZiU3JcimNZTh3y3sdG6bY6ikQ%3D",
       "image_url": "https://i.ebayimg.com/images/g/7NMAAeSwICtrBIJO/s-l225.jpg",
       "color": "Polo Ralph Lauren Men's  SZ L Double Knit Jogger Pants Black Gray Camo",
       "available_sizes": [
         "S",
         "L"
+      ]
+    },
+    {
+      "title": "NEW POLO RALPH LAUREN MEN'S FULL ZIP LONG SLEEVE GREY HEATHER SWEATSHIRT SIZE M",
+      "brand": "Polo Ralph Lauren",
+      "tier": "S",
+      "price": 89.99,
+      "original_price": 130,
+      "discount_percent": 30.8,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/840184003917?_skw=Polo+Ralph+Lauren+men%27s+sweatshirt&hash=itemc39ede7d4d:g:LZsAAeSwZSRrD4yz",
+      "image_url": "https://i.ebayimg.com/images/g/LZsAAeSwZSRrD4yz/s-l225.jpg",
+      "color": "NEW POLO RALPH LAUREN MEN'S FULL ZIP LONG SLEEVE GREY HEATHER SWEATSHIRT SIZE M",
+      "available_sizes": [
+        "S",
+        "M"
       ]
     },
     {
@@ -5538,7 +5354,12 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0129/1072/files/FINCHLEY-UNTUCKIT-42407Nav-COTTON-PRINT-NAVY-1.jpg?v=1776272713",
       "color": "Navy",
       "available_sizes": [
-        "XXL"
+        "L",
+        "M",
+        "S",
+        "XL",
+        "XXL",
+        "XXXL"
       ]
     },
     {
@@ -5574,7 +5395,6 @@
       "color": "Grey Cloud Plaid",
       "available_sizes": [
         "S",
-        "XL",
         "XXL"
       ]
     },
@@ -5597,17 +5417,20 @@
       ]
     },
     {
-      "title": "NWT $345 PETER MILLAR Crown Crafted Wool Gray White Pinstripes Jogger Pants XXL",
-      "brand": "Peter Millar",
-      "tier": "S",
-      "price": 69.99,
-      "original_price": 99.99,
-      "discount_percent": 30.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/820366047659?_skw=Peter+Millar+men%27s+jogger&hash=itembf01a079ab:g:THoAAOSwkThmRl4Q",
-      "image_url": "https://i.ebayimg.com/images/g/THoAAOSwkThmRl4Q/s-l225.jpg",
-      "color": "NWT $345 PETER MILLAR Crown Crafted Wool Gray White Pinstripes Jogger Pants XXL",
+      "title": "Linen Shirt \u2013 Standard Fit",
+      "brand": "Bills Khakis",
+      "tier": "A",
+      "price": 159.0,
+      "original_price": 228.0,
+      "discount_percent": 30.3,
+      "source": "Bills Khakis",
+      "url": "https://billskhakis.com/products/linen-shirt-standard-fit",
+      "image_url": "https://cdn.shopify.com/s/files/1/0159/3242/4246/files/LSSF-LNHGHEATHERGREYLINEN.jpg?v=1772725544",
+      "color": "Heather Grey",
       "available_sizes": [
+        "L",
+        "M",
+        "XL",
         "XXL"
       ]
     },
@@ -5659,18 +5482,48 @@
       ]
     },
     {
-      "title": "J.Crew Seaboard Soft-Knit Plaid Overshirts Mens M Lot of 2 NWT BB898 Green Navy",
+      "title": "Brooks Brothers Mens XL Lambswool Crewneck Sweater Burgundy Gray Raglan NWT",
+      "brand": "Brooks Brothers",
+      "tier": "A",
+      "price": 37.49,
+      "original_price": 49.99,
+      "discount_percent": 25.0,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/307312999557?_skw=Brooks+Brothers+men%27s+sweater&hash=item478d483c85:g:44sAAeSw4HJrDzwx&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ngqzJMOMPChYXMP9dN4JxwUya8%2BUvIAz3ke28d2yrOk7vNOung4oOtn41Ufvgcsz91mMdHgyfMWXDCkwlU25lM89jmy0jVL87xTuL9UTbz%2FU7NTIcQHvO0GmxdGjAOc1teW1diaKP5GXzB5WyXyf4HjsYFx8RH83LOPfShiNF%2BMplBfYNfCNN6EJclE3g1PTh7BmGSq%2Fv2RBSWDiwoWvcaUfzaIj1pbcnxCs87X%2F6MuUSXFzfCeU6mT5LOH%2FqURNIEEdNBSdmENaRdxBEXl63txN89hswwG1GP09PNr5pNf2QXhZp%2BB17JB1OJXXjLbUo%3D",
+      "image_url": "https://i.ebayimg.com/images/g/44sAAeSw4HJrDzwx/s-l225.jpg",
+      "color": "Brooks Brothers Mens XL Lambswool Crewneck Sweater Burgundy Gray Raglan NWT",
+      "available_sizes": [
+        "XL"
+      ]
+    },
+    {
+      "title": "Lululemon Metal Vent Tech 1/4 Zip Pullover Mens Large Black Performance",
+      "brand": "Lululemon",
+      "tier": "?",
+      "price": 41.25,
+      "original_price": 55.0,
+      "discount_percent": 25.0,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/227618544105?_skw=Lululemon+men%27s+quarter+zip&hash=item34ff1f59e9:g:S~YAAeSw9R5q~Eqp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ll%2FEJV954V1V9eajQY4NITaHhkFEtj9Rvg3FjCeZfBLKggVcf%2BmnZ%2FFz5muzv2ymchfDOARMiqxFPKctXADl2WXoSQpqUWBvBffFl7YFVwI6hWPoSbjvEthUQbyrBOFCaP5oMQUoB94RhrI5evpPAw9kphlhpLlEHT2s%2F%2BdrIpl%2FqVpTMJOlXSfzyzDRXWk1EKgzTo5XQKEzRc4x3U2Dhc1YQat3879pK1fk2Oxi5BPvnHywLaNCVQzR1r2J4mor0g%2BQVlAKxq3V%2Bx2msdVsJTacmZn3kCIhPBrv5dwwdDGFRXmQ0tJFK8BuvPasDP8tM%3D",
+      "image_url": "https://i.ebayimg.com/images/g/S~YAAeSw9R5q~Eqp/s-l225.jpg",
+      "color": "Lululemon Metal Vent Tech 1/4 Zip Pullover Mens Large Black Performance",
+      "available_sizes": [
+        "L"
+      ]
+    },
+    {
+      "title": "J.Crew Workshirt Mens Large Gray Speckled Wool Blend Overshirt C0288 NWT",
       "brand": "J.Crew",
       "tier": "A",
-      "price": 64.99,
-      "original_price": 90,
-      "discount_percent": 27.8,
+      "price": 60.0,
+      "original_price": 80.0,
+      "discount_percent": 25.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/128225629965?_skw=J.Crew+men%27s+overshirt&hash=item1ddad7d70d:g:aL0AAeSwDJNrDbFz",
-      "image_url": "https://i.ebayimg.com/images/g/aL0AAeSwDJNrDbFz/s-l225.jpg",
-      "color": "J.Crew Seaboard Soft-Knit Plaid Overshirts Mens M Lot of 2 NWT BB898 Green Navy",
+      "url": "https://www.ebay.com/itm/227619143734?_skw=J.Crew+men%27s+overshirt&hash=item34ff288036:g:S70AAeSwRZVq~Ml7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kfDt48JiYFB6z5URZr9ganMvOEANO3Emal0XNz1Ae213njmZPsHvP%2FoSrbsTJ%2B1Yo0p6KI1OYv525yJebeCxKTLvylikhdnJp7%2BaGlAdUI4OeqqWW4YKX29ZFnKgsWyXtUdN2xeEmhEQW4TI9HjS3rjWzS4ODfsBnVqkV6IiZHe47Fmej7a%2BypMkM38zOXREembZVKG0wzDwAH%2F9ZWgniIen7sja4oR01%2Bpwy%2FUPcQzgsJ2Eo7K%2Fx7EG27u5%2F9K2xNiVquXeHO499BkOw4yQLCvvD6enG5RpclmEzJlJyrSg%3D%3D",
+      "image_url": "https://i.ebayimg.com/images/g/S70AAeSwRZVq~Ml7/s-l225.jpg",
+      "color": "J.Crew Workshirt Mens Large Gray Speckled Wool Blend Overshirt C0288 NWT",
       "available_sizes": [
-        "M"
+        "L"
       ]
     },
     {
@@ -5681,40 +5534,9 @@
       "original_price": 19.97,
       "discount_percent": 24.9,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/227481552584?_skw=Banana+Republic+men%27s+quarter+zip&hash=item34f6f506c8:g:6bQAAeSwSUlqhMaf&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nxQk4TTFuAIWN3TfM2ZBfDqB1ZxmA4CPk3QDF87NuWTBJYQzrrUbhdSNf8MQTQIGFCAhEdtB%2BsZamgX4lgl18X43QbPgAuC3rUooeAj9zt0Aj9fYY%2B65ZmlPy2ge4Ux4R6NtHstGeCpEmLRBN8VhNri7cyeS3wNy4hboYMHteFcPB6a0oXkqguaIicpQHcziuiL9WmQ8YTEuxSzAX1YTt3NwftcCKfGgbNHaJDTcEyyJZmFDU7nQdD1%2Fg1rVPTKfgY0jzZKD8yZ%2FYzUd3eswiELwmGwAfch5BQV%2Fszz8blQ8rAYPuWoqTv3CdN6diM8m4%3D",
+      "url": "https://www.ebay.com/itm/227481552584?_skw=Banana+Republic+men%27s+quarter+zip&hash=item34f6f506c8:g:6bQAAeSwSUlqhMaf&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nxQk4TTFuAIWN3TfM2ZBfDqB1ZxmA4CPk3QDF87NuWTBJYQzrrUbhdSNf8MQTQIGFCAhEdtB%2BsZamgX4lgl18X43QbPgAuC3rUooeAj9zt0Aj9fYY%2B65ZmlPy2ge4Ux4RvbZ0jjrgv3NVuT5Mj%2FB7%2FoDwjv8Eba7cKpY4Gqz6ykmAvm9ZlsgzE8WFBMEmxwhemoXyZAf0%2B8W4jn%2B9lfLHR6grr4%2B2h3vGlCA2%2BYjhkyWAojt7hRGaIhyaiahHA3wJAB%2BHoJvAgiZcWWRnlQP99T%2FqT28PdljVq3aerEx06uS%2B%2Fwz7JQczq46agFgGwD%2Fk%3D",
       "image_url": "https://i.ebayimg.com/images/g/6bQAAeSwSUlqhMaf/s-l225.jpg",
       "color": "Banana Republic Men's Quarter Zip Pullover Black Size Xl New With Tags",
-      "available_sizes": [
-        "S",
-        "XL"
-      ]
-    },
-    {
-      "title": "Brooks Brothers NWOT Medium Navy Rainbow Stripe Cotton Crewneck Light Sweater",
-      "brand": "Brooks Brothers",
-      "tier": "A",
-      "price": 36.8,
-      "original_price": 46.0,
-      "discount_percent": 20.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/137945875386?_skw=Brooks+Brothers+men%27s+sweater&hash=item201e3703ba:g:YK8AAeSwfuZqru7o&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mt%2BdetDyWxEi1sVH5MR6mCToBU91DFPgA88bBqub9%2FFkBuBxDdOg15pqcbGb9MBoLF3vlM%2ByX1RiK%2BZkRqWEOqpQFsGOO3emBCZVcxSWHq%2BV76L3jHttuy6a3DLd%2Fim85RBElc9MZUZA%2FFIuHVG147gScdpE2%2BRGAXiHRHTxg%2FedHY8t%2BZnG4PWk0QBFuG5f9AIysvrbwT7LSWUH1O1sgP3wsgL%2Bq46jABDC63w5vuoiWC%2FPyKgOI742QbjhjqoXrszVk2L61vDyH2lWVdKiGQ2PFMQ8s4%2BJoNPqtm3OBCyNRvdjRkek1dCHV3nrzDnv0%3D",
-      "image_url": "https://i.ebayimg.com/images/g/YK8AAeSwfuZqru7o/s-l225.jpg",
-      "color": "Brooks Brothers NWOT Medium Navy Rainbow Stripe Cotton Crewneck Light Sweater",
-      "available_sizes": [
-        "M"
-      ]
-    },
-    {
-      "title": "Vineyard Vines Men's Long Sleeve Knit Pullover Hooded Sweatshirt Size XL Gray",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 30.39,
-      "original_price": 37.99,
-      "discount_percent": 20.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/188416111135?_skw=Vineyard+Vines+men%27s+sweatshirt&hash=item2bde79b21f:g:y2wAAeSw3cFqD6YG",
-      "image_url": "https://i.ebayimg.com/images/g/y2wAAeSw3cFqD6YG/s-l225.jpg",
-      "color": "Vineyard Vines Men's Long Sleeve Knit Pullover Hooded Sweatshirt Size XL Gray",
       "available_sizes": [
         "S",
         "XL"
@@ -5728,9 +5550,25 @@
       "original_price": 44.99,
       "discount_percent": 20.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/800871515004?_skw=J.Crew+men%27s+overshirt&hash=itemba77a9837c:g:BmsAAeSwyeNq6eIW&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l3T3Rte6TCJrOsCHjomIR1m8R6zLVlCAnRL9mswKRXUbHDFveY8CTsNNcBPa5jDUvJ9Z%2FwUAvBXjnWKbiaNNIfPP6tLt6nSQk3yzD%2FyPkvYo89m12IekOX9kATxOcWOFCuNL01VrFSxQCh2rrxa77bdlqn16k4cCUQvwQy9jwxIFUrJywCypOJK0ProUPHUivzecOPGddiZuCFlTF%2BWZRVfGs8G5igWpqYvJvQ3cAC4JvxCut1Sdz8eEvQTLAFBnwphC%2BKr6wTX6yAqEZNcnE9EdgAp7%2BDUbVXGR7MqcS3Yw%3D%3D",
+      "url": "https://www.ebay.com/itm/800871515004?_skw=J.Crew+men%27s+overshirt&hash=itemba77a9837c:g:BmsAAeSwyeNq6eIW&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l3T3Rte6TCJrOsCHjomIR1m8R6zLVlCAnRL9mswKRXUbHDFveY8CTsNNcBPa5jDUvJ9Z%2FwUAvBXjnWKbiaNNIfPP6tLt6nSQk3yzD%2FyPkvYo89m12IekOX9kATxOcWOFCWt6eLMd5IuWvFNT%2FmCBqvOX%2BGgIeEbqThSZBadxMQwGKUgc%2FKSe6aXKy0bnQRhKK3F%2FsuIHXvImLe7ENeeoHmfdAi932S58aZkwNjmXewJjL8WjrcAmddF64LcP8jDQo4X0Ayyf%2BoODvqE6qYbJWSzb76WWoRyvah5dyxyP7bJw%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/BmsAAeSwyeNq6eIW/s-l225.jpg",
       "color": "J.Crew Seaboard Soft Knit Shirt Men's XL Cream Heathered Fleece Overshirt BV899",
+      "available_sizes": [
+        "S",
+        "XL"
+      ]
+    },
+    {
+      "title": "Vineyard Vines Men's Long Sleeve Knit Pullover Hooded Sweatshirt Size XL Gray",
+      "brand": "Vineyard Vines",
+      "tier": "S",
+      "price": 31.53,
+      "original_price": 37.99,
+      "discount_percent": 17.0,
+      "source": "eBay",
+      "url": "https://www.ebay.com/itm/188416111135?_skw=Vineyard+Vines+men%27s+sweatshirt&hash=item2bde79b21f:g:y2wAAeSw3cFqD6YG",
+      "image_url": "https://i.ebayimg.com/images/g/y2wAAeSw3cFqD6YG/s-l225.jpg",
+      "color": "Vineyard Vines Men's Long Sleeve Knit Pullover Hooded Sweatshirt Size XL Gray",
       "available_sizes": [
         "S",
         "XL"
@@ -5744,7 +5582,7 @@
       "original_price": 29.99,
       "discount_percent": 15.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/137936866004?_skw=Brooks+Brothers+men%27s+jogger&hash=item201dad8ad4:g:anIAAeSw9Nxq-qIY&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7liz%2BH%2BsQsxXKRyZ3ie6SMxqENEvCScH2woY6CId2QkmEYTAlZI4UqaLhLCbX%2FKLw10kQzhhCWryV10trbxrrhc1sS7zZeK1zFvO8CwSyoAEZGy6wtNmiBr00W5lsPECXtJ%2BiWEg7DMKVcitmva4hB9zf%2BBPDXEiJc4ZC%2FA1%2FMsTGJp%2FquLTU4BmSoGOFWTJ1nITDCbInmUzyhLCdjkcPirtkP0Tk8eCp16rGfvtCTTBogDTK6cgF79ZmHUu0TQqIuaYYrNnYEj2K4LMX%2B2yVg1S8gJxYIYmU1u7ECiZ339r7EBUICE9trWFP0xmHUnylk%3D",
+      "url": "https://www.ebay.com/itm/137936866004?_skw=Brooks+Brothers+men%27s+jogger&hash=item201dad8ad4:g:anIAAeSw9Nxq-qIY&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7liz%2BH%2BsQsxXKRyZ3ie6SMxqENEvCScH2woY6CId2QkmEYTAlZI4UqaLhLCbX%2FKLw10kQzhhCWryV10trbxrrhc1sS7zZeK1zFvO8CwSyoAEZGy6wtNmiBr00W5lsPECXvVWP5nzxPmqTYuypJfjeZGFOiLQtTtS7NOQTsykzyOBMCbBwmFRmH1OGEf0W1W0fJzUUNjWbQEFOl504fDHjyQJYjQNfKuHVwGbNSoSWnuWy2JF1quOC0oSG8IC3NKrMWPPlU7gIdvGwYbfT1hjdEsvAibaPKCtu24pDoFvjlSGp%2FWnRfaMJOTNlm%2FUpRiKgU%3D",
       "image_url": "https://i.ebayimg.com/images/g/anIAAeSw9Nxq-qIY/s-l225.jpg",
       "color": "Brooks Brothers Men Jogger Pants L Gray Drawstring Elastic Waistband Activewear",
       "available_sizes": [
@@ -5759,7 +5597,7 @@
       "original_price": 39.99,
       "discount_percent": 15.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/307285664266?_skw=Vineyard+Vines+men%27s+sweater&hash=item478ba7220a:g:bNwAAeSwNuBq-z68&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mjZQT7EMIWDMs3bBe7GV9R7MTr%2BjSefBiuJQrXxiS1ZZO%2BMsDR00W8EtGf%2FfLvSSKzAg1ImuBn9RpKyTXMtJp8RyMWIASvzNY0zj6YDlPuIi3Iu%2FJg9x8qvPmpKmV%2BRWuKnNrKVCEaQ5GG4tBsGnkuunMs7Fhclxu3HGRTwYJvfyin6Gno05CIv57gOrDJFdjNFXqYJErW5fAsicnJ5MlZn7TwKeXVuKSrqcC4oyRcwM4g5Kcz8mbKMgSVYgdjMiStg1cIaLGe51OiOEDnb0ea4hEZIVlvqEgJSDUckkWLKVs5bVe%2B1BzQ%2BbdAYxcKoxE%3D",
+      "url": "https://www.ebay.com/itm/307285664266?_skw=Vineyard+Vines+men%27s+sweater&hash=item478ba7220a:g:bNwAAeSwNuBq-z68",
       "image_url": "https://i.ebayimg.com/images/g/bNwAAeSwNuBq-z68/s-l225.jpg",
       "color": "Vineyard Vines Men's L Cotton Stripe Crewneck Sweater Gray Navy Blue NWT",
       "available_sizes": [
@@ -5775,24 +5613,9 @@
       "original_price": 42.0,
       "discount_percent": 15.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/137899319345?_skw=J.Crew+men%27s+sweater&hash=item201b70a031:g:f9wAAeSwJZJqIKDO&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kLr5MaaMZEUx1Tu6DsStvO8Yc1FqkfMGNEdGG%2BHFJ03krltTpR0lTdHev72xCVkRCaHcpQqZ3O3EPz9a4nHKcAwexrcatcmHUCcfN%2FwFsJKdoNkUJn1F8ARzRF1tHSVmwhag6fkgJ7okfSUr38O3n2MdCS2n3IuH7pVOuLPVhe1zSGxPccwYOHSjQXRMggw9NJ6ulYJKh6qOhDIM4nGHwgiwwupoa7QWCIoF0hx3rLjqENyTH%2FU91TGSx1RCYT4kdP2w6XiLfltZIIdJziycq1bVpFVFEmTC5jtf6WySR2fw%3D%3D",
+      "url": "https://www.ebay.com/itm/137899319345?_skw=J.Crew+men%27s+sweater&hash=item201b70a031:g:f9wAAeSwJZJqIKDO&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kLr5MaaMZEUx1Tu6DsStvO8Yc1FqkfMGNEdGG%2BHFJ03krltTpR0lTdHev72xCVkRCaHcpQqZ3O3EPz9a4nHKcAwexrcatcmHUCcfN%2FwFsJKdoNkUJn1F8ARzRF1tHSVmwZPp%2BAYbpVlmWQELEvitQzYSiOUNGpK%2FO9ZWZSdyensS%2FS7h26ErL7lNDcTQJ--6obiyPk5BVKRjwFwOYX9gDzI08dfBmSMYYFS6niZORI0GPKVKst9sQYadjCdqjyy3XDntS56QQpWpmXXz7Q8Jogze4VhI%2FtyqFzLi%2BssoWJUg%3D%3D",
       "image_url": "https://i.ebayimg.com/images/g/f9wAAeSwJZJqIKDO/s-l225.jpg",
       "color": "J.Crew Mens Marled Navy Blue Crewneck Raglan Knit Sweater Size M",
-      "available_sizes": [
-        "M"
-      ]
-    },
-    {
-      "title": "J.Crew Shirt Mens Medium Grey Donegal Speckled Wool Blend Button Down Overshirt",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 58.55,
-      "original_price": 68.88,
-      "discount_percent": 15.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/960032412670?_skw=J.Crew+men%27s+overshirt&hash=itemdf866413fe:g:LocAAeSwc2FqxoPQ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kd3vI3K%2BHcn%2Fb9ye0OO5xdk88FuN%2FPaHARGaLhgT0BwDkR%2FMBeMcDBNn2%2FbLASiTRbjHegcQLusetSsuIA9%2Bm2FPABvN556oMGALbTyyfVNsgPMMwr2CDf7vrKzp4ADrJn6%2B0uuvExowqnCmEYkeA2HqoEzgzvGcLaLhDavHKIvOvIjaXDxYlBPA1f5mRN2BGeBwhqDDBuTinFBdXUavZBZcyg%2BuOHCwAn0gzNbtYxP0BiemgVn%2FpqnGSOVvDvOOllnutjnLkbadet9pQaOj0iaQ71lEDnMGpCeGidmk96X6yBKjKdDB%2Fm%2F9jhU7pDR%2Fw%3D",
-      "image_url": "https://i.ebayimg.com/images/g/LocAAeSwc2FqxoPQ/s-l225.jpg",
-      "color": "J.Crew Shirt Mens Medium Grey Donegal Speckled Wool Blend Button Down Overshirt",
       "available_sizes": [
         "M"
       ]
@@ -5813,19 +5636,19 @@
       ]
     },
     {
-      "title": "Banana Republic Men's Pull On Short, XL, Gray",
+      "title": "Banana Republic Men's Pull On Short, L, Gray",
       "brand": "Banana Republic",
       "tier": "?",
       "price": 18.69,
       "original_price": 21.99,
       "discount_percent": 15.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/237197328495?_skw=Banana+Republic+men%27s+short&hash=item373a10006f:g:yyUAAeSwxVVrAeMf",
+      "url": "https://www.ebay.com/itm/237197326837?_skw=Banana+Republic+men%27s+short&hash=item373a0ff9f5:g:yyUAAeSwxVVrAeMf",
       "image_url": "https://i.ebayimg.com/images/g/yyUAAeSwxVVrAeMf/s-l225.jpg",
-      "color": "Banana Republic Men's Pull On Short, XL, Gray",
+      "color": "Banana Republic Men's Pull On Short, L, Gray",
       "available_sizes": [
         "S",
-        "XL"
+        "L"
       ]
     },
     {
@@ -5840,100 +5663,24 @@
       "image_url": "https://i.ebayimg.com/images/g/KMcAAeSwmmZqin5P/s-l225.jpg",
       "color": "Banana Republic Men\u2019s Long Sleeve Waffle Crew Sweatshirt Grey XXL / 2XL",
       "available_sizes": [
-        "XXL",
-        "S"
+        "S",
+        "XXL"
       ]
     },
     {
-      "title": "Vineyard Vines On The Go Ultimate Gray Button Overshirt Jacket Mens Medium $148",
-      "brand": "Vineyard Vines",
-      "tier": "S",
-      "price": 44.99,
-      "original_price": 49.99,
-      "discount_percent": 10.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/407343282715?_skw=Vineyard+Vines+men%27s+overshirt&hash=item5ed78d3a1b:g:oXEAAOSwQJFncCFZ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lJgPt1SZfkolH6U0zhHqpR4Q%2BE0py0Wf8ouIIF3KZjWChOrd85xOCdR%2F9SIpBOEly67RKbMeXN%2FYinnV1IA8wFE3EEW0qvTp6wI4GhMKGzuOGIjGd2%2FgwRlhDhxAn7YxE68nOkoy5u%2FgezaCEnXu7CensyTdrBXP9SPCzTK9L0ynkyc7fNYPuBolK4FKiWwTvyTxtwDjb1LYfizOprQWQkWcgDFrii80Eu31prAS5th8%2BRW6dChNSgNM2iTgJBVbfjC3Bl2v0fGd8lK%2F0M9VD7GUAC1zFYHfKfAcXRaf9izc3si7PKRSxpo%2BZrC4CpZnE%3D",
-      "image_url": "https://i.ebayimg.com/images/g/oXEAAOSwQJFncCFZ/s-l225.jpg",
-      "color": "Vineyard Vines On The Go Ultimate Gray Button Overshirt Jacket Mens Medium $148",
-      "available_sizes": [
-        "M"
-      ]
-    },
-    {
-      "title": "J.Crew Striped Quarter Zip Pullover Sweater Medium M 40\u201d Navy White Cotton Pique",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 26.99,
-      "original_price": 29.99,
-      "discount_percent": 10.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/227591725095?_skw=J.Crew+men%27s+quarter+zip&hash=item34fd862027:g:w00AAeSwfvxq5kpF&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nvAue1fICgsM1fPOrORRNHJ8hizHkcx4MexGmDyDclaH2JtVhgjfkgOl226gBAMpQt0mqp81P9oSh8p1i3fnUC206M3uceOT1BTqtob0qPAmGFST4c9VIdmg7mg8%2BlWKqZzAHtZkSGgROcwehq82c7Fo5gOFQLFPLTA0N7n%2Bv1sRcwaSAQFWt6W5Ev5t%2FGDhq%2FZE3G2ha1icISlR2%2BjI%2FCfY9TGuQ5UvfuZwLbRzTwxmdGfy4op9D58aBp%2BG5veBCGVHOJDt9qD1AKIzrAusCPLNw7ynWZLBbJNREZLN2ppt8ZsMFmnkcDFEDJBEzLkc8%3D",
-      "image_url": "https://i.ebayimg.com/images/g/w00AAeSwfvxq5kpF/s-l225.jpg",
-      "color": "J.Crew Striped Quarter Zip Pullover Sweater Medium M 40\u201d Navy White Cotton Pique",
-      "available_sizes": [
-        "M"
-      ]
-    },
-    {
-      "title": "J.Crew Mens Speckled Shacket Gray Button Front Overshirt CO288 Size M NEW",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 31.5,
-      "original_price": 35.0,
-      "discount_percent": 10.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/128200694540?_skw=J.Crew+men%27s+overshirt&hash=item1dd95b5b0c:g:p7kAAeSw48Fq~GM-",
-      "image_url": "https://i.ebayimg.com/images/g/p7kAAeSw48Fq~GM-/s-l225.jpg",
-      "color": "J.Crew Mens Speckled Shacket Gray Button Front Overshirt CO288 Size M NEW",
-      "available_sizes": [
-        "M"
-      ]
-    },
-    {
-      "title": "J.Crew Shirt Mens Large Grey Donegal Speckled Wool Blend Button Down Overshirt",
-      "brand": "J.Crew",
-      "tier": "A",
-      "price": 44.99,
-      "original_price": 49.99,
-      "discount_percent": 10.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/407388568398?_skw=J.Crew+men%27s+overshirt&hash=item5eda403b4e:g:6qoAAeSwZe9q3i5f",
-      "image_url": "https://i.ebayimg.com/images/g/6qoAAeSwZe9q3i5f/s-l225.jpg",
-      "color": "J.Crew Shirt Mens Large Grey Donegal Speckled Wool Blend Button Down Overshirt",
-      "available_sizes": [
-        "L"
-      ]
-    },
-    {
-      "title": "Banana Republic Men's Waffle Quarter Zip Pullover, Black, Size M",
+      "title": "Banana Republic Men\u2019s Waffle Crew Long Sleeve Sweatshirt Grey XXL / 2XL",
       "brand": "Banana Republic",
       "tier": "?",
-      "price": 24.26,
-      "original_price": 26.95,
-      "discount_percent": 10.0,
+      "price": 16.14,
+      "original_price": 18.99,
+      "discount_percent": 15.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/407193538377?_skw=Banana+Republic+men%27s+quarter+zip&hash=item5ecea04f49:g:Os8AAeSwgiJpkL2J",
-      "image_url": "https://i.ebayimg.com/images/g/Os8AAeSwgiJpkL2J/s-l225.jpg",
-      "color": "Banana Republic Men's Waffle Quarter Zip Pullover, Black, Size M",
+      "url": "https://www.ebay.com/itm/257808449943?_skw=Banana+Republic+men%27s+sweatshirt&hash=item3c0694c197:g:ZDUAAeSwBrlqu~sz",
+      "image_url": "https://i.ebayimg.com/images/g/ZDUAAeSwBrlqu~sz/s-l225.jpg",
+      "color": "Banana Republic Men\u2019s Waffle Crew Long Sleeve Sweatshirt Grey XXL / 2XL",
       "available_sizes": [
         "S",
-        "M"
-      ]
-    },
-    {
-      "title": "Banana Republic Men's Quarter Zip in Black, Size L",
-      "brand": "Banana Republic",
-      "tier": "?",
-      "price": 15.25,
-      "original_price": 16.95,
-      "discount_percent": 10.0,
-      "source": "eBay",
-      "url": "https://www.ebay.com/itm/267851399394?_skw=Banana+Republic+men%27s+quarter+zip&hash=item3e5d3000e2:g:blkAAeSwCaprAwm7",
-      "image_url": "https://i.ebayimg.com/images/g/blkAAeSwCaprAwm7/s-l225.jpg",
-      "color": "Banana Republic Men's Quarter Zip in Black, Size L",
-      "available_sizes": [
-        "S",
-        "L"
+        "XXL"
       ]
     },
     {
@@ -5953,17 +5700,18 @@
       ]
     },
     {
-      "title": "Banana Republic Men Waffle Quarter Zip Pullover Sweater Charcoal Gray Size L NWT",
+      "title": "Banana Republic Men's 1/4 Zip Pullover Sweatshirt, Black, Size L",
       "brand": "Banana Republic",
       "tier": "?",
-      "price": 25.65,
-      "original_price": 27.0,
-      "discount_percent": 5.0,
+      "price": 26.05,
+      "original_price": 28.95,
+      "discount_percent": 10.0,
       "source": "eBay",
-      "url": "https://www.ebay.com/itm/168891264527?_skw=Banana+Republic+men%27s+quarter+zip&hash=item2752b42e0f:g:ZM8AAeSwxmprCkko&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l3yLl%2F43gomtlD%2BlvW8THG0sY6KIJVrKePsm2wOvDLtnEzQygCPL83VBiEswY3M61gDqviF3k1IzYBbL%2BdFOJ%2BhZi1VUR0yhvFP%2BlsMy2zhx9iaHTTn0nnNS6ueJAWxMqtBodxUTUdIDSb7bOgeOjSIyZtgAOwFXQvgJxgW4Im4Tov0hzTHZmaMt56Ga0EjFO%2FFGtP3XOm71RYnYIiQD4I8Lbtb8R2YqG2wqLDsaYxd5CNX9mZXZ%2BftSsKa1dd%2B07XG2AQYW2vEbWDwLHUkqyrw2UDFHRXXD%2FMtp8eriMEy2QQ9GIefiEJE2GmeTQ8zx8%3D",
-      "image_url": "https://i.ebayimg.com/images/g/ZM8AAeSwxmprCkko/s-l225.jpg",
-      "color": "Banana Republic Men Waffle Quarter Zip Pullover Sweater Charcoal Gray Size L NWT",
+      "url": "https://www.ebay.com/itm/407400396369?_skw=Banana+Republic+men%27s+sweatshirt&hash=item5edaf4b651:g:0ZEAAeSw3B5pXEyc",
+      "image_url": "https://i.ebayimg.com/images/g/0ZEAAeSw3B5pXEyc/s-l225.jpg",
+      "color": "Banana Republic Men's 1/4 Zip Pullover Sweatshirt, Black, Size L",
       "available_sizes": [
+        "S",
         "L"
       ]
     }
